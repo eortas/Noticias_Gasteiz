@@ -365,7 +365,7 @@ def get_mistral_sentiment_keys():
 def get_groq_valoracion_keys():
     """Obtiene las claves de Groq como fallback para la valoración de sentimiento."""
     keys = []
-    for var in ["GROQ_VALORACION1", "GROQ_VALORACION2"]:
+    for var in ["NUEVA_GROQ_VALORACION1", "GROQ_VALORACION1", "GROQ_VALORACION2"]:
         val = os.environ.get(var)
         if val and val not in keys:
             keys.append(val)
