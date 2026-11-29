@@ -1,8 +1,9 @@
+import argparse
 import json
 import os
 from datetime import datetime
 
-def update_mood_history():
+def update_mood_history(force=False, from_date=None, to_date=None):
     news_file = 'data/news.json'
     mood_file = 'data/mood_history.json'
     
@@ -72,7 +73,13 @@ def update_mood_history():
                 continue
 
             # Si el día es pasado y ya se guardó con una puntuación real (!= 0.0), mantenemos su valor persistido
-            if day < today_str and day in history_dict[sec] and history_dict[sec][day] != 0.0:
+            if not force and day < today_str and day in history_dict[sec] and history_dict[sec][day] != 0.0:
+                continue
+
+            # Limitamos la recalculación forzada al rango solicitado
+            if force and from_date and day < from_date:
+                continue
+            if force and to_date and day > to_date:
                 continue
 
             # Calculamos o actualizamos la nota media para el día de hoy, días no registrados o días con 0.0 previo
@@ -96,4 +103,11 @@ def update_mood_history():
     print(f"Historial de 'Mood' por secciones actualizado correctamente en {mood_file}.")
 
 if __name__ == "__main__":
-    update_mood_history()
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--force', action='store_true', help='Recalcula también días pasados')
+    parser.add_argument('--from', dest='from_date', default=None)
+    parser.add_argument('--to', dest='to_date', default=None)
+    args = parser.parse_args()
+
+    os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    update_mood_history(force=args.force, from_date=args.from_date, to_date=args.to_date)
