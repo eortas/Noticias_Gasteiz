@@ -24,12 +24,13 @@ def parse_date(value):
         return None
 
 
-def select_recent_news(news, days):
+def select_recent_news(news, days, section=None):
     """Selecciona noticias publicadas durante las últimas horas indicadas."""
     cutoff = datetime.now(timezone.utc) - timedelta(days=days)
     return [
         item for item in news
         if not str(item.get('id', '')).startswith('resumen_')
+        and (section is None or item.get('source_section') == section)
         and (parse_date(item.get('date')) or datetime.min.replace(tzinfo=timezone.utc)) >= cutoff
     ]
 
@@ -64,7 +65,7 @@ def analyze_unit(items):
     return items, sentiment, score, category
 
 
-def run_backfill(days=5, workers=2):
+def run_backfill(days=5, workers=2, section=None, only_missing=False):
     from analyze_sentiment import get_groq_valoracion_keys
     mistral_keys = get_mistral_sentiment_keys()
     groq_keys = get_groq_valoracion_keys()
@@ -74,11 +75,14 @@ def run_backfill(days=5, workers=2):
     with open(NEWS_FILE, 'r', encoding='utf-8') as file:
         news = json.load(file)
 
-    targets = select_recent_news(news, days)
+    targets = select_recent_news(news, days, section=section)
     units = build_units(targets)
+    if only_missing:
+        units = [unit for unit in units if any(not item.get('sentiment_label') for item in unit)]
     print(
         f'Backfill Mistral: {len(targets)} noticias de los últimos {days} días '
-        f'en {len(units)} hechos distintos.',
+        f'en {len(units)} hechos distintos'
+        f'{f" de la sección {section}" if section else ""}.',
         flush=True,
     )
 
@@ -125,8 +129,15 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--days', type=int, default=5)
     parser.add_argument('--workers', type=int, default=2)
+    parser.add_argument('--section', default=None)
+    parser.add_argument('--only-missing', action='store_true')
     args = parser.parse_args()
 
     os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-    failed = run_backfill(days=args.days, workers=args.workers)
+    failed = run_backfill(
+        days=args.days,
+        workers=args.workers,
+        section=args.section,
+        only_missing=args.only_missing,
+    )
     raise SystemExit(1 if failed else 0)

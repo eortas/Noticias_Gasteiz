@@ -93,7 +93,9 @@ REGLA EDITORIAL RELIGIOSA:
     # Fallback: Groq con Qwen3.8-27b
     groq_keys = get_groq_valoracion_keys()
     if groq_keys:
-        for attempt in range(max(3, len(groq_keys))):
+        attempts = max(3, len(groq_keys))
+        for attempt in range(attempts):
+            api_key = None
             try:
                 api_key = get_next_key(groq_keys, "groq_valoracion")
                 client = Groq(api_key=api_key)
@@ -108,10 +110,14 @@ REGLA EDITORIAL RELIGIOSA:
                 data = json.loads(raw_response)
                 return normalize_sentiment_result(data)
             except Exception as e:
-                if attempt == max(3, len(groq_keys)) - 1:
+                is_rate_limit = '429' in str(e) or 'rate limit' in str(e).lower()
+                wait = 6 if is_rate_limit else 2
+                if api_key:
+                    report_key_rate_limited(api_key, wait)
+                if attempt == attempts - 1:
                     print(f"[Groq FAIL valoración]: {e}.", flush=True)
                 else:
-                    time.sleep(2)
+                    time.sleep(wait)
 
     if strict:
         raise RuntimeError('Error clasificando: Mistral y Groq fallaron')
@@ -363,9 +369,12 @@ def get_mistral_sentiment_keys():
 
 
 def get_groq_valoracion_keys():
-    """Obtiene las claves de Groq como fallback para la valoración de sentimiento."""
+    """Prioriza la clave nueva de Groq; si no existe, usa las anteriores."""
+    nueva = os.environ.get("NUEVA_GROQ_VALORACION1")
+    if nueva:
+        return [nueva]
     keys = []
-    for var in ["NUEVA_GROQ_VALORACION1", "GROQ_VALORACION1", "GROQ_VALORACION2"]:
+    for var in ["GROQ_VALORACION1", "GROQ_VALORACION2"]:
         val = os.environ.get(var)
         if val and val not in keys:
             keys.append(val)
