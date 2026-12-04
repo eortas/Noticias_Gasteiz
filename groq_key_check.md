@@ -1,6 +1,6 @@
 # Groq key check
 
-- Fecha UTC: `2026-12-04T13:25:28.452676+00:00`
+- Fecha UTC: `2026-12-04T13:36:00.104739+00:00`
 - Modelo: `qwen/qwen3.8-27b`
 - Secrets declarados: **43**
 - Secrets con valor: **30**
@@ -55,7 +55,7 @@
 | `TRADUCCION_ENGLISH` | `` | empty |  |  |  |  |  |  |  |
 | `TRADUCCION_ENGLISH1` | `27468b257f` | HTTP 200 |  | 1000 | 999 | 1m26.4s | 8000 | 7982 | 134ms |
 | `TRADUCCION_ENGLISH2` | `02e085f328` | HTTP 200 |  | 1000 | 999 | 1m26.4s | 8000 | 7982 | 134ms |
-| `DEDUPLICITY1` | `d76b0cb581` | HTTP 200 |  | 1000 | 999 | 1m26.4s | 8000 | 7982 | 134ms |
+| `DEDUPLICITY1` | `d76b0cb581` | HTTP 200 |  | 1000 | 995 | 7m12s | 8000 | 7982 | 134ms |
 | `DEDUPLICITY2` | `ee61023354` | HTTP 200 |  | 1000 | 999 | 1m26.4s | 8000 | 7982 | 134ms |
 
 ## Prueba de organización
@@ -87,39 +87,50 @@ Medimos el contador `x-ratelimit-remaining-requests` antes y después de 6 petic
 | `TRADUCCION_FRANCAIS4` | 998 | 997 | 1 |
 | `TRADUCCION_ENGLISH1` | 998 | 997 | 1 |
 | `TRADUCCION_ENGLISH2` | 998 | 997 | 1 |
-| `DEDUPLICITY1` | 998 | 991 | 7 |
+| `DEDUPLICITY1` | 994 | 987 | 7 |
 | `DEDUPLICITY2` | 998 | 997 | 1 |
 
 ### Cabeceras de la clave de referencia
 
-- `CF-RAY`: `a64b23207d515707-IAD`
+- `CF-RAY`: `a64b328b9efa2628-DFW`
 - `Cache-Control`: `private, max-age=0, no-store, no-cache, must-revalidate`
 - `Connection`: `close`
 - `Content-Length`: `569`
 - `Content-Type`: `application/json`
-- `Date`: `Fri, 04 Dec 2026 13:25:28 GMT`
+- `Date`: `Fri, 04 Dec 2026 13:35:59 GMT`
 - `Server`: `cloudflare`
 - `Strict-Transport-Security`: `max-age=15552000`
 - `alt-svc`: `h3=":443"; ma=86400`
 - `cf-cache-status`: `DYNAMIC`
-- `set-cookie`: `__cf_bm=_1bji_bOTka4udf8IW3VQLrnz0IGQgRx60G8y7qbQNg-1796390727.7585244-1.0.1.1-OAsx4p9NfIdc4NifD8IIcQhMvgDWAovIsyl_fl9S5WDS_GutzjYUISSjJ4xN4v1wFYbh6MVxWLw1ar7pOcs89hZ34OtFkxyoV3oBYXG3OKwJ8nWcbKBsYWRCruh9ays9; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=groq.com; Expires=Fri, 04 Dec 2026 13:55:28 GMT`
+- `set-cookie`: `__cf_bm=uTBhy9nfGAWmvIenPMqLMLHwwhw6uyQ8J1brI1xkyQ0-1796391359.3002625-1.0.1.1-1ZzzAumq_._d6ZFEXi4k_9DDHvwk3cEScyrrbAkqmGmiLEeFPxIF6kPq_.taeLTdD47AM1JJYXQDWTABMX42EDIt6WTb9KN274cEPpisk0wepWPmX5NozFnGShxCcUG4; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=groq.com; Expires=Fri, 04 Dec 2026 14:05:59 GMT`
 - `vary`: `Origin`
-- `x-groq-region`: `yul`
+- `x-groq-region`: `msp`
 - `x-ratelimit-limit-requests`: `1000`
 - `x-ratelimit-limit-tokens`: `8000`
-- `x-ratelimit-remaining-requests`: `991`
+- `x-ratelimit-remaining-requests`: `987`
 - `x-ratelimit-remaining-tokens`: `7986`
-- `x-ratelimit-reset-requests`: `12m57.599s`
+- `x-ratelimit-reset-requests`: `18m43.2s`
 - `x-ratelimit-reset-tokens`: `105ms`
-- `x-request-id`: `req_01m90kpc35e278cqm8t0hys1gh`
+- `x-request-id`: `req_01m90m9mtsej4s5am40evf2d8s`
 
 > Si todas las claves muestran un delta de 1 a 2 (su propia petición), cada clave tiene su propia organización. Si varias comparten un delta grande, comparten organización y, por tanto, cuota diaria.
+
+## Prueba cruzada de cupos
+
+Lanzamos 5 peticiones a `openai/gpt-oss-20b` y medimos el contador de `qwen/qwen3.8-27b` antes y después.
+
+| Modelo | Antes | Después | Delta |
+|---|---:|---:|---:|
+| `qwen/qwen3.8-27b` | 986 | 985 | 1 |
+| `openai/gpt-oss-20b` | 999 | 993 | 6 |
+
+**Veredicto:** CUOTAS INDEPENDIENTES POR MODELO
 
 ## Prueba de modelos
 
 | Modelo | HTTP | JSON válido | Marcadores | Segundos | Respuesta |
 |---|---|---:|---:|---:|---|
-| `openai/gpt-oss-20b` | 200 | sí | - | 0.6 | {"ok":true} |
+| `openai/gpt-oss-20b` | 200 | sí | - | 0.2 | {"ok":true} |
 | `openai/gpt-oss-120b` | 200 | sí | - | 0.3 | {"ok":true} |
 | `qwen/qwen3.8-27b` | 200 | sí | - | 0.2 | {"ok": true} |
 | `qwen/qwen3.8-27b (marcadores)` | 200 | - | sí | 0.5 | <<<TITLE>>> Hello world <<<BODY>>> This is a test. |
