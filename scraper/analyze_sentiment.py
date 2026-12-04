@@ -6,13 +6,27 @@ import time
 from groq import Groq
 from mistralai.client.sdk import Mistral
 from dotenv import load_dotenv
-from key_rotator import get_next_key, report_key_rate_limited
+from key_rotator import get_next_key, is_rate_limit_error, report_rate_limit_error
 from grammar_cleaner import fix_grammar_errors
 
 load_dotenv()
 
 # Configuramos el modelo de Mistral para valoración y auditorías
 MISTRAL_MODEL = os.getenv("MISTRAL_MODEL", "open-mistral-nemo")
+
+# Repartimos el trabajo entre modelos para no consumir un único cupo diario de Groq:
+# qwen para reescritura y traducción (calidad periodística) y gpt-oss para el resto.
+MODEL_REWRITE = os.getenv("GROQ_MODEL_REWRITE", "qwen/qwen3.8-27b")
+MODEL_TRANSLATE = os.getenv("GROQ_MODEL_TRANSLATE", "qwen/qwen3.8-27b")
+MODEL_SENTIMENT = os.getenv("GROQ_MODEL_SENTIMENT", "openai/gpt-oss-20b")
+MODEL_AUDIT = os.getenv("GROQ_MODEL_AUDIT", "openai/gpt-oss-120b")
+
+
+def reasoning_body(model):
+    """Los gpt-oss razonan con low/medium/high; qwen acepta desactivar el razonamiento."""
+    if model.startswith("openai/gpt-oss"):
+        return {"reasoning_effort": "low"}
+    return {"reasoning_effort": "none"}
 
 def clean_thinking_tags(text):
     """Elimina bloques <think>...</think> que genera Qwen en modo thinking."""
@@ -72,8 +86,11 @@ REGLA EDITORIAL RELIGIOSA:
     mistral_keys = get_mistral_sentiment_keys()
     if mistral_keys:
         for attempt in range(3):
+            api_key = None
             try:
                 api_key = get_next_key(mistral_keys, "mistral_sentiment")
+                if not api_key:
+                    break
                 client = Mistral(api_key=api_key)
                 completion = client.chat.complete(
                     model=MISTRAL_MODEL,
@@ -85,12 +102,14 @@ REGLA EDITORIAL RELIGIOSA:
                 data = json.loads(raw_response)
                 return normalize_sentiment_result(data)
             except Exception as e:
+                if api_key and is_rate_limit_error(e):
+                    report_rate_limit_error(api_key, e)
                 if attempt == 2:
                     print(f"[Mistral FAIL valoración]: {e}. Probando fallback con Groq...", flush=True)
                 else:
                     time.sleep(2)
 
-    # Fallback: Groq con Qwen3.8-27b
+    # Fallback: Groq con el modelo dedicado a valoración
     groq_keys = get_groq_valoracion_keys()
     if groq_keys:
         attempts = max(3, len(groq_keys))
@@ -98,22 +117,24 @@ REGLA EDITORIAL RELIGIOSA:
             api_key = None
             try:
                 api_key = get_next_key(groq_keys, "groq_valoracion")
+                if not api_key:
+                    break
                 client = Groq(api_key=api_key)
                 completion = client.chat.completions.create(
-                    model="qwen/qwen3.8-27b",
+                    model=MODEL_SENTIMENT,
                     messages=[{"role": "system", "content": system_prompt}, {"role": "user", "content": text[:4000]}],
                     temperature=0.0,
-                    max_tokens=200,
-                    extra_body={"reasoning_effort": "none"},
+                    max_tokens=400,
+                    extra_body=reasoning_body(MODEL_SENTIMENT),
                 )
                 raw_response = clean_thinking_tags(completion.choices[0].message.content)
                 data = json.loads(raw_response)
                 return normalize_sentiment_result(data)
             except Exception as e:
-                is_rate_limit = '429' in str(e) or 'rate limit' in str(e).lower()
+                is_rate_limit = is_rate_limit_error(e)
+                if api_key and is_rate_limit:
+                    report_rate_limit_error(api_key, e)
                 wait = 6 if is_rate_limit else 2
-                if api_key:
-                    report_key_rate_limited(api_key, wait)
                 if attempt == attempts - 1:
                     print(f"[Groq FAIL valoración]: {e}.", flush=True)
                 else:
@@ -237,8 +258,12 @@ def _rewrite_chunk(text, type_label, context_title=None):
 
     max_attempts = max(3, len(valid_keys))
     for attempt in range(max_attempts):
+        api_key = None
         try:
             api_key = get_next_key(valid_keys, "rewrite")
+            if not api_key:
+                print("      [Groq Rewrite] Todas las claves están agotadas; dejamos el fragmento sin reescribir.", flush=True)
+                break
             client = Groq(api_key=api_key)
               
             if type_label == "TÍTULO":
@@ -278,11 +303,11 @@ def _rewrite_chunk(text, type_label, context_title=None):
                 user_content = f"NOTICIA: {context_title}\n\nTEXTO A REESCRIBIR:\n{text}"
 
             completion = client.chat.completions.create(
-                model="qwen/qwen3.8-27b",
+                model=MODEL_REWRITE,
                 messages=[{"role": "system", "content": system_prompt}, {"role": "user", "content": user_content}],
                 temperature=0.6,
                 max_tokens=4000,
-                extra_body={"reasoning_effort": "none"}
+                extra_body=reasoning_body(MODEL_REWRITE)
             )
             
             rewritten = completion.choices[0].message.content.strip()
@@ -312,8 +337,8 @@ def _rewrite_chunk(text, type_label, context_title=None):
 
             return rewritten
         except Exception as e:
-            if "429" in str(e) or "limit" in str(e).lower():
-                report_key_rate_limited(api_key, cooldown_seconds=25)
+            if is_rate_limit_error(e):
+                report_rate_limit_error(api_key, e)
                 if attempt < max_attempts - 1:
                     print(f"      [Rate Limit Groq] Probando siguiente clave de reescritura en rotación...", flush=True)
                     continue
@@ -435,8 +460,11 @@ Formato de respuesta JSON obligatorio:
 
     max_attempts = max(3, len(mistral_keys))
     for attempt in range(max_attempts):
+        api_key = None
         try:
             api_key = get_next_key(mistral_keys, "mistral_headline")
+            if not api_key:
+                break
             client = Mistral(api_key=api_key)
 
             response = client.chat.complete(
@@ -475,9 +503,8 @@ Formato de respuesta JSON obligatorio:
             return final_title
 
         except Exception as e:
-            error_str = str(e)
-            if "429" in error_str or "rate" in error_str.lower() or "limit" in error_str.lower():
-                report_key_rate_limited(api_key, cooldown_seconds=25)
+            if api_key and is_rate_limit_error(e):
+                report_rate_limit_error(api_key, e)
                 if attempt < max_attempts - 1:
                     print(f"      [Mistral Rate Limit] Probando siguiente clave en rotación...", flush=True)
                     continue
@@ -493,18 +520,21 @@ Formato de respuesta JSON obligatorio:
     if groq_keys:
         groq_max = max(2, len(groq_keys))
         for attempt in range(groq_max):
+            api_key = None
             try:
                 api_key = get_next_key(groq_keys, "groq_titulares")
+                if not api_key:
+                    break
                 client = Groq(api_key=api_key)
                 response = client.chat.completions.create(
-                    model="qwen/qwen3.8-27b",
+                    model=MODEL_AUDIT,
                     messages=[
                         {"role": "system", "content": system_prompt},
                         {"role": "user", "content": user_content}
                     ],
                     temperature=0.1,
-                    max_tokens=200,
-                    extra_body={"reasoning_effort": "none"},
+                    max_tokens=400,
+                    extra_body=reasoning_body(MODEL_AUDIT),
                 )
                 raw_text = clean_thinking_tags(response.choices[0].message.content)
                 data = json.loads(raw_text)
@@ -524,6 +554,8 @@ Formato de respuesta JSON obligatorio:
                 return final_title
 
             except Exception as e:
+                if api_key and is_rate_limit_error(e):
+                    report_rate_limit_error(api_key, e)
                 print(f"      [Groq FAIL Auditoría Titular]: {e}", flush=True)
 
     return fix_grammar_errors(sanitize_media_references(rewritten_title))
@@ -570,8 +602,11 @@ Rules:
     
     max_attempts = max(3, len(mistral_keys))
     for attempt in range(max_attempts):
+        api_key = None
         try:
             api_key = get_next_key(mistral_keys, "mistral")
+            if not api_key:
+                break
             client = Mistral(api_key=api_key)
             
             response = client.chat.complete(
@@ -592,9 +627,8 @@ Rules:
                 return verified
                 
         except Exception as e:
-            error_str = str(e)
-            if "429" in error_str or "rate" in error_str.lower() or "limit" in error_str.lower():
-                report_key_rate_limited(api_key, cooldown_seconds=25)
+            if api_key and is_rate_limit_error(e):
+                report_rate_limit_error(api_key, e)
                 if attempt < max_attempts - 1:
                     print(f"      [Mistral Rate Limit] Probando siguiente clave Mistral en rotación...", flush=True)
                     continue
@@ -699,10 +733,141 @@ def replace_vitoria_basque(text):
     return text_temp
 
 
+COMBINED_TITLE_TAG = "<<<TITLE>>>"
+COMBINED_BODY_TAG = "<<<BODY>>>"
+
+
+def _split_body_chunks(body, max_chars=3500, max_chunks=4):
+    """Dividimos el cuerpo en fragmentos que respetan los párrafos."""
+    if not body or not body.strip():
+        return []
+    paragraphs = body.split('\n\n')
+    chunks = []
+    current_chunk = []
+    current_length = 0
+    for paragraph in paragraphs:
+        if not paragraph.strip():
+            continue
+        if current_length + len(paragraph) > max_chars and current_chunk:
+            chunks.append("\n\n".join(current_chunk))
+            current_chunk = [paragraph]
+            current_length = len(paragraph)
+        else:
+            current_chunk.append(paragraph)
+            current_length += len(paragraph) + 2
+    if current_chunk:
+        chunks.append("\n\n".join(current_chunk))
+    if len(chunks) > max_chunks:
+        print(f"      [AVISO] Artículo excesivamente largo ({len(chunks)} fragmentos). Limitamos a los primeros {max_chunks} fragmentos.", flush=True)
+        chunks = chunks[:max_chunks]
+    return chunks
+
+
+def _parse_combined_translation(raw, original_body):
+    """Separamos titular y cuerpo de una respuesta con marcadores."""
+    text = clean_thinking_tags(raw or "")
+    title_match = re.search(re.escape(COMBINED_TITLE_TAG), text, re.IGNORECASE)
+    body_match = re.search(re.escape(COMBINED_BODY_TAG), text, re.IGNORECASE)
+    if not title_match or not body_match or body_match.start() < title_match.end():
+        return None
+
+    title = text[title_match.end():body_match.start()].strip().strip('"').strip()
+    body = text[body_match.end():].strip()
+    body = re.sub(r"^```[a-zA-Z]*\n?", "", body)
+    body = re.sub(r"\n?```$", "", body).strip().strip('"').strip()
+
+    if not title or not body:
+        return None
+    # Descartamos respuestas truncadas o que resumen en exceso
+    if len(body) < max(40, int(len(original_body) * 0.35)):
+        return None
+    return title, body
+
+
+def translate_title_and_body(title, body_chunk, target_lang):
+    """
+    Traducimos titular y primer fragmento del cuerpo en una única petición por idioma.
+    Recortamos así la mitad de llamadas a Groq sin perder la verificación de Mistral.
+    """
+    lang_names = {
+        "eu": ("Basque (euskara batua)", "Spanish-Basque"),
+        "pl": ("Polish (język polski)", "Spanish-Polish"),
+        "fr": ("French (français)", "Spanish-French"),
+        "en": ("English", "Spanish-English"),
+    }
+    lang_info = lang_names.get(target_lang)
+    if not lang_info:
+        return None
+    lang_name, pair_desc = lang_info
+
+    keys = get_translation_keys(target_lang)
+    if not keys:
+        return None
+
+    extra_instructions = ""
+    if target_lang == "eu":
+        extra_instructions = "\n5. In Basque, 'Vitoria' alone MUST be 'Gasteiz'. Keep 'Vitoria-Gasteiz' unchanged."
+
+    system_prompt = f"""You are a professional bilingual translator specializing in {pair_desc} translation. You translate a Spanish news item into {lang_name}.
+
+Return the translation using exactly these markers, with nothing before, between or after them:
+{COMBINED_TITLE_TAG}
+<translated title>
+{COMBINED_BODY_TAG}
+<translated body>
+
+Rules:
+1. Translate the title and the body faithfully and naturally.
+2. Keep proper names, exact numbers, places, streets and dates intact.
+3. Do not summarise, omit details or add information.
+4. Do not add explanations, comments, notes or markdown fences.{extra_instructions}"""
+
+    user_content = f"TITLE (Spanish):\n{title}\n\nBODY (Spanish):\n{body_chunk}"
+
+    max_attempts = max(3, len(keys))
+    for attempt in range(max_attempts):
+        api_key = None
+        try:
+            api_key = get_next_key(keys, f"trans_{target_lang}")
+            if not api_key:
+                return None
+            client = Groq(api_key=api_key)
+            completion = client.chat.completions.create(
+                model=MODEL_TRANSLATE,
+                messages=[{"role": "system", "content": system_prompt}, {"role": "user", "content": user_content}],
+                temperature=0.2,
+                extra_body=reasoning_body(MODEL_TRANSLATE),
+            )
+            parsed = _parse_combined_translation(
+                completion.choices[0].message.content, body_chunk
+            )
+            if not parsed:
+                print(f"      [Traducción combinada {target_lang}] Respuesta sin marcadores válidos en el intento {attempt + 1}.", flush=True)
+                if attempt < max_attempts - 1:
+                    time.sleep(1)
+                continue
+
+            title_tr, body_tr = parsed
+            title_tr = verify_translation_with_mistral(title, title_tr, target_lang, "TÍTULO")
+            body_tr = verify_translation_with_mistral(body_chunk, body_tr, target_lang, "CUERPO")
+            if target_lang == "eu":
+                title_tr = replace_vitoria_basque(title_tr)
+                body_tr = replace_vitoria_basque(body_tr)
+            return title_tr, body_tr
+        except Exception as e:
+            if api_key and is_rate_limit_error(e):
+                report_rate_limit_error(api_key, e)
+                if attempt < max_attempts - 1:
+                    continue
+            time.sleep(1)
+
+    return None
+
+
 def translate_text(text, target_lang, type_label, context_title=None):
     """Traduce un fragmento de texto al euskera ('eu'), polaco ('pl'), francés ('fr') o inglés ('en') usando las llaves dedicadas."""
     max_retries = 3
-    model_name = "qwen/qwen3.8-27b"
+    model_name = MODEL_TRANSLATE
     
     if target_lang == "eu":
         lang_name = "Basque (euskara batua)"
@@ -734,8 +899,12 @@ def translate_text(text, target_lang, type_label, context_title=None):
 
     max_attempts = max(3, len(valid_keys))
     for attempt in range(max_attempts):
+        api_key = None
         try:
             api_key = get_next_key(valid_keys, f"trans_{target_lang}")
+            if not api_key:
+                print(f"      [Groq Traducción] Todas las claves están agotadas para '{target_lang}'.", flush=True)
+                break
             client = Groq(api_key=api_key)
             extra_instructions = ""
             if target_lang == "eu":
@@ -779,8 +948,8 @@ CRITICAL INSTRUCTIONS:
                     translated = replace_vitoria_basque(translated)
                 return translated
         except Exception as e:
-            if "429" in str(e) or "limit" in str(e).lower():
-                report_key_rate_limited(api_key, cooldown_seconds=25)
+            if api_key and is_rate_limit_error(e):
+                report_rate_limit_error(api_key, e)
                 if attempt < max_attempts - 1:
                     print(f"      [Rate Limit Groq] Probando siguiente clave de traducción ({target_lang}) en rotación...", flush=True)
                     continue
@@ -817,34 +986,28 @@ def translate_article(title, body, target_lang="eu"):
     lang_labels = {"eu": "euskera", "pl": "polaco", "fr": "francés", "en": "inglés"}
     lang_label = lang_labels.get(target_lang, target_lang)
     print(f"    - Iniciando traducción al {lang_label}...", flush=True)
+
+    chunks = _split_body_chunks(body)
+
+    # Primera vía: titular y primer fragmento en una sola llamada por idioma
+    if chunks:
+        combined = translate_title_and_body(title, chunks[0], target_lang)
+        if combined:
+            title_tr, first_body_tr = combined
+            translated_chunks = [first_body_tr]
+            for i, chunk in enumerate(chunks[1:], start=2):
+                print(f"      - Traduciendo fragmento {i}/{len(chunks)}...", flush=True)
+                tr_chunk = translate_text(chunk, target_lang, "CUERPO", context_title=title_tr)
+                translated_chunks.append(tr_chunk or chunk)
+                time.sleep(0.3)
+            return title_tr, "\n\n".join(translated_chunks)
+        print(f"      [Traducción combinada {target_lang}] Sin respuesta válida; usamos el método por partes.", flush=True)
+
+    # Segunda vía: titular y cuerpo por separado como hasta ahora
     title_tr = translate_text(title, target_lang, "TÍTULO")
-    
+
     if not title_tr:
         title_tr = title
-        
-    paragraphs = body.split('\n\n')
-    chunks = []
-    current_chunk = []
-    current_length = 0
-    
-    for p in paragraphs:
-        if not p.strip(): continue
-        if current_length + len(p) > 3500 and current_chunk:
-            chunks.append("\n\n".join(current_chunk))
-            current_chunk = [p]
-            current_length = len(p)
-        else:
-            current_chunk.append(p)
-            current_length += len(p) + 2
-            
-    if current_chunk:
-        chunks.append("\n\n".join(current_chunk))
-
-    # Limitamos a un máximo de fragmentos para no saturar las APIs ni exceder tiempos
-    max_chunks = 4
-    if len(chunks) > max_chunks:
-        print(f"      [AVISO] Artículo excesivamente largo ({len(chunks)} fragmentos). Limitamos a los primeros {max_chunks} fragmentos.", flush=True)
-        chunks = chunks[:max_chunks]
 
     translated_chunks = []
     for i, chunk in enumerate(chunks):
@@ -853,7 +1016,7 @@ def translate_article(title, body, target_lang="eu"):
         translated_chunks.append(tr_chunk or chunk)
         # Delay de cortesía entre fragmentos; el retry gestiona rate limits reales
         time.sleep(0.3)
-            
+
     return title_tr, "\n\n".join(translated_chunks)
 
 

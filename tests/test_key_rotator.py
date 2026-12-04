@@ -1,7 +1,21 @@
 import time
 import unittest
-from scraper.key_rotator import get_next_key, report_key_rate_limited, is_key_cooling
+from scraper.key_rotator import (
+    get_next_key,
+    is_key_cooling,
+    report_key_rate_limited,
+    report_rate_limit_error,
+)
 from scraper.analyze_sentiment import translate_article_to_languages
+
+
+class FakeRateLimitError(Exception):
+    """Reproducimos el formato de error 429 que devuelve Groq."""
+
+    def __init__(self, message, status_code=429):
+        super().__init__(message)
+        self.message = message
+        self.status_code = status_code
 
 class TestKeyRotator(unittest.TestCase):
     def test_round_robin_rotation(self):
@@ -39,6 +53,34 @@ class TestKeyRotator(unittest.TestCase):
     def test_translate_article_to_languages_handles_empty(self):
         res = translate_article_to_languages("Título", "Cuerpo", target_langs=[])
         self.assertEqual(res, {})
+
+    def test_parse_duration_reads_groq_reset_formats(self):
+        from scraper.key_rotator import _parse_duration
+
+        self.assertAlmostEqual(_parse_duration("1h2m3.4s"), 3723.4)
+        self.assertAlmostEqual(_parse_duration("7m12.599s"), 432.599)
+        self.assertAlmostEqual(_parse_duration("2.5s"), 2.5)
+        self.assertAlmostEqual(_parse_duration("150ms"), 0.15)
+
+    def test_daily_quota_marks_key_unavailable_for_the_run(self):
+        error = FakeRateLimitError(
+            "Rate limit reached for model `qwen/qwen3.8-27b` on requests per day "
+            "(RPD): Limit 1000, Used 1000, Requested 1. Please try again in 2h3m4s."
+        )
+        applied = report_rate_limit_error("daily_key_test", error)
+        self.assertGreaterEqual(applied, 600)
+        self.assertTrue(is_key_cooling("daily_key_test"))
+        # Al quedar lejos el reset, el pool no ofrece la clave y dejamos de insistir
+        self.assertIsNone(get_next_key(["daily_key_test"], "daily_pool_test"))
+
+    def test_minute_limit_keeps_key_usable(self):
+        error = FakeRateLimitError(
+            "Rate limit reached for model `qwen/qwen3.8-27b` on requests per minute "
+            "(RPM): Limit 30, Used 30, Requested 1. Please try again in 2.5s."
+        )
+        applied = report_rate_limit_error("minute_key_test", error)
+        self.assertLess(applied, 10)
+        self.assertEqual(get_next_key(["minute_key_test"], "minute_pool_test"), "minute_key_test")
 
 if __name__ == '__main__':
     unittest.main()

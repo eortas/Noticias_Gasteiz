@@ -6,10 +6,20 @@ from datetime import datetime, date
 import re
 from groq import Groq
 from dotenv import load_dotenv
-from key_rotator import get_next_key
+from key_rotator import get_next_key, is_rate_limit_error, report_rate_limit_error
 from grammar_cleaner import fix_grammar_errors
 
 load_dotenv()
+
+# El resumen diario es una pieza de calidad: lo generamos con gpt-oss-120b para no gastar el cupo de qwen
+MODEL_SUMMARY = os.getenv("GROQ_MODEL_SUMMARY", "openai/gpt-oss-120b")
+
+
+def reasoning_body(model):
+    """Los gpt-oss razonan con low/medium/high; qwen acepta desactivar el razonamiento."""
+    if model.startswith("openai/gpt-oss"):
+        return {"reasoning_effort": "low"}
+    return {"reasoning_effort": "none"}
 
 def clean_thinking_tags(text):
     """Elimina bloques <think>...</think> que genera Qwen en modo thinking."""
@@ -37,6 +47,9 @@ def get_groq_client():
         return None
         
     api_key = get_next_key(valid_keys, "summary")
+    if not api_key:
+        print("ERROR: Todas las claves de Groq están agotadas o en enfriamiento.")
+        return None
     return Groq(api_key=api_key)
 
 def _title_words(title):
@@ -175,14 +188,14 @@ def summarize_chunk(client, chunk_items, chunk_num, total_chunks):
 
     print(f"  Procesando chunk {chunk_num}/{total_chunks} ({len(chunk_items)} noticias)...")
     completion = client.chat.completions.create(
-        model="qwen/qwen3.8-27b",
+        model=MODEL_SUMMARY,
         messages=[
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": user_prompt},
         ],
         temperature=0.3,
         max_tokens=512,
-        extra_body={"reasoning_effort": "none"}
+        extra_body=reasoning_body(MODEL_SUMMARY)
     )
     return clean_thinking_tags(completion.choices[0].message.content)
 
@@ -219,15 +232,15 @@ No incluyas firmas, ni menciones a Gasteiz Live. Limítate al resumen periodíst
 
     print("  Generando resumen final...")
     completion = client.chat.completions.create(
-        model="qwen/qwen3.8-27b",
+        model=MODEL_SUMMARY,
         messages=[
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": user_prompt},
         ],
         temperature=0.5,
         response_format={"type": "json_object"},
-        max_tokens=1024,
-        extra_body={"reasoning_effort": "none"}
+        max_tokens=2048,
+        extra_body=reasoning_body(MODEL_SUMMARY)
     )
     raw_response = clean_thinking_tags(completion.choices[0].message.content)
     result = json.loads(raw_response)
@@ -269,6 +282,9 @@ def generate_daily_summary(news_items):
                 break
             except Exception as e:
                 print(f"  Error en chunk {idx} (intento {attempt + 1}): {e}")
+                if client and is_rate_limit_error(e):
+                    report_rate_limit_error(getattr(client, "api_key", None), e)
+                    client = get_groq_client() or client
                 if attempt < max_retries - 1:
                     time.sleep(5)
         else:
@@ -298,6 +314,9 @@ def generate_daily_summary(news_items):
                 return {'title': title, 'body': summary}
         except Exception as e:
             print(f"Error generando síntesis (intento {attempt + 1}): {e}")
+            if client and is_rate_limit_error(e):
+                report_rate_limit_error(getattr(client, "api_key", None), e)
+                client = get_groq_client() or client
             if attempt < max_retries - 1:
                 time.sleep(5)
 
@@ -338,15 +357,15 @@ No incluyas firmas, ni menciones a Gasteiz Live. Limítate al resumen periodíst
 
     print("  Ampliando resumen existente con nuevas noticias...")
     completion = client.chat.completions.create(
-        model="qwen/qwen3.8-27b",
+        model=MODEL_SUMMARY,
         messages=[
             {"role": "system", "content": system_prompt},
             {"role": "user", "content": user_prompt},
         ],
         temperature=0.5,
         response_format={"type": "json_object"},
-        max_tokens=1500,
-        extra_body={"reasoning_effort": "none"}
+        max_tokens=2500,
+        extra_body=reasoning_body(MODEL_SUMMARY)
     )
     raw_response = clean_thinking_tags(completion.choices[0].message.content)
     result = json.loads(raw_response)
@@ -375,6 +394,9 @@ def incremental_summary(client, existing_summary, new_news_items):
                 break
             except Exception as e:
                 print(f"  Error en chunk {idx} (intento {attempt + 1}): {e}")
+                if client and is_rate_limit_error(e):
+                    report_rate_limit_error(getattr(client, "api_key", None), e)
+                    client = get_groq_client() or client
                 if attempt < max_retries - 1:
                     time.sleep(5)
         else:
@@ -409,6 +431,9 @@ def incremental_summary(client, existing_summary, new_news_items):
                 return new_title, new_body
         except Exception as e:
             print(f"Error ampliando resumen (intento {attempt + 1}): {e}")
+            if client and is_rate_limit_error(e):
+                report_rate_limit_error(getattr(client, "api_key", None), e)
+                client = get_groq_client() or client
             if attempt < max_retries - 1:
                 time.sleep(5)
 

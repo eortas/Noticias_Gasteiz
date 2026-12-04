@@ -5,10 +5,20 @@ import random
 import re
 from groq import Groq
 from dotenv import load_dotenv
-from key_rotator import get_next_key
+from key_rotator import get_next_key, is_rate_limit_error, report_rate_limit_error
 
 # Cargar variables de entorno
 load_dotenv()
+
+# La detección de publirreportajes no necesita el modelo grande: la llevamos a un cupo distinto
+MODEL_FILTER = os.getenv("GROQ_MODEL_FILTER", "openai/gpt-oss-20b")
+
+
+def reasoning_body(model):
+    """Los gpt-oss razonan con low/medium/high; qwen acepta desactivar el razonamiento."""
+    if model.startswith("openai/gpt-oss"):
+        return {"reasoning_effort": "low"}
+    return {"reasoning_effort": "none"}
 
 def clean_thinking_tags(text):
     """Elimina bloques <think>...</think> que genera Qwen en modo thinking."""
@@ -37,15 +47,12 @@ def get_groq_client():
     if not valid_keys:
         return None
     api_key = get_next_key(valid_keys, "sponsored")
+    if not api_key:
+        return None
     return Groq(api_key=api_key)
 
 def check_sponsored_llm(title, body):
-    """Envía la noticia a Qwen para determinar si es un publirreportaje o patrocinio encubierto."""
-    client = get_groq_client()
-    if not client:
-        print("    [AVISO] No hay claves de Groq disponibles. Se saltará la detección de patrocinados.")
-        return False, "No key available"
-
+    """Envía la noticia a gpt-oss para determinar si es un publirreportaje o patrocinio encubierto."""
     content = f"Título: {title}\n\nCuerpo:\n{body[:1500]}"
 
     system_prompt = """Eres un periodista de investigación y director editorial sumamente crítico. Tu tarea es analizar una noticia local de Vitoria-Gasteiz y determinar si se trata de un "publirreportaje encubierto" o "noticia patrocinada encubierta" (advertorial).
@@ -66,16 +73,21 @@ No devuelvas ninguna otra explicación, ni bloques de código markdown, solo el 
 
     max_retries = 3
     for attempt in range(max_retries):
+        client = get_groq_client()
+        if not client:
+            print("    [AVISO] No hay claves de Groq disponibles. Se saltará la detección de patrocinados.")
+            return False, "No key available"
+        api_key = getattr(client, "api_key", None)
         try:
             completion = client.chat.completions.create(
-                model="qwen/qwen3.8-27b",
+                model=MODEL_FILTER,
                 messages=[
                     {"role": "system", "content": system_prompt},
                     {"role": "user", "content": content}
                 ],
                 temperature=0.0,
                 response_format={"type": "json_object"},
-                extra_body={"reasoning_effort": "none"}
+                extra_body=reasoning_body(MODEL_FILTER)
             )
             
             response_text = completion.choices[0].message.content
@@ -91,6 +103,8 @@ No devuelvas ninguna otra explicación, ni bloques de código markdown, solo el 
             data = json.loads(clean_text)
             return data.get("is_sponsored", False), data.get("reason", "")
         except Exception as e:
+            if api_key and is_rate_limit_error(e):
+                report_rate_limit_error(api_key, e)
             print(f"    [AVISO] Intento {attempt + 1} de detección de patrocinado falló: {e}")
             if attempt < max_retries - 1:
                 time.sleep(2)

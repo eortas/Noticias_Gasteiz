@@ -8,11 +8,21 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from groq import Groq
 from dotenv import load_dotenv
-from key_rotator import get_next_key
+from key_rotator import get_next_key, is_rate_limit_error, report_rate_limit_error
 from analyze_sentiment import analyze_sentiment
 
 # Cargar variables de entorno
 load_dotenv()
+
+# La verificación de duplicados va a un modelo distinto para liberar cupo de qwen
+MODEL_GROUP = os.getenv("GROQ_MODEL_GROUP", "openai/gpt-oss-20b")
+
+
+def reasoning_body(model):
+    """Los gpt-oss razonan con low/medium/high; qwen acepta desactivar el razonamiento."""
+    if model.startswith("openai/gpt-oss"):
+        return {"reasoning_effort": "low"}
+    return {"reasoning_effort": "none"}
 
 
 def harmonize_group_sentiments(items):
@@ -211,15 +221,12 @@ def get_groq_client():
         return None
     
     api_key = get_next_key(valid_keys, "group")
+    if not api_key:
+        return None
     return Groq(api_key=api_key)
 
 def verify_group_with_llm(group):
     """Envía el grupo de noticias sospechosas al LLM para validar si son la misma historia."""
-    client = get_groq_client()
-    if not client:
-        print("    [AVISO] No hay claves de Groq disponibles. Se saltará la verificación por IA.")
-        return None
-
     # Preparar el contenido del prompt con los detalles de las noticias
     content = "Analiza estas noticias locales y dinos cuáles describen EXACTAMENTE el mismo suceso:\n\n"
     for item in group:
@@ -247,16 +254,21 @@ No devuelvas ninguna otra explicación, ni bloques de código markdown, solo el 
 
     max_retries = 3
     for attempt in range(max_retries):
+        client = get_groq_client()
+        if not client:
+            print("    [AVISO] No hay claves de Groq disponibles. Se saltará la verificación por IA.")
+            return None
+        api_key = getattr(client, "api_key", None)
         try:
             completion = client.chat.completions.create(
-                model="qwen/qwen3.8-27b",
+                model=MODEL_GROUP,
                 messages=[
                     {"role": "system", "content": system_prompt},
                     {"role": "user", "content": content}
                 ],
                 temperature=0.1,
                 response_format={"type": "json_object"},
-                extra_body={"reasoning_effort": "none"}
+                extra_body=reasoning_body(MODEL_GROUP)
             )
             
             response_text = completion.choices[0].message.content
@@ -272,7 +284,9 @@ No devuelvas ninguna otra explicación, ni bloques de código markdown, solo el 
             data = json.loads(clean_text)
             return data.get("subgroups", [])
         except Exception as e:
-            print(f"    [AVISO] Intento {attempt + 1} fallido llamando a Groq (Qwen): {e}")
+            if api_key and is_rate_limit_error(e):
+                report_rate_limit_error(api_key, e)
+            print(f"    [AVISO] Intento {attempt + 1} fallido llamando a Groq ({MODEL_GROUP}): {e}")
             if attempt < max_retries - 1:
                 time.sleep(2)
     return None
