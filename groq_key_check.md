@@ -1,6 +1,6 @@
 # Groq key check
 
-- Fecha UTC: `2026-12-04T12:55:44.704394+00:00`
+- Fecha UTC: `2026-12-04T13:01:36.711789+00:00`
 - Modelo: `qwen/qwen3.8-27b`
 - Secrets declarados: **43**
 - Secrets con valor: **30**
@@ -8,6 +8,9 @@
 - Responden 200: **25**
 - Restringidas (`organization_restricted`): **5**
 - Rate limited (429): **0**
+
+- Ráfaga de prueba: **6** peticiones con `DEDUPLICITY1`
+- Claves que comparten organización con `DEDUPLICITY1`: **1**
 
 | Secret | Fingerprint | HTTP | Code | Req limit | Req remaining | Req reset | Tok limit | Tok remaining | Tok reset |
 |---|---|---|---|---:|---:|---|---:|---:|---|
@@ -24,7 +27,7 @@
 | `GROQ_VALORACION1` | `1161e7008d` | HTTP 400 | organization_restricted |  |  |  |  |  |  |
 | `GROQ_VALORACION2` | `d17960fa96` | HTTP 400 | organization_restricted |  |  |  |  |  |  |
 | `GROQ_TITULARES` | `32286f76b2` | HTTP 400 | organization_restricted |  |  |  |  |  |  |
-| `GROQ_EXTRA1` | `2383e57a57` | HTTP 200 |  | 1000 | 998 | 2m52.8s | 8000 | 7982 | 134ms |
+| `GROQ_EXTRA1` | `2383e57a57` | HTTP 200 |  | 1000 | 999 | 1m26.4s | 8000 | 7982 | 134ms |
 | `GROQ_EXTRA2` | `3b4e328398` | HTTP 200 |  | 1000 | 999 | 1m26.4s | 8000 | 7982 | 134ms |
 | `GROQ_EXTRA3` | `39df60f715` | HTTP 200 |  | 1000 | 999 | 1m26.4s | 8000 | 7982 | 134ms |
 | `GROQ_EXTRA4` | `cd23672083` | HTTP 200 |  | 1000 | 999 | 1m26.4s | 8000 | 7982 | 134ms |
@@ -55,4 +58,59 @@
 | `DEDUPLICITY1` | `d76b0cb581` | HTTP 200 |  | 1000 | 999 | 1m26.4s | 8000 | 7982 | 134ms |
 | `DEDUPLICITY2` | `ee61023354` | HTTP 200 |  | 1000 | 999 | 1m26.4s | 8000 | 7982 | 134ms |
 
-> El API de Groq no expone el ID de organización. Para contar organizaciones, revisa la consola o compara los contadores `remaining` entre claves.
+## Prueba de organización
+
+Medimos el contador `x-ratelimit-remaining-requests` antes y después de 6 peticiones seguidas con `DEDUPLICITY1`. Las claves de la misma organización comparten contador, así que bajan al menos 6 unidades.
+
+| Secret | Antes | Después | Delta |
+|---|---:|---:|---:|
+| `GROQ_REWRITE_KEY` | 998 | 997 | 1 |
+| `GROQ_REWRITE_2` | 998 | 997 | 1 |
+| `GROQ_REWRITE_3` | 998 | 997 | 1 |
+| `groq_KEY` | 998 | 997 | 1 |
+| `GROQ_TRANSLATION_KEY` | 998 | 997 | 1 |
+| `GROQ_POLISH_KEY` | 998 | 997 | 1 |
+| `GROQ_POLISH2` | 998 | 997 | 1 |
+| `GROQ_EUSKERA2` | 998 | 997 | 1 |
+| `GROQ_RESUMEN` | 998 | 997 | 1 |
+| `GROQ_EXTRA1` | 998 | 997 | 1 |
+| `GROQ_EXTRA2` | 998 | 997 | 1 |
+| `GROQ_EXTRA3` | 998 | 997 | 1 |
+| `GROQ_EXTRA4` | 998 | 997 | 1 |
+| `TRADUCCION_EUSKARA1` | 998 | 997 | 1 |
+| `TRADUCCION_EUSKARA2` | 998 | 997 | 1 |
+| `TRADUCCION_POLACO1` | 998 | 997 | 1 |
+| `TRADUCCION_POLACO2` | 998 | 997 | 1 |
+| `TRADUCCION_FRANCAIS` | 998 | 997 | 1 |
+| `TRADUCCION_FRANCAIS2` | 998 | 997 | 1 |
+| `TRADUCCION_FRANCAIS3` | 998 | 997 | 1 |
+| `TRADUCCION_FRANCAIS4` | 998 | 997 | 1 |
+| `TRADUCCION_ENGLISH1` | 998 | 997 | 1 |
+| `TRADUCCION_ENGLISH2` | 998 | 997 | 1 |
+| `DEDUPLICITY1` | 998 | 991 | 7 |
+| `DEDUPLICITY2` | 998 | 997 | 1 |
+
+### Cabeceras de la clave de referencia
+
+- `CF-RAY`: `a64b002bffd6b332-PDX`
+- `Cache-Control`: `private, max-age=0, no-store, no-cache, must-revalidate`
+- `Connection`: `close`
+- `Content-Length`: `569`
+- `Content-Type`: `application/json`
+- `Date`: `Fri, 04 Dec 2026 13:01:36 GMT`
+- `Server`: `cloudflare`
+- `Strict-Transport-Security`: `max-age=15552000`
+- `alt-svc`: `h3=":443"; ma=86400`
+- `cf-cache-status`: `DYNAMIC`
+- `set-cookie`: `__cf_bm=6o6keVD3KI7snqVVDS2mXABx0uH6Y4qfMVMmvgsdAqo-1796389295.9914935-1.0.1.1-KoQUsefjieYn07nzQ3qGg2GItIlqs0q8o9o0Bq5p_GnvQlk6nwV_2WSQrlxCzs7HlLsh3Ok23CTXeyqH2QFrp_2uD8NwflzXrLbo.3y9fSnQCzXKm2ECVxenyIsYS26j; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=groq.com; Expires=Fri, 04 Dec 2026 13:31:36 GMT`
+- `vary`: `Origin`
+- `x-groq-region`: `geg`
+- `x-ratelimit-limit-requests`: `1000`
+- `x-ratelimit-limit-tokens`: `8000`
+- `x-ratelimit-remaining-requests`: `991`
+- `x-ratelimit-remaining-tokens`: `7986`
+- `x-ratelimit-reset-requests`: `12m57.599s`
+- `x-ratelimit-reset-tokens`: `105ms`
+- `x-request-id`: `req_01m90janw4ejjrqpym1aed5kbb`
+
+> Si todas las claves muestran un delta de 1 a 2 (su propia petición), cada clave tiene su propia organización. Si varias comparten un delta grande, comparten organización y, por tanto, cuota diaria.
