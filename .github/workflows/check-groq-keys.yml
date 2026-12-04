@@ -68,6 +68,7 @@ jobs:
           python -u - <<'PY'
           import os
           import json
+          import time
           import hashlib
           import urllib.request
           import urllib.error
@@ -240,6 +241,93 @@ jobs:
               if len(names) > 1:
                   print(f"shared_key {fingerprint}: {', '.join(names)}")
 
+          working_names = [row[0] for row in ok]
+          REFERENCE_KEY = "DEDUPLICITY1"
+          BURST = 6
+
+          def probe(name):
+              key = (os.getenv(name) or "").strip()
+              request = urllib.request.Request(
+                  "https://api.groq.com/openai/v1/chat/completions",
+                  data=json.dumps({
+                      "model": MODEL,
+                      "messages": [{"role": "user", "content": "ping"}],
+                      "max_tokens": 1,
+                      "temperature": 0,
+                  }).encode(),
+                  headers={
+                      "Authorization": f"Bearer {key}",
+                      "Content-Type": "application/json",
+                      "User-Agent": "gha-groq-org-check",
+                  },
+                  method="POST",
+              )
+              try:
+                  with urllib.request.urlopen(request, timeout=30) as response:
+                      return (
+                          "HTTP 200",
+                          response.headers.get("x-ratelimit-remaining-requests", ""),
+                          dict(response.headers),
+                      )
+              except urllib.error.HTTPError as error:
+                  return (
+                      f"HTTP {error.code}",
+                      error.headers.get("x-ratelimit-remaining-requests", ""),
+                      dict(error.headers),
+                  )
+              except Exception as error:
+                  return (f"ERROR {type(error).__name__}", "", {})
+
+          def remaining_int(value):
+              try:
+                  return int(str(value).strip())
+              except Exception:
+                  return None
+
+          before = {name: None for name in working_names}
+          after = {name: None for name in working_names}
+          deltas = {name: None for name in working_names}
+          same_org = []
+          reference_headers = {}
+          burst_status = []
+
+          if REFERENCE_KEY in working_names:
+              for name in working_names:
+                  _, remaining, _ = probe(name)
+                  before[name] = remaining_int(remaining)
+                  time.sleep(0.05)
+
+              for _ in range(BURST):
+                  status, _, _ = probe(REFERENCE_KEY)
+                  burst_status.append(status)
+                  time.sleep(0.25)
+
+              for name in working_names:
+                  _, remaining, headers = probe(name)
+                  after[name] = remaining_int(remaining)
+                  if name == REFERENCE_KEY:
+                      reference_headers = headers
+                  time.sleep(0.05)
+
+              for name in working_names:
+                  if before[name] is not None and after[name] is not None:
+                      deltas[name] = before[name] - after[name]
+
+              same_org = [
+                  name for name in working_names
+                  if (deltas.get(name) or 0) >= BURST
+              ]
+          print()
+          print(
+              f"burst={BURST} on {REFERENCE_KEY} ({', '.join(sorted(set(burst_status)))})"
+          )
+          print(f"keys_sharing_org_with_{REFERENCE_KEY}={len(same_org)}: {same_org}")
+          for name in working_names:
+              print(
+                  f"  delta {name}: before={before[name]} after={after[name]} "
+                  f"delta={deltas[name]}"
+              )
+
           step_summary = os.environ.get("GITHUB_STEP_SUMMARY")
           if step_summary:
               with open(step_summary, "a", encoding="utf-8") as summary:
@@ -250,6 +338,14 @@ jobs:
                   summary.write(f"- Responden 200: **{len(ok)}**\n")
                   summary.write(f"- Restringidas (`organization_restricted`): **{len(restricted)}**\n")
                   summary.write(f"- Rate limited (429): **{len(rate_limited)}**\n\n")
+                  summary.write(f"- Ráfaga de prueba: **{BURST}** peticiones con `{REFERENCE_KEY}`\n")
+                  summary.write(f"- Claves que comparten organización con `{REFERENCE_KEY}`: **{len(same_org)}**\n\n")
+                  summary.write("| Secret | Antes | Después | Delta |\n")
+                  summary.write("|---|---:|---:|---:|\n")
+                  for name in working_names:
+                      summary.write(
+                          f"| `{name}` | {before[name]} | {after[name]} | {deltas[name]} |\n"
+                      )
                   summary.write("| Secret | Fingerprint | HTTP | Code | Req limit | Req remaining | Req reset |\n")
                   summary.write("|---|---|---|---|---:|---:|---|\n")
                   for row in rows:
@@ -276,6 +372,12 @@ jobs:
               report.write(f"- Restringidas (`organization_restricted`): **{len(restricted)}**\n")
               report.write(f"- Rate limited (429): **{len(rate_limited)}**\n\n")
               report.write(
+                  f"- Ráfaga de prueba: **{BURST}** peticiones con `{REFERENCE_KEY}`\n"
+              )
+              report.write(
+                  f"- Claves que comparten organización con `{REFERENCE_KEY}`: **{len(same_org)}**\n\n"
+              )
+              report.write(
                   "| Secret | Fingerprint | HTTP | Code | Req limit | Req remaining | Req reset | Tok limit | Tok remaining | Tok reset |\n"
               )
               report.write("|---|---|---|---|---:|---:|---|---:|---:|---|\n")
@@ -285,8 +387,27 @@ jobs:
                       f"{row[4]} | {row[5]} | {row[6]} | {row[7]} | {row[8]} | {row[9]} |\n"
                   )
               report.write(
-                  "\n> El API de Groq no expone el ID de organización. "
-                  "Para contar organizaciones, revisa la consola o compara los contadores `remaining` entre claves.\n"
+                  "\n## Prueba de organización\n\n"
+              )
+              report.write(
+                  f"Medimos el contador `x-ratelimit-remaining-requests` antes y después de "
+                  f"{BURST} peticiones seguidas con `{REFERENCE_KEY}`. "
+                  "Las claves de la misma organización comparten contador, así que bajan "
+                  f"al menos {BURST} unidades.\n\n"
+              )
+              report.write("| Secret | Antes | Después | Delta |\n")
+              report.write("|---|---:|---:|---:|\n")
+              for name in working_names:
+                  report.write(
+                      f"| `{name}` | {before[name]} | {after[name]} | {deltas[name]} |\n"
+                  )
+              report.write("\n### Cabeceras de la clave de referencia\n\n")
+              for header, value in sorted(reference_headers.items()):
+                  report.write(f"- `{header}`: `{value}`\n")
+              report.write(
+                  "\n> Si todas las claves muestran un delta de 1 a 2 (su propia petición), cada clave "
+                  "tiene su propia organización. Si varias comparten un delta grande, comparten "
+                  "organización y, por tanto, cuota diaria.\n"
               )
           print(f"\nResultado guardado en {report_path}")
           PY
@@ -302,5 +423,11 @@ jobs:
             exit 0
           fi
           git commit -m "Groq key check [skip ci]"
-          git pull --rebase --autostash origin main
-          git push
+          for attempt in 1 2 3; do
+            git pull --rebase --autostash origin main || true
+            if git push; then
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1
