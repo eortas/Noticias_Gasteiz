@@ -412,6 +412,113 @@ jobs:
           print(f"\nResultado guardado en {report_path}")
           PY
 
+      - name: Model smoke test
+        env:
+          DEDUPLICITY1: ${{ secrets.DEDUPLICITY1 }}
+        run: |
+          python -u - <<'PY'
+          import json
+          import os
+          import time
+          import urllib.request
+          import urllib.error
+
+          key = (os.getenv("DEDUPLICITY1") or "").strip()
+          if not key:
+              print("Sin DEDUPLICITY1: no se puede probar modelos")
+              raise SystemExit(0)
+
+          def call(model, messages, extra=None, json_mode=True):
+              body = {
+                  "model": model,
+                  "messages": messages,
+                  "temperature": 0,
+                  "max_tokens": 300,
+              }
+              if json_mode:
+                  body["response_format"] = {"type": "json_object"}
+              if extra:
+                  body.update(extra)
+              request = urllib.request.Request(
+                  "https://api.groq.com/openai/v1/chat/completions",
+                  data=json.dumps(body).encode(),
+                  headers={
+                      "Authorization": f"Bearer {key}",
+                      "Content-Type": "application/json",
+                      "User-Agent": "gha-model-smoke",
+                  },
+                  method="POST",
+              )
+              started = time.time()
+              try:
+                  with urllib.request.urlopen(request, timeout=45) as response:
+                      data = json.loads(response.read().decode())
+                      content = (data["choices"][0]["message"].get("content") or "").strip()
+                      return response.status, content, time.time() - started
+              except urllib.error.HTTPError as error:
+                  return error.code, error.read().decode()[:200], time.time() - started
+              except Exception as error:
+                  return None, f"{type(error).__name__}: {error}", time.time() - started
+
+          rows = []
+
+          for model in ("openai/gpt-oss-20b", "openai/gpt-oss-120b"):
+              status, content, elapsed = call(
+                  model,
+                  [{"role": "user", "content": "Devuelve únicamente este JSON: {\"ok\": true}"}],
+                  extra={"reasoning_effort": "low"},
+              )
+              try:
+                  parsed = json.loads(content)
+                  json_ok = "sí" if "ok" in parsed else "json sin ok"
+              except Exception:
+                  json_ok = "no"
+              rows.append((model, status, json_ok, "-", elapsed, content[:80]))
+
+          status, content, elapsed = call(
+              "qwen/qwen3.8-27b",
+              [{"role": "user", "content": "Devuelve únicamente este JSON: {\"ok\": true}"}],
+              extra={"reasoning_effort": "none"},
+          )
+          try:
+              parsed = json.loads(content)
+              json_ok = "sí" if "ok" in parsed else "json sin ok"
+          except Exception:
+              json_ok = "no"
+          rows.append(("qwen/qwen3.8-27b", status, json_ok, "-", elapsed, content[:80]))
+
+          status, content, elapsed = call(
+              "qwen/qwen3.8-27b",
+              [{
+                  "role": "user",
+                  "content": (
+                      "Translate into English using exactly these markers:\n"
+                      "<<<TITLE>>>\n<translated title>\n<<<BODY>>>\n<translated body>\n\n"
+                      "TITLE (Spanish): Hola mundo\n\nBODY (Spanish): Esto es una prueba."
+                  ),
+              }],
+              extra={"reasoning_effort": "none"},
+              json_mode=False,
+          )
+          markers_ok = "sí" if ("<<<TITLE>>>" in content and "<<<BODY>>>" in content) else "no"
+          rows.append(("qwen/qwen3.8-27b (marcadores)", status, "-", markers_ok, elapsed, content[:80]))
+
+          print(f"{'modelo':32} {'http':>5} {'json':>8} {'marcadores':>10} {'seg':>6}")
+          for model, status, json_ok, markers_ok, elapsed, preview in rows:
+              print(f"{model:32} {str(status):>5} {json_ok:>8} {markers_ok:>10} {elapsed:6.1f}  {preview}")
+
+          if os.path.exists("groq_key_check.md"):
+              with open("groq_key_check.md", "a", encoding="utf-8") as report:
+                  report.write("\n## Prueba de modelos\n\n")
+                  report.write("| Modelo | HTTP | JSON válido | Marcadores | Segundos | Respuesta |\n")
+                  report.write("|---|---|---:|---:|---:|---|\n")
+                  for model, status, json_ok, markers_ok, elapsed, preview in rows:
+                      clean = preview.replace("|", "/").replace("\n", " ")
+                      report.write(
+                          f"| `{model}` | {status} | {json_ok} | {markers_ok} | {elapsed:.1f} | {clean} |\n"
+                      )
+          PY
+
       - name: Commit result
         if: always()
         run: |
