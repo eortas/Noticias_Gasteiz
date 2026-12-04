@@ -412,6 +412,113 @@ jobs:
           print(f"\nResultado guardado en {report_path}")
           PY
 
+      - name: Cross-model quota test
+        env:
+          DEDUPLICITY1: ${{ secrets.DEDUPLICITY1 }}
+        run: |
+          python -u - <<'PY'
+          import json
+          import os
+          import time
+          import urllib.request
+          import urllib.error
+
+          key = (os.getenv("DEDUPLICITY1") or "").strip()
+          if not key:
+              print("Sin DEDUPLICITY1: no se puede hacer la prueba cruzada")
+              raise SystemExit(0)
+
+          def call(model):
+              body = {
+                  "model": model,
+                  "messages": [{"role": "user", "content": "ping"}],
+                  "max_tokens": 5,
+                  "temperature": 0,
+              }
+              request = urllib.request.Request(
+                  "https://api.groq.com/openai/v1/chat/completions",
+                  data=json.dumps(body).encode(),
+                  headers={
+                      "Authorization": f"Bearer {key}",
+                      "Content-Type": "application/json",
+                      "User-Agent": "gha-cross-model-quota",
+                  },
+                  method="POST",
+              )
+              try:
+                  with urllib.request.urlopen(request, timeout=30) as response:
+                      headers = response.headers
+                      return (
+                          response.status,
+                          headers.get("x-ratelimit-remaining-requests", ""),
+                          headers.get("x-ratelimit-limit-requests", ""),
+                      )
+              except urllib.error.HTTPError as error:
+                  return (
+                      error.code,
+                      error.headers.get("x-ratelimit-remaining-requests", ""),
+                      error.headers.get("x-ratelimit-limit-requests", ""),
+                  )
+
+          def remaining(value):
+              try:
+                  return int(str(value).strip())
+              except Exception:
+                  return None
+
+          QWEN = "qwen/qwen3.8-27b"
+          OSS = "openai/gpt-oss-20b"
+          BURST = 5
+
+          _, qwen_before_raw, qwen_limit = call(QWEN)
+          time.sleep(0.5)
+          _, oss_before_raw, oss_limit = call(OSS)
+          time.sleep(0.5)
+
+          for _ in range(BURST):
+              call(OSS)
+              time.sleep(0.4)
+
+          time.sleep(0.5)
+          _, qwen_after_raw, _ = call(QWEN)
+          time.sleep(0.5)
+          _, oss_after_raw, _ = call(OSS)
+
+          qwen_before = remaining(qwen_before_raw)
+          qwen_after = remaining(qwen_after_raw)
+          oss_before = remaining(oss_before_raw)
+          oss_after = remaining(oss_after_raw)
+
+          qwen_delta = None if None in (qwen_before, qwen_after) else qwen_before - qwen_after
+          oss_delta = None if None in (oss_before, oss_after) else oss_before - oss_after
+
+          if qwen_delta == 1 and (oss_delta or 0) >= BURST:
+              verdict = "CUOTAS INDEPENDIENTES POR MODELO"
+          elif qwen_delta is not None and qwen_delta >= BURST:
+              verdict = "CUOTA COMPARTIDA ENTRE MODELOS"
+          else:
+              verdict = "RESULTADO NO CONCLUYENTE"
+
+          print(f"límite qwen={qwen_limit} límite gpt-oss={oss_limit}")
+          print(f"qwen: antes={qwen_before} después={qwen_after} delta={qwen_delta}")
+          print(f"gpt-oss: antes={oss_before} después={oss_after} delta={oss_delta}")
+          print(f"ráfaga en gpt-oss: {BURST}")
+          print(f"VEREDICTO: {verdict}")
+
+          if os.path.exists("groq_key_check.md"):
+              with open("groq_key_check.md", "a", encoding="utf-8") as report:
+                  report.write("\n## Prueba cruzada de cupos\n\n")
+                  report.write(
+                      f"Lanzamos {BURST} peticiones a `{OSS}` y medimos el contador "
+                      f"de `{QWEN}` antes y después.\n\n"
+                  )
+                  report.write("| Modelo | Antes | Después | Delta |\n")
+                  report.write("|---|---:|---:|---:|\n")
+                  report.write(f"| `{QWEN}` | {qwen_before} | {qwen_after} | {qwen_delta} |\n")
+                  report.write(f"| `{OSS}` | {oss_before} | {oss_after} | {oss_delta} |\n")
+                  report.write(f"\n**Veredicto:** {verdict}\n")
+          PY
+
       - name: Model smoke test
         env:
           DEDUPLICITY1: ${{ secrets.DEDUPLICITY1 }}
