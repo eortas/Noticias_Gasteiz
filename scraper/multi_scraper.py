@@ -1004,7 +1004,7 @@ class MultiScraper:
                     if not body:
                         paragraphs = [line.strip() for line in markdown.split('\n') if line.strip() and not line.strip().startswith('#') and not line.strip().startswith('!') and not line.strip().startswith('[')]
                         if paragraphs:
-                            body = "\n\n".join(paragraphs[:10])
+                            body = "\n\n".join(paragraphs[:60])
                     if not image_url:
                         # Intento A: Regex de imagen Markdown estándar
                         match = re.search(r'!\[.*?\]\((https?://.*?)\)', markdown)
@@ -1345,18 +1345,27 @@ class MultiScraper:
                         text = f"• {text}"
                     clean_p.append(text)
         
-        # Regla estricta del usuario: si aparece "Gasteiz Hoy" en la segunda mitad del artículo, borrar desde ahí hasta el final.
+        # Regla conservadora: solo cortar si la frase de "Gasteiz Hoy" es un autobombo
+        # de despedida (último párrafo o penúltimo), no si aparece citado legítimamente.
         cut_index = len(clean_p)
-        for i, p in enumerate(clean_p):
-            if i >= len(clean_p) * 0.5 and "gasteiz hoy" in p.lower():
-                cut_index = i
-                break
-                
+        for i in range(len(clean_p) - 1, -1, -1):
+            p = clean_p[i]
+            if "gasteiz hoy" in p.lower():
+                # Solo cortar si está en los últimos 2 párrafos y es una frase corta de despedida
+                if i >= len(clean_p) - 2 and len(p) < 120:
+                    cut_index = i
+                    break
+                # Si aparece antes pero es solo un fragmento corto de cierre, también cortar
+                if i >= len(clean_p) - 3 and len(p) < 80 and any(
+                    w in p.lower() for w in ['síguenos', 'suscríbete', 'leer más', 'redes sociales']
+                ):
+                    cut_index = i
+                    break
         if cut_index < len(clean_p):
             clean_p = clean_p[:cut_index]
 
         # Limitamos el número de párrafos a un máximo razonable para evitar guías masivas
-        max_paragraphs = 20
+        max_paragraphs = 80
         if len(clean_p) > max_paragraphs:
             clean_p = clean_p[:max_paragraphs]
 
