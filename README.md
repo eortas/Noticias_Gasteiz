@@ -20,6 +20,7 @@ graph TD
     F --> G[Actualización RSS Podcast: update_podcast.py]
     G --> H[Notificaciones Telegram: enviar_telegram.py]
     H --> I[Reparación de Imágenes: fix_missing_images_ddg.py]
+    I --> J[Feed RSS: generate_rss.py]
 ```
 
 ### 1. Recopilación y Deduplicación Inicial
@@ -57,6 +58,12 @@ graph TD
 
 ### 9. Corrección de Imágenes ([fix_missing_images_ddg.py](file:///c:/Users/ortas/OneDrive/Documentos/Noticias_Gasteiz/scraper/fix_missing_images_ddg.py))
 - Busca y asigna de manera autónoma imágenes ilustrativas utilizando la API de búsqueda de DuckDuckGo para aquellas noticias que carezcan de miniatura original.
+
+### 10. Feed RSS ([generate_rss.py](file:///c:/Users/ortas/OneDrive/Documentos/Noticias_Gasteiz/scraper/generate_rss.py))
+- Genera un feed RSS 2.0 en castellano (`rss.xml` en la raíz del sitio) a partir de `data/news.json`.
+- Incluye título, enlace, fecha de publicación, autor, categoría, descripción completa y imagen de cada noticia.
+- Listo para suscribirse desde cualquier lector de feeds de Android (Feedly, Inoreader, NewsFlash, etc.).
+- Se auto-detecta en el portal mediante el enlace `<link rel="alternate" type="application/rss+xml">` de `index.html`.
 
 ---
 

@@ -52,6 +52,7 @@ if __name__ == "__main__":
         "scraper/update_mood.py",
         "scraper/generate_summary.py",
         "scraper/update_podcast.py",
+        "scraper/generate_rss.py",
         "scraper/enviar_telegram.py"
     ]
     
