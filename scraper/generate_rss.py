@@ -113,8 +113,10 @@ def build_rss(news):
     for item in items:
         title = item.get("title") or "Noticia"
         body = item.get("body") or ""
-        link = item.get("url") or ""
-        guid = item.get("id") or link
+        item_id = item.get("id") or ""
+        # Enlace a la noticia reescrita en la web propia de Gasteiz Live, no al medio original
+        link = f"{SITE_URL}/?id={item_id}" if item_id else SITE_URL
+        guid = link
         pub_date = rfc2822(item.get("date"))
         source = item.get("source") or "Gasteiz Live"
         category = item.get("source_section") or item.get("category") or "Actualidad"
@@ -123,7 +125,7 @@ def build_rss(news):
         lines.append("    <item>")
         lines.append(f"      <title>{html.escape(title, quote=True)}</title>")
         lines.append(f"      <link>{html.escape(link, quote=True)}</link>")
-        lines.append(f"      <guid isPermaLink=\"false\">{html.escape(guid, quote=True)}</guid>")
+        lines.append(f"      <guid isPermaLink=\"true\">{html.escape(guid, quote=True)}</guid>")
         lines.append(f"      <pubDate>{pub_date}</pubDate>")
         lines.append(f"      <author>{html.escape(source, quote=True)}</author>")
         lines.append(f"      <category>{html.escape(category, quote=True)}</category>")

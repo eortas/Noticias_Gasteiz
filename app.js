@@ -1494,6 +1494,16 @@ document.addEventListener('DOMContentLoaded', () => {
             renderNewsFeed();
             renderMoodWidget(moodHistoryData);
             updatePodcastPlayer();
+
+            // Abrir detalle directo si se accede con ?id=<id> (ej. desde el feed RSS)
+            const params = new URLSearchParams(window.location.search);
+            const idParam = params.get('id');
+            if (idParam) {
+                const item = newsData.find(n => n.id === idParam);
+                if (item) {
+                    showDetail(idParam);
+                }
+            }
         } catch (error) {
             console.error("Error loading data:", error);
             const grid = document.getElementById('news-grid');
