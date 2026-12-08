@@ -6,7 +6,7 @@
     <link>https://gasteizlive.vercel.app</link>
     <description>Últimas noticias de Vitoria-Gasteiz y Álava en castellano, analizadas por Inteligencia Artificial.</description>
     <language>es-ES</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:33:21 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:02:00 GMT</lastBuildDate>
     <generator>Gasteiz Live</generator>
     <ttl>60</ttl>
     <image>
@@ -14,6 +14,22 @@
       <title>Gasteiz Live – Noticias de Vitoria-Gasteiz (ES)</title>
       <link>https://gasteizlive.vercel.app</link>
     </image>
+    <item>
+      <title>Vascos embarazadas tendrán protocolo de parto unificado para asegurar sus decisiones durante el alumbramiento</title>
+      <link>https://gasteizlive.vercel.app/?id=e14b12db87</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=e14b12db87</guid>
+      <pubDate>Tue, 08 Dec 2026 13:01:11 GMT</pubDate>
+      <author>El Correo</author>
+      <category>sociedad</category>
+      <description><![CDATA[Osakidetza ha materializado un hito significativo en la gestión asistencial de la maternidad al implantar un plan de parto unificado para la totalidad de las gestantes que reciben atención en los centros hospitalarios públicos de Euskadi. Esta iniciativa no se limita a un simple cambio de formato, sino que representa una reestructuración profunda de la relación entre la paciente y el equipo sanitario. La novedad central radica en la digitalización integral del documento, el cual deja de ser un papel suelto para integrarse de manera orgánica en la historia clínica electrónica. De este modo, cualquier profesional involucrado en el proceso de alumbramiento dispone de acceso inmediato a las preferencias, necesidades y decisiones previas definidas por la mujer, garantizando que su voluntad sea respetada y facilitando la labor asistencial. Según subraya la consejería de Salud, el objetivo primordial es «fortalecer la atención a las embarazadas y facilitar el trabajo de los profesionales».
+
+La transformación de la antigua cartilla de papel, que hasta ahora se rellenaba a mano y era bilingüe, ha dado paso a una herramienta digital que centraliza toda la información vital del embarazo. Ainara Alutiz, matrona de la Dirección de Asistencia Sanitaria de Osakidetza, detalla que «por primera vez, Osakidetza cuenta con un plan de parto común para toda la red». Alutiz explica que cada mujer define este plan junto a su matrona a lo largo de las visitas prenatales, participando activamente en las decisiones sobre su propio parto. La nueva cartilla digital reúne en una misma pantalla los datos clave: la edad gestacional, la fecha probable de parto, las alergias conocidas, las vacunas administradas y los cribados realizados. Un aspecto técnico destacado es que las mediciones obtenidas mediante ecografías se incorporan automáticamente a la historia clínica, eliminando la transcripción manual y reduciendo el margen de error.
+
+Además de consolidar los datos clínicos, esta herramienta permite gestionar la información de forma independiente en cada nuevo embarazo de una misma mujer, asegurando la actualización y precisión de los registros. En paralelo a esta implementación, Osakidetza está desarrollando una aplicación móvil estrechamente vinculada a la cartilla digital. Esta app permitirá a la gestante consultar las pruebas de imagen realizadas, completar o modificar su plan de parto y acceder a los contenidos formativos que su matrona le proponga, empoderando a la paciente en su preparación para el alumbramiento.
+
+La transición desde el formato físico al digital responde a la necesidad de impulsar el uso de estas herramientas entre el personal sanitario y sustituir progresivamente el papel. Como completa la consejería, con este nuevo diseño se busca que toda la información del embarazo quede registrada en un único lugar, permitiendo que los especialistas que intervienen en el seguimiento del caso puedan consultarla de forma ágil y eficiente, asegurando así una continuidad asistencial robusta y centrada en la seguridad y las decisiones de la madre.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/08/ecografia-U18358780782sGs-562x315%40El%2520Correo.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
+    </item>
     <item>
       <title>Murciélago interrumpe el encuentro entre Baskonia y Obradoiro</title>
       <link>https://gasteizlive.vercel.app/?id=0beb869dab</link>
@@ -2225,36 +2241,6 @@ La raíz de la confusión del titular de *ComicBook* parece residir en un descon
 
 Desde su publicación en 1939, el relato de Borges sobre *Pierre Menard, autor del Quijote* arroja una nueva luz sobre el ominoso titular que acusaba a *Los Anillos del Poder* de ser deudores de *Juego de tronos*. En términos borgeanos, Menard se habría colado en la redacción de *ComicBook*. Dicho de otro modo, el problema no radica en que los editores de ese portal digital estadounidense no hayan leído a Tolkien, sino en que su lectura en nuestros días no es la misma que la de 1954, el año en que *El Señor de los Anillos* vio la luz. La percepción de la obra ha mutado con el tiempo, generando lecturas distintas que, si no se contextualizan, pueden llevar a confusiones sobre la verdadera procedencia de los elementos narrativos.]]></description>
       <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/elcorreo/www/multimedia/culturas/2026/12/06/jorgeborges-U06255181821aPP-758x424%40El%2520Correo.jpg" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>El Alavés alcanza el 50% de su objetivo</title>
-      <link>https://gasteizlive.vercel.app/?id=d83c726219</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=d83c726219</guid>
-      <pubDate>Sun, 06 Dec 2026 23:31:45 GMT</pubDate>
-      <author>El Correo</author>
-      <category>deportes</category>
-      <description><![CDATA[El Deportivo Alavés ha logrado consolidar una cifra histórica en su andamiaje competitivo: ha alcanzado la mitad de su meta de salvación. El empate a dos goles obtenido ante el Espanyol en Mendizorroza dejó inicialmente un regusto amargo entre la afición, que vivió una montaña rusa emocional durante los instantes finales del encuentro. El estadio pasó del temor a la derrota al frenesí de una remontada épica que, paradójicamente, el sistema de asistente virtual (VAR) anularía, impidiendo la alegría definitiva. No obstante, con el transcurso de las horas, el valor intrínseco del punto sumado frente a los catalanes fue ganando protagonismo sobre la frustración inicial que acompañó el pitido final del viernes.
-
-Quique Sánchez Flores, el técnico albiazul, adoptó un tono reflexivo y autocrítico al analizar el desenlace. «El empate es correcto y nos anima a seguir con nuestra racha y energía. Debemos revisar lo que no hemos hecho bien porque no hemos completado un partido redondo. Si no, habríamos ganado», declaró el entrenador, quien no obstante destacó el «carácter» y la notable capacidad de «reaccionar» de su plantel en momentos de presión.
-
-Este resultado extiende a cuatro las jornadas consecutivas sin conocer la derrota para el conjunto vitoriano. Si se amplía el horizonte a todas las competiciones, la cadena de partidos invictos asciende a seis, incluyendo las victorias en Copa del Rey ante el Anaitasuna y la Gimnástica. Desde el 31 de octubre, fecha en la que el Alavés sufrió una severa goleada (6-1) en el Camp Nou, el equipo no ha vuelto a tropezar. En este intervalo, los albiazules han superado la profunda crisis que les había dejado ocho jornadas sin conseguir una victoria, logrando doblegar consecutivamente al Deportivo (3-1) y al Real Madrid (1-2).
-
-La trayectoria actual recupera el pulso competitivo que el equipo mostraba al inicio de la temporada, cuando acumuló 10 de 12 posibles puntos y se posicionó segundo tras el cuarto jornada liguera. Tras el parón, el Alavés ha sumado 7 de 9 puntos, situándose actualmente en la novena posición de la tabla. Esta ubicación les coloca a solo dos puntos de la zona de competición europea y a una cómoda distancia de ocho puntos por encima del descenso, un abismo que tiende a alejarse progresivamente gracias a la regularidad exhibida.
-
-Toni Martínez, capitán y voz autorizada del vestuario, articuló la filosofía del grupo describiendo el sentir general: «Llevamos 20 puntos antes de terminar la primera vuelta y con 40 estás salvado. La dinámica del equipo es buena. Veníamos de una mala racha con ocho partidos sin ganar y ahora son seis sin perder. En esta Liga, cuando aflojas un poquito, los de abajo te pillan. Pero tenemos 20 puntos, la mitad del objetivo, y estamos ahí arriba. Queremos seguir apretando para irnos de vacaciones y acabar la primera vuelta por lo menos donde estamos».
-
-Estas 20 unidades acumuladas en las primeras 15 jornadas constituyen la segunda mejor marca del Alavés desde su retorno a la Primera División en 2016. Considerando el paréntesis de la campaña 2022-23 en la categoría de plata, únicamente el equipo dirigido por Abelardo Fernández supera esta cifra, al haber sumado 24 puntos en los primeros 15 partidos de la temporada 2018-19. Al comparar estos datos con las dos últimas temporadas bajo las órdenes de Eduardo Coudet y Luis García en el banquillo de Mendizorroza, las diferencias son evidentes. La pasada campaña, el conjunto vitoriano dirigido por Coudet ocupaba la undécima posición con 18 puntos. Dos temporadas atrás, el equipo comandado por el madrileño García se encontraba en el decimosexto lugar con 14 puntos. Incluso en el año de su vuelta a la élite, la escuadra de Luis García finalizó la primera mitad en el decimotercer puesto con 16 puntos.
-
-Al remontar más en el tiempo, solo las campañas bajo la dirección de Asier Garitano (18 puntos en 15 jornadas en la 2019-20) y la de Mauricio Pellegrino (18 puntos en la 2016-17, temporada que concluyeron novenos y disputando la final de la Copa del Rey) se acercan al rendimiento actual de los dirigidos por Sánchez Flores. No obstante, el dato más revelador de esta estadística no reside únicamente en la cantidad de puntos obtenidos, sino en la amplia distancia que el Alavés actual ha logrado establecer respecto a la zona de descenso, un margen de seguridad que refuerza la solidez del proyecto deportivo.
-
-El Deportivo Alavés ha logrado consolidar una ventaja de ocho puntos sobre la zona de descenso, un margen de seguridad que se erige como un colchón inusualmente firme en la competición. Este rival del próximo sábado, el Levante, que visita el Ciutat de Valencia a las 14.00 horas, marca actualmente el límite de las posiciones de peligro. Para contextualizar la magnitud de esta distancia, basta con recordar que desde el curso 2018-19, bajo la dirección de Abelardo, el conjunto vitoriano no había disfrutado de un colchón tan amplio. En aquella temporada, a la altura de la jornada 15, los albiazules ocupaban la quinta posición y sacaban diez unidades a la zona de quema.
-
-La comparación con las campañas recientes revela la volatilidad de la categoría. La temporada pasada, la diferencia era de apenas seis puntos, aunque la mala racha que cerró el año 2025 y abrió el 2026, con un magro rendimiento de un punto en quince disputados bajo el mando de Coudet, hundió al equipo en las plazas de descenso. Una campaña antes, cuando el Chacho relevó a Luis García, la situación era igualmente delicada: en el decimoquinto acto, el Alavés se encontraba a un solo punto de la zona roja.
-
-En 2023, con el madrileño al frente y en su regreso a la máxima categoría, el Alavés acumulaba siete puntos de ventaja sobre el descenso. Fue entonces cuando el equipo dio un estirón decisivo en el mes de enero, encadenando tres victorias que desvanecieron cualquier atisbo de apretura y permitieron alcanzar un cómodo décimo puesto final. Ese precedente actúa ahora como espejo para los dirigidos por Sánchez Flores, quienes se enfrentan a un calendario exigente antes del parón navideño. Les aguardan dos rivales directos en la lucha por la permanencia, el Levante y el Elche, con la Copa del Rey ante el Girona intercalada en la agenda. Estos dos oponentes representan la oportunidad ideal para engrosar aún más el granero de puntos del club.
-
-Las cifras respaldan la solidez del proyecto actual. Los de Quique han sumado el 44,4% de los puntos que han estado en juego hasta la fecha, una ratio que solo fue superada por el 53,3% logrado por la plantilla de Abelardo en 2018. Cada resultado positivo contribuye a mejorar los 19 puntos obtenidos en la primera vuelta de la pasada temporada, que constituían la mejor marca del último lustro. Esa cifra ya ha sido pulverizada: el Alavés acumula 20 puntos tras revertir su errática marcha inicial y despegar de nuevo con determinación. Ante este escenario, el técnico ha sido claro en su mensaje: «Hay que tener humildad arriba y sacrificio abajo. La euforia es la que sobra de la ecuación». La hoja de ruta, por tanto, está más que definida.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s1.ppllstatics.com/elcorreo/www/multimedia/alaves/2026/12/07/alaves%2520espanol%2520documentado-recrtado%2520quique-U70142726060sAV-758x424%40El%2520Correo.jpg" length="0" type="image/jpeg" />
     </item>
   </channel>
 </rss>
