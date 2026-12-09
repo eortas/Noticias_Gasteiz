@@ -1,6 +1,7 @@
 {
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/api/extract", "destination": "/api/extract.py" }
+    { "source": "/api/extract", "destination": "/api/extract.py" },
+    { "source": "/api/comments", "destination": "/api/comments.py" }
   ]
 }

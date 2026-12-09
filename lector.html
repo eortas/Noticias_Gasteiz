@@ -178,6 +178,109 @@
             font-weight: 600;
         }
 
+        .comments-section {
+            margin-top: 50px;
+            padding-top: 35px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .comments-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .comments-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin: 0;
+        }
+
+        .comments-toggle-btn {
+            background: #f1f5f9;
+            color: var(--text-color);
+            border: 1px solid var(--border-color);
+            padding: 12px 24px;
+            border-radius: 12px;
+            font-size: 0.95rem;
+            font-weight: 700;
+        }
+
+        .comments-toggle-btn:hover {
+            background: #e2e8f0;
+            box-shadow: none;
+            filter: none;
+        }
+
+        .comments-status {
+            margin-top: 20px;
+            color: #64748b;
+            font-size: 1rem;
+            display: none;
+        }
+
+        .comments-list {
+            margin-top: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .comment-card {
+            background: #f8fafc;
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 18px 20px;
+        }
+
+        .comment-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 8px;
+        }
+
+        .comment-author {
+            font-weight: 700;
+            color: #0f172a;
+            font-size: 0.98rem;
+        }
+
+        .comment-date {
+            color: #64748b;
+            font-size: 0.85rem;
+        }
+
+        .comment-text {
+            color: #334155;
+            font-size: 1.05rem;
+            line-height: 1.6;
+            white-space: pre-line;
+            margin-bottom: 10px;
+        }
+
+        .comment-votes {
+            display: flex;
+            gap: 14px;
+            font-size: 0.85rem;
+            color: #64748b;
+            font-weight: 600;
+        }
+
+        .comment-replies {
+            margin-top: 14px;
+            padding-left: 16px;
+            border-left: 3px solid var(--border-color);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
         .footer {
             margin-top: auto;
             padding: 60px;
@@ -242,6 +345,19 @@
                 text-align: left;
             }
 
+            .comments-header {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .comment-card {
+                padding: 14px 15px;
+            }
+
+            .comment-replies {
+                padding-left: 12px;
+            }
+
             .footer {
                 padding: 40px 10px;
             }
@@ -265,12 +381,164 @@
         <div id="content">
             <div id="title" class="article-title"></div>
             <div id="body" class="article-body"></div>
+            <div id="commentsSection" class="comments-section">
+                <div class="comments-header">
+                    <h2 id="commentsTitle" class="comments-title">Comentarios</h2>
+                    <button id="commentsBtn" class="comments-toggle-btn" onclick="toggleComments()">Leer comentarios</button>
+                </div>
+                <div id="commentsStatus" class="comments-status"></div>
+                <div id="commentsList" class="comments-list"></div>
+            </div>
         </div>
     </div>
 
     <div class="footer"></div>
 
     <script>
+        let currentArticleUrl = '';
+        let commentsLoaded = false;
+        let commentsVisible = false;
+        let totalCommentsCount = 0;
+
+        function resetCommentsState(url) {
+            currentArticleUrl = url;
+            commentsLoaded = false;
+            commentsVisible = false;
+            totalCommentsCount = 0;
+
+            const btn = document.getElementById('commentsBtn');
+            const title = document.getElementById('commentsTitle');
+            const status = document.getElementById('commentsStatus');
+            const list = document.getElementById('commentsList');
+
+            btn.disabled = false;
+            btn.innerText = 'Leer comentarios';
+            title.innerText = 'Comentarios';
+            status.style.display = 'none';
+            status.innerText = '';
+            list.replaceChildren();
+            list.style.display = 'none';
+        }
+
+        function formatCommentDate(rawDate) {
+            if (!rawDate) return '';
+            const parsed = new Date(rawDate);
+            if (Number.isNaN(parsed.getTime())) return String(rawDate);
+            return new Intl.DateTimeFormat('es-ES', {
+                dateStyle: 'medium',
+                timeStyle: 'short'
+            }).format(parsed);
+        }
+
+        function createCommentElement(comment) {
+            const card = document.createElement('div');
+            card.className = 'comment-card';
+
+            const meta = document.createElement('div');
+            meta.className = 'comment-meta';
+
+            const author = document.createElement('span');
+            author.className = 'comment-author';
+            author.innerText = comment.autor || 'Anónimo';
+            meta.appendChild(author);
+
+            const dateText = formatCommentDate(comment.fecha);
+            if (dateText) {
+                const date = document.createElement('span');
+                date.className = 'comment-date';
+                date.innerText = dateText;
+                meta.appendChild(date);
+            }
+
+            card.appendChild(meta);
+
+            const text = document.createElement('div');
+            text.className = 'comment-text';
+            text.innerText = comment.texto || '';
+            card.appendChild(text);
+
+            const votes = document.createElement('div');
+            votes.className = 'comment-votes';
+            const pos = comment.votos_positivos ?? 0;
+            const neg = comment.votos_negativos ?? 0;
+            votes.innerText = `👍 ${pos}   👎 ${neg}`;
+            card.appendChild(votes);
+
+            if (Array.isArray(comment.respuestas) && comment.respuestas.length > 0) {
+                const repliesContainer = document.createElement('div');
+                repliesContainer.className = 'comment-replies';
+                comment.respuestas.forEach(reply => {
+                    repliesContainer.appendChild(createCommentElement(reply));
+                });
+                card.appendChild(repliesContainer);
+            }
+
+            return card;
+        }
+
+        async function toggleComments() {
+            if (!currentArticleUrl) return;
+
+            const btn = document.getElementById('commentsBtn');
+            const title = document.getElementById('commentsTitle');
+            const status = document.getElementById('commentsStatus');
+            const list = document.getElementById('commentsList');
+
+            if (commentsLoaded) {
+                commentsVisible = !commentsVisible;
+                list.style.display = commentsVisible ? 'flex' : 'none';
+                btn.innerText = commentsVisible
+                    ? `Ocultar comentarios (${totalCommentsCount})`
+                    : `Ver comentarios (${totalCommentsCount})`;
+                return;
+            }
+
+            btn.disabled = true;
+            btn.innerText = 'Cargando...';
+            status.style.display = 'block';
+            status.innerText = 'Cargando comentarios...';
+
+            try {
+                const response = await fetch('/api/comments?url=' + encodeURIComponent(currentArticleUrl));
+                const data = await response.json();
+
+                if (!response.ok || data.error) {
+                    throw new Error(data.error || 'No se pudieron cargar los comentarios');
+                }
+
+                if (!data.supported) {
+                    status.innerText = data.message || 'Este medio no tiene comentarios compatibles disponibles.';
+                    btn.innerText = 'No disponibles';
+                    return;
+                }
+
+                totalCommentsCount = data.total ?? (data.comments ? data.comments.length : 0);
+                title.innerText = `Comentarios (${totalCommentsCount})`;
+                commentsLoaded = true;
+
+                if (!data.comments || data.comments.length === 0) {
+                    status.innerText = 'Todavía no hay comentarios en esta noticia.';
+                    btn.innerText = 'Sin comentarios';
+                    return;
+                }
+
+                status.style.display = 'none';
+                list.replaceChildren();
+                data.comments.forEach(comment => {
+                    list.appendChild(createCommentElement(comment));
+                });
+                list.style.display = 'flex';
+                commentsVisible = true;
+                btn.disabled = false;
+                btn.innerText = `Ocultar comentarios (${totalCommentsCount})`;
+            } catch (err) {
+                status.style.display = 'block';
+                status.innerText = 'Error al cargar comentarios: ' + err.message;
+                btn.disabled = false;
+                btn.innerText = 'Reintentar comentarios';
+            }
+        }
+
         async function extractNews(providedUrl = null) {
             const urlInput = providedUrl || document.getElementById('newsUrl').value.trim();
             if (providedUrl) document.getElementById('newsUrl').value = providedUrl;
@@ -286,6 +554,7 @@
             contentDiv.style.display = 'none';
             errorDiv.style.display = 'none';
             loadingDiv.style.display = 'block';
+            resetCommentsState(urlInput);
 
             try {
                 // Llamada a la API Serverless de Vercel
