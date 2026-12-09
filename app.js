@@ -44,7 +44,17 @@ document.addEventListener('DOMContentLoaded', () => {
             moodTitle: "El \"Mood\"",
             positiva: "Positiva",
             negativa: "Negativa",
-            neutral: "Neutral"
+            neutral: "Neutral",
+            commentsTitle: "Comentarios",
+            readComments: "Leer comentarios",
+            hideComments: "Ocultar comentarios",
+            showComments: "Ver comentarios",
+            loadingComments: "Cargando comentarios...",
+            noComments: "Todavía no hay comentarios en esta noticia.",
+            commentsUnavailable: "No hay comentarios disponibles para esta noticia.",
+            commentsError: "Error al cargar los comentarios",
+            retryComments: "Reintentar",
+            anonymousAuthor: "Anónimo"
         },
         eu: {
             subtitle: "Vitoria-Gasteizko eta Arabako albisteak Adimen Artifizialak aztertuta.",
@@ -72,7 +82,17 @@ document.addEventListener('DOMContentLoaded', () => {
             moodTitle: "Gasteizko \"Mood\"-a",
             positiva: "Positiboa",
             negativa: "Negatiboa",
-            neutral: "Neutroa"
+            neutral: "Neutroa",
+            commentsTitle: "Iruzkinak",
+            readComments: "Iruzkinak irakurri",
+            hideComments: "Iruzkinak ezkutatu",
+            showComments: "Iruzkinak ikusi",
+            loadingComments: "Iruzkinak kargatzen...",
+            noComments: "Oraindik ez dago iruzkinik albiste honetan.",
+            commentsUnavailable: "Ez dago iruzkinik eskuragarri albiste honetarako.",
+            commentsError: "Errorea iruzkinak kargatzean",
+            retryComments: "Berriro saiatu",
+            anonymousAuthor: "Anonimoa"
         },
         pl: {
             subtitle: "Wiadomości z Vitoria-Gasteiz i Alavy analizowane przez Sztuczną Inteligencję.",
@@ -100,7 +120,17 @@ document.addEventListener('DOMContentLoaded', () => {
             moodTitle: "Nastroje miasta",
             positiva: "Pozytywna",
             negativa: "Negatywna",
-            neutral: "Neutralna"
+            neutral: "Neutralna",
+            commentsTitle: "Komentarze",
+            readComments: "Czytaj komentarze",
+            hideComments: "Ukryj komentarze",
+            showComments: "Pokaż komentarze",
+            loadingComments: "Ładowanie komentarzy...",
+            noComments: "Brak komentarzy do tej wiadomości.",
+            commentsUnavailable: "Brak dostępnych komentarzy dla tej wiadomości.",
+            commentsError: "Błąd podczas ładowania komentarzy",
+            retryComments: "Spróbuj ponownie",
+            anonymousAuthor: "Anonimowy"
         },
         fr: {
             subtitle: "Actualités de Vitoria-Gasteiz et de l'Álava analysées par l'Intelligence Artificielle.",
@@ -128,7 +158,17 @@ document.addEventListener('DOMContentLoaded', () => {
             moodTitle: "L'humeur",
             positiva: "Positive",
             negativa: "Négative",
-            neutral: "Neutre"
+            neutral: "Neutre",
+            commentsTitle: "Commentaires",
+            readComments: "Lire les commentaires",
+            hideComments: "Masquer les commentaires",
+            showComments: "Voir les commentaires",
+            loadingComments: "Chargement des commentaires...",
+            noComments: "Il n'y a pas encore de commentaires pour cet article.",
+            commentsUnavailable: "Aucun commentaire disponible pour cet article.",
+            commentsError: "Erreur lors du chargement des commentaires",
+            retryComments: "Réessayer",
+            anonymousAuthor: "Anonyme"
         },
         en: {
             subtitle: "News of Vitoria-Gasteiz and Álava analyzed by Artificial Intelligence.",
@@ -156,7 +196,17 @@ document.addEventListener('DOMContentLoaded', () => {
             moodTitle: "The \"Mood\"",
             positiva: "Positive",
             negativa: "Negative",
-            neutral: "Neutral"
+            neutral: "Neutral",
+            commentsTitle: "Comments",
+            readComments: "Read comments",
+            hideComments: "Hide comments",
+            showComments: "Show comments",
+            loadingComments: "Loading comments...",
+            noComments: "There are no comments on this article yet.",
+            commentsUnavailable: "No comments available for this article.",
+            commentsError: "Error loading comments",
+            retryComments: "Retry",
+            anonymousAuthor: "Anonymous"
         }
     };
 
@@ -1049,6 +1099,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // For summary items, use the clean background resumen image (no text)
         const heroImage = item.is_summary ? 'data/resumen_bg.png' : (item.image || '');
+        const hasElCorreoComments = !item.is_summary && item.source === 'El Correo' && Boolean(item.url);
+        const t = UI_TRANSLATIONS[currentLang] || UI_TRANSLATIONS.es;
+        const commentsSectionHtml = hasElCorreoComments ? `
+            <div class="detail-comments-section" id="detail-comments-section">
+                <div class="detail-comments-header">
+                    <h3 class="detail-comments-title" id="detail-comments-title">${t.commentsTitle}</h3>
+                    <button type="button" class="detail-comments-btn" id="detail-comments-btn">${t.readComments}</button>
+                </div>
+                <div class="detail-comments-status" id="detail-comments-status"></div>
+                <div class="detail-comments-list" id="detail-comments-list"></div>
+            </div>
+        ` : '';
         
         // Render Detail
         articleContent.innerHTML = `
@@ -1078,6 +1140,8 @@ document.addEventListener('DOMContentLoaded', () => {
                     ${bodyHtml}
                 </div>
                 
+                ${commentsSectionHtml}
+                
                 <div class="article-footer">
                     <div class="footer-note">${UI_TRANSLATIONS[currentLang].verifiedAI}</div>
                 </div>
@@ -1096,6 +1160,10 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         }
 
+        if (hasElCorreoComments) {
+            setupElCorreoComments(item.url, t);
+        }
+
         // Swap views
         mainView.classList.replace('view-active', 'view-hidden');
         detailView.classList.replace('view-hidden', 'view-active');
@@ -1109,6 +1177,137 @@ document.addEventListener('DOMContentLoaded', () => {
                 history.pushState({ view: 'detail', id: id }, '');
             }
         }
+    }
+
+    function formatCommentDate(rawDate) {
+        if (!rawDate) return '';
+        const parsed = new Date(rawDate);
+        if (Number.isNaN(parsed.getTime())) return String(rawDate);
+        const localeMap = {
+            es: 'es-ES',
+            eu: 'eu-ES',
+            pl: 'pl-PL',
+            fr: 'fr-FR',
+            en: 'en-GB'
+        };
+        return new Intl.DateTimeFormat(localeMap[currentLang] || 'es-ES', {
+            dateStyle: 'medium',
+            timeStyle: 'short'
+        }).format(parsed);
+    }
+
+    function createDetailCommentElement(comment, t) {
+        const card = document.createElement('div');
+        card.className = 'detail-comment-card';
+
+        const meta = document.createElement('div');
+        meta.className = 'detail-comment-meta';
+
+        const author = document.createElement('span');
+        author.className = 'detail-comment-author';
+        author.textContent = comment.autor || t.anonymousAuthor;
+        meta.appendChild(author);
+
+        const dateText = formatCommentDate(comment.fecha);
+        if (dateText) {
+            const date = document.createElement('span');
+            date.className = 'detail-comment-date';
+            date.textContent = dateText;
+            meta.appendChild(date);
+        }
+
+        card.appendChild(meta);
+
+        const text = document.createElement('div');
+        text.className = 'detail-comment-text';
+        text.textContent = comment.texto || '';
+        card.appendChild(text);
+
+        const votes = document.createElement('div');
+        votes.className = 'detail-comment-votes';
+        const pos = comment.votos_positivos ?? 0;
+        const neg = comment.votos_negativos ?? 0;
+        votes.textContent = `👍 ${pos}   👎 ${neg}`;
+        card.appendChild(votes);
+
+        if (Array.isArray(comment.respuestas) && comment.respuestas.length > 0) {
+            const replies = document.createElement('div');
+            replies.className = 'detail-comment-replies';
+            comment.respuestas.forEach(reply => {
+                replies.appendChild(createDetailCommentElement(reply, t));
+            });
+            card.appendChild(replies);
+        }
+
+        return card;
+    }
+
+    function setupElCorreoComments(articleUrl, t) {
+        const btn = document.getElementById('detail-comments-btn');
+        const title = document.getElementById('detail-comments-title');
+        const status = document.getElementById('detail-comments-status');
+        const list = document.getElementById('detail-comments-list');
+        if (!btn || !title || !status || !list) return;
+
+        let loaded = false;
+        let visible = false;
+        let total = 0;
+
+        btn.addEventListener('click', async () => {
+            if (loaded) {
+                visible = !visible;
+                list.style.display = visible ? 'flex' : 'none';
+                btn.textContent = visible
+                    ? `${t.hideComments} (${total})`
+                    : `${t.showComments} (${total})`;
+                return;
+            }
+
+            btn.disabled = true;
+            btn.textContent = t.loadingComments;
+            status.style.display = 'block';
+            status.textContent = t.loadingComments;
+
+            try {
+                const response = await fetch('/api/comments?url=' + encodeURIComponent(articleUrl));
+                const data = await response.json();
+
+                if (!response.ok || data.error) {
+                    throw new Error(data.error || t.commentsError);
+                }
+
+                if (!data.supported) {
+                    status.textContent = t.commentsUnavailable;
+                    btn.textContent = t.commentsUnavailable;
+                    return;
+                }
+
+                total = data.total ?? (data.comments ? data.comments.length : 0);
+                title.textContent = `${t.commentsTitle} (${total})`;
+                loaded = true;
+
+                if (!data.comments || data.comments.length === 0) {
+                    status.textContent = t.noComments;
+                    btn.textContent = `${t.commentsTitle} (0)`;
+                    return;
+                }
+
+                status.style.display = 'none';
+                list.replaceChildren();
+                data.comments.forEach(comment => {
+                    list.appendChild(createDetailCommentElement(comment, t));
+                });
+                list.style.display = 'flex';
+                visible = true;
+                btn.disabled = false;
+                btn.textContent = `${t.hideComments} (${total})`;
+            } catch (err) {
+                status.style.display = 'block';
+                status.textContent = `${t.commentsError}: ${err.message}`;
+                btn.disabled = false;
+                btn.textContent = t.retryComments;
+            }
+        });
     }
 
     function closeDetail(fromPopState = false) {
