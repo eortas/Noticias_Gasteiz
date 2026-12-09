@@ -144,6 +144,9 @@ def clean_paragraph_text(raw_text):
     # Eliminamos puntos suspensivos iniciales heredados de cortes del muro de pago.
     text = re.sub(r'^\s*(?:\.{2,}|…)+\s*', '', text)
 
+    # Eliminamos puntos suspensivos intercalados ante palabra en minúscula ("Así ... lo estima").
+    text = re.sub(r'\s+(?:\.{3}|…)\s+(?=[a-záéíóúüñ])', ' ', text)
+
     # Corregimos espacios sobrantes antes de signos de puntuación tras limpiar etiquetas.
     text = re.sub(r'\s+([.,;:!?])', r'\1', text)
 
@@ -180,10 +183,35 @@ def format_article_paragraphs(raw_paragraphs):
     return final_paragraphs
 
 
-def extract_paragraphs_from_html(html):
-    """Extraemos los párrafos del artículo desde JSON-LD o desde el HTML de respaldo."""
-    paragraphs = []
+def _extract_paragraphs_from_nodes(nodes):
+    """Extraemos párrafos válidos a partir de una lista de nodos BeautifulSoup."""
+    extracted = []
+    seen = set()
+    for node in nodes:
+        text = clean_paragraph_text(node.get_text(" ", strip=True))
+        lower = text.lower()
+        if len(text) <= 40 or any(item in lower for item in TEXT_BLACKLIST):
+            continue
+        if not re.search(r'[.!?…»"]$', text) and len(text.split()) < 20:
+            continue
+        if lower in seen:
+            continue
+        seen.add(lower)
+        extracted.append(text)
+    return extracted
 
+
+def extract_paragraphs_from_html(html):
+    """Extraemos los párrafos del artículo priorizando párrafos reales sobre JSON-LD."""
+    soup = BeautifulSoup(html, 'html.parser')
+
+    # Priorizamos párrafos reales de Vocento (v-d-p / voc-p) para evitar cajas incrustadas del JSON-LD.
+    for selector in ('p.v-d-p', 'p[class*="voc-p"], div[class*="voc-p"]'):
+        vocento_paragraphs = _extract_paragraphs_from_nodes(soup.select(selector))
+        if len(vocento_paragraphs) >= 2:
+            return format_article_paragraphs(vocento_paragraphs)
+
+    paragraphs = []
     ld_jsons = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.DOTALL)
     for ld in ld_jsons:
         try:
@@ -196,20 +224,7 @@ def extract_paragraphs_from_html(html):
             pass
 
     if not paragraphs:
-        soup = BeautifulSoup(html, 'html.parser')
-        nodes = (
-            soup.select('p.v-d-p')
-            or soup.select('p[class*="voc-p"], div[class*="voc-p"]')
-            or soup.find_all('p')
-        )
-        for node in nodes:
-            text = clean_paragraph_text(node.get_text(" ", strip=True))
-            lower = text.lower()
-            if len(text) <= 40 or any(item in lower for item in TEXT_BLACKLIST):
-                continue
-            if not re.search(r'[.!?…»"]$', text) and len(text.split()) < 20:
-                continue
-            paragraphs.append(text)
+        paragraphs = _extract_paragraphs_from_nodes(soup.find_all('p'))
 
     return format_article_paragraphs(paragraphs)
 

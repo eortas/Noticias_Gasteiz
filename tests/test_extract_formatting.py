@@ -19,6 +19,37 @@ def test_clean_paragraph_handles_unicode_ellipsis_and_inline_tags():
     assert cleaned == "Vitoria suma un nuevo servicio. La medida es oficial."
 
 
+def test_clean_paragraph_removes_mid_sentence_paywall_ellipsis():
+    raw = "Aunque no medien amenazas. Así ... lo estima una sentencia del Juzgado de Vitoria."
+
+    cleaned = clean_paragraph_text(raw)
+
+    assert cleaned == "Aunque no medien amenazas. Así lo estima una sentencia del Juzgado de Vitoria."
+
+
+def test_extract_paragraphs_prefers_vdp_over_jsonld():
+    html = """
+    <html>
+    <head>
+    <script type="application/ld+json">
+    {"articleBody": "Texto con caja incrustada MagistradoCuando empieza otro párrafo."}
+    </script>
+    </head>
+    <body>
+        <p class="v-d-p">Primer párrafo limpio de la noticia en Vitoria-Gasteiz con información completa.</p>
+        <p class="v-d-p">Segundo párrafo limpio sin cajas incrustadas ni palabras pegadas.</p>
+    </body>
+    </html>
+    """
+
+    paragraphs = extract_paragraphs_from_html(html)
+
+    assert paragraphs == [
+        "Primer párrafo limpio de la noticia en Vitoria-Gasteiz con información completa.",
+        "Segundo párrafo limpio sin cajas incrustadas ni palabras pegadas.",
+    ]
+
+
 def test_extract_paragraphs_from_jsonld_cleans_leading_ellipsis_and_splits_sentences():
     html = """
     <html><head>
