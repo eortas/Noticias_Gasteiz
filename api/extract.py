@@ -115,6 +115,105 @@ def extract_images(html, target_url):
 
     return images[:12]
 
+JUNK_PATTERNS = [
+    r'Noticia relacionada.*?No\s*No',
+    r'Noticia relacionada.*',
+]
+
+TEXT_BLACKLIST = [
+    "©", "todos los derechos reservados", "vídeo es exclusivo",
+    "disfruta de acceso", "inicia sesión", "temas", "comentarios",
+    "suscríbete", "iniciar sesión", "lo más leído", "te puede interesar",
+    "esta funcionalidad es exclusiva", "reporta un error", "whatsapp",
+    "facebook",
+]
+
+
+def clean_paragraph_text(raw_text):
+    """Normalizamos entidades HTML, puntos suspensivos iniciales y espacios tras puntuación."""
+    if not raw_text:
+        return ""
+
+    text = re.sub(r'<[^>]+>', ' ', str(raw_text))
+    text = html_module.unescape(text)
+    text = re.sub(r'\s+', ' ', text).strip()
+
+    for junk in JUNK_PATTERNS:
+        text = re.sub(junk, '', text, flags=re.IGNORECASE).strip()
+
+    # Eliminamos puntos suspensivos iniciales heredados de cortes del muro de pago.
+    text = re.sub(r'^\s*(?:\.{2,}|…)+\s*', '', text)
+
+    # Corregimos espacios sobrantes antes de signos de puntuación tras limpiar etiquetas.
+    text = re.sub(r'\s+([.,;:!?])', r'\1', text)
+
+    # Añadimos espacio tras punto, exclamación o interrogación cuando falta ante mayúscula o comilla.
+    text = re.sub(r'(?<=[a-záéíóúüñ0-9][.!?])(?=[A-ZÁÉÍÓÚÜÑ¿¡«"“])', ' ', text)
+
+    # Añadimos espacio tras coma, punto y coma o dos puntos cuando unen dos palabras.
+    text = re.sub(r'(?<=[a-záéíóúüñ][,;:])(?=[A-Za-záéíóúüñÁÉÍÓÚÜÑ])', ' ', text)
+
+    return re.sub(r'\s+', ' ', text).strip()
+
+
+def format_article_paragraphs(raw_paragraphs):
+    """Limpiamos y agrupamos los párrafos extraídos en bloques legibles."""
+    final_paragraphs = []
+
+    for raw_paragraph in raw_paragraphs:
+        cleaned = clean_paragraph_text(raw_paragraph)
+        if not cleaned or len(cleaned) <= 30:
+            continue
+
+        sentences = re.split(r'(?<=[.!?])\s+', cleaned)
+        chunk = []
+        for sentence in sentences:
+            sentence = sentence.strip()
+            if sentence:
+                chunk.append(sentence)
+            if len(chunk) >= 3:
+                final_paragraphs.append(' '.join(chunk))
+                chunk = []
+        if chunk:
+            final_paragraphs.append(' '.join(chunk))
+
+    return final_paragraphs
+
+
+def extract_paragraphs_from_html(html):
+    """Extraemos los párrafos del artículo desde JSON-LD o desde el HTML de respaldo."""
+    paragraphs = []
+
+    ld_jsons = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.DOTALL)
+    for ld in ld_jsons:
+        try:
+            data = json.loads(ld)
+            items = data if isinstance(data, list) else [data]
+            for item in items:
+                if isinstance(item, dict) and isinstance(item.get('articleBody'), str):
+                    paragraphs.extend(item['articleBody'].split('\n'))
+        except Exception:
+            pass
+
+    if not paragraphs:
+        soup = BeautifulSoup(html, 'html.parser')
+        nodes = (
+            soup.select('p.v-d-p')
+            or soup.select('p[class*="voc-p"], div[class*="voc-p"]')
+            or soup.find_all('p')
+        )
+        for node in nodes:
+            text = clean_paragraph_text(node.get_text(" ", strip=True))
+            lower = text.lower()
+            if len(text) <= 40 or any(item in lower for item in TEXT_BLACKLIST):
+                continue
+            if not re.search(r'[.!?…»"]$', text) and len(text.split()) < 20:
+                continue
+            paragraphs.append(text)
+
+    return format_article_paragraphs(paragraphs)
+
+
 class handler(BaseHTTPRequestHandler):
     def do_GET(self):
         url_path = urllib.parse.urlparse(self.path)
@@ -169,66 +268,8 @@ class handler(BaseHTTPRequestHandler):
             # Extraemos imágenes del artículo, incluidas las de carga diferida.
             images = extract_images(html, target_url)
 
-            # Extraer Párrafos y Limpiar (Soporte Vocento: El Correo, Diario Vasco)
-            paragraphs = []
-            
-            # Intento 1: Extraer desde el JSON-LD (articleBody) que Googlebot recibe entero
-            ld_jsons = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.DOTALL)
-            for ld in ld_jsons:
-                try:
-                    data = json.loads(ld)
-                    if isinstance(data, list):
-                        for item in data:
-                            if isinstance(item, dict) and 'articleBody' in item:
-                                paragraphs.extend(item['articleBody'].split('\n'))
-                    elif isinstance(data, dict):
-                        if 'articleBody' in data:
-                            paragraphs.extend(data['articleBody'].split('\n'))
-                except:
-                    pass
-
-            # Intento 2: Parsing HTML tradicional si no hay JSON-LD
-            if not paragraphs:
-                # Buscar tags con la clase específica de Vocento o <p> estándar
-                p_matches = re.findall(r'<(?:p|div)[^>]*class="[^"]*voc-p[^"]*"[^>]*>(.*?)</(?:p|div)>', html, re.DOTALL)
-                if not p_matches:
-                    p_matches = re.findall(r'<p.*?>(.*?)</p>', html, re.DOTALL)
-                
-                blacklist = ["©", "todos los derechos reservados", "vídeo es exclusivo", "disfruta de acceso", "inicia sesión", "temas", "comentarios", "suscríbete", "iniciar sesión"]
-                for p in p_matches:
-                    text = re.sub('<.*?>', '', p).strip()
-                    if len(text) > 40 and not any(b.lower() in text.lower() for b in blacklist):
-                        if not re.search(r'[.!?]$', text) and len(text.split()) < 20:
-                            continue
-                        paragraphs.append(text)
-            else:
-                paragraphs = [re.sub('<.*?>', '', p).strip() for p in paragraphs if len(p.strip()) > 30]
-            # Limpieza final y formateo (eliminar 'Noticia relacionada' y dividir textos largos)
-            final_paragraphs = []
-            junk_patterns = [r'Noticia relacionada.*?No\s*No', r'Noticia relacionada.*']
-            
-            for p in paragraphs:
-                # Eliminar basura
-                for junk in junk_patterns:
-                    p = re.sub(junk, '', p, flags=re.IGNORECASE)
-                
-                p = p.strip()
-                if not p:
-                    continue
-                
-                # Dividir en oraciones (por cada punto, exclamación o interrogación)
-                sentences = re.split(r'(?<=[.!?])\s+', p)
-                chunk = []
-                for s in sentences:
-                    s = s.strip()
-                    if s:
-                        chunk.append(s)
-                    # Cada 3 oraciones hacemos un salto de párrafo (o si es muy largo)
-                    if len(chunk) >= 3:
-                        final_paragraphs.append(' '.join(chunk))
-                        chunk = []
-                if chunk:
-                    final_paragraphs.append(' '.join(chunk))
+            # Extraer y limpiar párrafos (JSON-LD o HTML tradicional).
+            final_paragraphs = extract_paragraphs_from_html(html)
 
             self.send_response(200)
             self.send_header('Content-type', 'application/json')
