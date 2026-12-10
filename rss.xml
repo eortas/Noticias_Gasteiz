@@ -6,7 +6,7 @@
     <link>https://gasteizlive.vercel.app</link>
     <description>Últimas noticias de Vitoria-Gasteiz y Álava en castellano, analizadas por Inteligencia Artificial.</description>
     <language>es-ES</language>
-    <lastBuildDate>Thu, 10 Dec 2026 16:04:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:33:17 GMT</lastBuildDate>
     <generator>Gasteiz Live</generator>
     <ttl>60</ttl>
     <image>
@@ -14,6 +14,38 @@
       <title>Gasteiz Live – Noticias de Vitoria-Gasteiz (ES)</title>
       <link>https://gasteizlive.vercel.app</link>
     </image>
+    <item>
+      <title>Zalgiris y Baskonia enfrentan su partido en directo</title>
+      <link>https://gasteizlive.vercel.app/?id=0efa962d40</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=0efa962d40</guid>
+      <pubDate>Thu, 10 Dec 2026 16:30:59 GMT</pubDate>
+      <author>El Correo</author>
+      <category>deportes</category>
+      <description><![CDATA[El Zalgirio Arena acogerá este jueves, a las 19:00 horas, un duelo de contrastes marcados dentro de la 16ª jornada de la Euroliga. El encuentro enfrentará al Zalgiris Kaunas y al Baskonia, dos equipos que llegan a este cruce con dinámicas opuestas en la máxima competición continental. La cobertura en directo de este choque estará disponible a través de este medio digital.
+
+El conjunto lituano atraviesa un momento de profunda inestabilidad. La escuadra de Kaunas acumula ya tres reveses seguidos en la Euroliga, una racha negativa que se selló en la última jornada disputada en su propio feudo. Allí, el Zalgiris sucumbió ante el Dubai con un marcador final de 90-109. Esta trayectoria ha dejado al equipo en la undécima posición de la clasificación general, con un balance de ocho victorias frente a siete derrotas.
+
+Por el contrario, el Baskonia llega a Lituania con el ánimo renovado tras encadenar dos triunfos consecutivos. El equipo vitoriano ha mostrado un notable respaldo defensivo y ofensivo en las dos últimas citas europeas. Primero, se impuso en el Buesa Arena al Anadolu con un resultado de 86-81. Posteriormente, completó su pequeña racha ganadora al superar al Maccabi con un contundente 89-64. A pesar de estas victorias recientes, la situación del plantel dirigido por Perasovic en la tabla sigue siendo complicada. Los baskonistas se encuentran colistas de la clasificación, habiendo conseguido solo tres triunfos y encajado doce derrotas a lo largo de la temporada.
+
+El historial reciente entre ambos conjuntos en el pabellón del Zalgiris no favorece a los visitantes. La última vez que el Baskonia pisó el parquet de Kaunas, concretamente el 25 de noviembre de 2025, el resultado fue un claro 82-67 a favor del equipo local, lo que añade una capa extra de dificultad al desplazamiento vitoriano.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s3.ppllstatics.com/elcorreo/www/multimedia/baskonia/2026/05/02/1520426934-kWME--758x424%40El%2520Correo.jpg" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Vitoria premia a las croquetas más destacadas de Euskal Herria</title>
+      <link>https://gasteizlive.vercel.app/?id=f6b7bd244a</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=f6b7bd244a</guid>
+      <pubDate>Thu, 10 Dec 2026 16:09:28 GMT</pubDate>
+      <author>Diario de Noticias</author>
+      <category>alava</category>
+      <description><![CDATA[La tercera edición del certamen dedicado a la croqueta ha cerrado su ciclo en la capital alavesa con un palmarés que pone de manifiesto la vitalidad y la diversidad de la hostelería en Euskal Herria. Vitoria ha servido de escenario para esta cita gastronómica, que se ha consolidado como una referencia ineludible para visibilizar la creatividad y el talento técnico de los profesionales de los fogones vascos y navarros. Durante esta jornada, la ciudad ha acogido a destacados cocineros procedentes de distintos territorios, quienes han puesto a prueba su destreza en la elaboración de uno de los pintxos más populares y versátiles de la gastronomía regional.
+
+El proceso de selección no ha sido sencillo. El jurado ha llevado a cabo una intensa jornada de deliberaciones en la que ha valorado con lupa aspectos fundamentales de la técnica culinaria en miniatura. La textura de la bechamel, la finura del rebozado y el equilibrio de sabores han sido los criterios determinantes para evaluar cada una de las elaboraciones presentadas este jueves. Las propuestas finalistas han destacado por su alto nivel técnico, la originalidad en la selección de ingredientes y un sabor inigualable, dejando patente que la innovación en este formato no conoce límites.
+
+Tras la evaluación técnica, el podio de esta tercera edición ha quedado definido por tres galardonados que han logrado imponerse en una competición muy disputada. El primer premio ha sido para Lolo Gómez, representante de Sasoie Arrocería en Gernika-Lumo, quien ha conquistado al jurado con su innovadora propuesta bautizada como 'Croquecchini de verduras'.
+
+El segundo puesto ha correspondido a Sergio Lerga, del establecimiento Aires del Soto, situado en Pamplona, quien ha sido reconocido por su creación titulada 'Lurradea'. Completando el podio, el tercer galardón ha sido para Julen Urtasun, en representación del bar Gatza, también de Pamplona, con su elaboración denominada 'Mascarada'. Este palmarés final refleja el empuje de la industria hostelera en la región y la capacidad de sus profesionales para reinventar un clásico con propuestas de alta calidad.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/2780b688-1617-4862-9033-106f5d3ec869_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
+    </item>
     <item>
       <title>Incendio amenazado: retiran trenes del belén y solicitan disculpas</title>
       <link>https://gasteizlive.vercel.app/?id=f0b2563c0c</link>
@@ -2261,42 +2293,6 @@ Además de crear nuevos mecanismos, el Ejecutivo comunitario pretende acelerar y
 
 Finalmente, la Comisión Europea plantea la necesidad imperante de reducir las dependencias estratégicas del bloque, con especial atención a aquellas calificadas de "alto riesgo". Para ello, Bruselas propone llevar a cabo una evaluación de riesgos exhaustiva para identificar dichas brechas y analizar los instrumentos disponibles para resolverlas. Las soluciones contempladas incluyen el establecimiento de contingentes arancelarios, la imposición de restricciones a las exportaciones, la oferta de ayudas financieras o incentivos para la búsqueda de proveedores alternativos, y el cierre de acuerdos con socios internacionales considerados "de confianza".]]></description>
       <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/rc/www/multimedia/economia/2026/12/09/sefcovic-efe-khFC--758x424%40RC.jpg" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Los menús a domicilio en Vitoria reducen su lista de espera a 59 mayores, un 69% menos que en 2024</title>
-      <link>https://gasteizlive.vercel.app/?id=c33a45dcdc</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=c33a45dcdc</guid>
-      <pubDate>Wed, 09 Dec 2026 14:01:14 GMT</pubDate>
-      <author>El Correo</author>
-      <category>alava</category>
-      <description><![CDATA[El servicio de comida a domicilio en Vitoria-Gasteiz atraviesa un momento de notable descongestión en su carga de trabajo. A día de hoy, apenas 59 personas mayores permanecen en la lista de espera para acceder a este recurso, una cifra que supone una reducción del 69% respecto a los registros de 2024. Aquel año, el Ayuntamiento alcanzó su punto máximo de demanda insatisfecha, con un total de 193 solicitantes pendientes. Esta mejora drástica en los tiempos de espera se produce en un contexto donde la cobertura operativa se mantiene estable: actualmente, una empresa adjudicataria atiende a 195 familias mediante la entrega de 236 menús diarios, según los datos facilitados por el área de Políticas Sociales. Es cierto que el volumen de menús apenas ha experimentado variaciones, ya que en 2025 se registraban 232 unidades y se han incrementado ligeramente con una reciente adjudicación, pero el impacto más significativo se ha notado en la rebaja considerable de las solicitudes pendientes.
-
-La clave de este descenso reside, según explica el concejal del área, el jeltzale Lucho Royero, en la realización de una revisión exhaustiva de las necesidades particulares de cada persona. A este factor técnico se suma la mayor capacidad de otros recursos comunitarios que absorben parte de la demanda. Entre estas infraestructuras destaca la apertura del LAR Zaramaga, que incorpora 28 plazas de comedor, así como la ampliación y la suma de nuevas plazas en los centros de Bizan de Arana y Sansomendi. Royero añade que también han influido dinámicas demográficas y sociales, como «situaciones de renuncia, cambios en las circunstancias de las personas mayores y familiares o también el acceso a residencias». No obstante, el servicio no ha dejado de incorporar nuevos usuarios: desde octubre, 43 personas, pertenecientes a 28 familias, se han dado de alta en este sistema de apoyo.
-
-El anuncio de estas cifras llega en respuesta a una interpelación realizada por EH Bildu, formación que ha mostrado su crítica hacia los registros municipales publicados a fecha de noviembre. La portavoz de la coalición abertzale, Rocío Vitero, ha insistido en que «tenemos un déficit, una falta de capacidad para cubrir esa demanda» y ha reclamado que, como mínimo, se deberían aumentar las plazas un 25%.
-
-Frente a esta exigencia, fuentes municipales reconocen que, a corto plazo, no existe previsión de incrementar la capacidad dentro del contrato actual, el cual se encarga además de elaborar las dietas especiales requeridas por algunos usuarios. Pese a ello, el concejal de Políticas Sociales ha matizado que, aunque persiste una lista de espera, en la misma no consta «ninguna persona en situación de vulnerabilidad». Royero ha reconocido, no obstante, que «hay margen de mejora» en la gestión del servicio.
-
-Para contextualizar la evolución reciente, los datos históricos muestran una tendencia fluctuante. En 2023, el servicio llegó a 363 personas, con 105 en lista de espera. El año siguiente, 2024, la atención se redujo a 340 usuarios, pero las solicitudes pendientes se dispararon hasta las 193. En el ejercicio pasado, la cifra de usuarios atendidos se situó en 342, logrando rebajar la espera a 130 personas. La tendencia descendente se ha consolidado en los últimos meses de 2026, según los datos aportados por Royero: las demandas pendientes se situaron en 140 en mayo, bajaron a 133 en junio, subieron ligeramente a 136 en septiembre, cayeron a 92 en octubre y finalizaron en 59 en noviembre, confirmando así la notable mejora en la capacidad de respuesta del servicio.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s1.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/09/1511254385-k7QG--562x315%40El%2520Correo.jpg" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>La espera para recibir comida a domicilio se reduce un 58%</title>
-      <link>https://gasteizlive.vercel.app/?id=a558a3c3e3</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=a558a3c3e3</guid>
-      <pubDate>Wed, 09 Dec 2026 13:57:38 GMT</pubDate>
-      <author>Diario de Noticias</author>
-      <category>alava</category>
-      <description><![CDATA[La cifra de vecinos y vecinas que aguardan por recibir el servicio de comida a domicilio en Vitoria-Gasteiz ha experimentado una caída drástica del 58% en lo que va de año. Según los datos revelados este miércoles por Luis Eduardo ‘Lucho’ Royero Jiménez, concejal de Políticas Sociales, la lista de espera se ha reducido de las 140 personas registradas en mayo a las 59 que permanecen pendientes a fecha de noviembre. Esta información ha sido desgranada en respuesta a una interpelación formulada por el grupo municipal de EH Bildu, que pretendía conocer la evolución de la demanda sobre esta prestación municipal.
-
-El programa, cuyo objetivo primordial es permitir que las personas mayores continúen residiendo en sus propias viviendas mediante el suministro de menús saludables y equilibrados, atiende actualmente a 195 familias, lo que supone un total de 236 beneficiarios directos. La prestación está diseñada específicamente para personas de 65 años o más que, debido a factores como la soledad, la falta de apoyo familiar, situaciones de dependencia o dificultades económicas, no logran mantener una alimentación adecuada y carecen de acceso a los comedores de personas mayores. El acceso a este servicio no es automático; requiere, en primer lugar, una valoración positiva previa por parte de los servicios sociales municipales.
-
-Desde la formación política EH Bildu, la intervención se centró en la relevancia demográfica del tema, recordando que más del 23% de la población de la capital alavesa supera los 65 años. Para ellos, la disponibilidad de estos recursos es determinante para garantizar el envejecimiento activo en el hogar. No obstante, la formación cuestionó la falta de información completa y lanzó una crítica directa al equipo de gobierno: a pesar de la demanda que ha venido registrándose desde el año 2023, la capacidad del servicio no se ha ampliado más allá de los 236 menús actuales. Según los cálculos realizados por el grupo, incluso tomando como referencia las cifras más optimistas de noviembre, sería imprescindible incrementar un 25% la capacidad operativa del servicio para cubrir adecuadamente la necesidad existente. “Nadie solicita la ayuda a domicilio o la comida porque sí”, ha señalado el representante de la formación, subrayando la realidad detrás de cada solicitud.
-
-Ante estas afirmaciones, el concejal Royero rechazó tajantemente las críticas relacionadas con la falta de transparencia. Explicó que la ausencia de datos correspondientes a determinados meses no obedece a ocultación, sino a limitaciones técnicas propias del sistema informático municipal. Asimismo, defendió con firmeza la labor de los servicios sociales, asegurando que “no hay ninguna persona en situación de vulnerabilidad en lista de espera. Ninguna”. En este sentido, recordó que, mientras se resuelve la espera, las personas pueden acogerse a otros recursos municipales disponibles.
-
-A pesar de defender la tendencia positiva de las cifras, Royero reconoció que aún existe margen de mejora. El responsable de Políticas Sociales matizó que “una lista de espera no puede gestionarse con una cifra estática, las necesidades de las personas cambian”. Con esta premisa, reiteró el compromiso de su departamento de continuar revisando de forma constante las solicitudes pendientes y de trabajar en la incorporación de nuevos usuarios, con el fin último de reducir progresivamente la lista de espera del servicio de comida a domicilio.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/f3cfb3b5-2ce6-4841-934f-eafd01c7cbda_16-9-aspect-ratio_default_0_x3114y1471.jpg" length="0" type="image/jpeg" />
     </item>
   </channel>
 </rss>
