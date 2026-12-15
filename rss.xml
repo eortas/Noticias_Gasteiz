@@ -6,7 +6,7 @@
     <link>https://gasteizlive.vercel.app</link>
     <description>Últimas noticias de Vitoria-Gasteiz y Álava en castellano, analizadas por Inteligencia Artificial.</description>
     <language>es-ES</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:34:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 14:04:17 GMT</lastBuildDate>
     <generator>Gasteiz Live</generator>
     <ttl>60</ttl>
     <image>
@@ -14,6 +14,94 @@
       <title>Gasteiz Live – Noticias de Vitoria-Gasteiz (ES)</title>
       <link>https://gasteizlive.vercel.app</link>
     </image>
+    <item>
+      <title>Ciberataques registran cinco veces más robos de datos personales en un mes</title>
+      <link>https://gasteizlive.vercel.app/?id=beb3f24ee2</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=beb3f24ee2</guid>
+      <pubDate>Tue, 15 Dec 2026 14:00:51 GMT</pubDate>
+      <author>El Correo</author>
+      <category>sociedad</category>
+      <description><![CDATA[La magnitud del fenómeno de la ciberdelincuencia en España ha experimentado una escalada vertiginosa que trasciende las preocupaciones habituales sobre la seguridad digital. Los últimos incidentes graves, que han puesto de relieve la extrema vulnerabilidad de la información sanitaria —un tipo de dato que, por su naturaleza sensible, exige el más estricto nivel de resguardo—, no constituyen sino la punta de un iceberg. Detrás de estos casos visibles se esconde, según las cifras oficiales, una problemática estructural de proporciones mucho mayores que está erosionando la confianza en los sistemas de protección de datos.
+
+Evidencia de esta alarmante tendencia son los datos proporcionados a este medio por la Agencia Española de Protección de Datos (AEPD). Los técnicos de la entidad han registrado, durante los últimos doce meses, más de 7.500 notificaciones relacionadas con brechas de datos personales. Para dimensionar el salto cualitativo y cuantitativo, basta con contrastar estas cifras con las del ejercicio anterior: en 2025, el total acumulado fue de 2.765 incidentes. Sin embargo, el dato más revelador se encuentra en la concentración temporal de los ataques; de esa cifra global del año pasado, 1.576 notificaciones correspondieron exclusivamente al mes de octubre. «Más de cinco veces las registradas en el mismo mes del año anterior», precisaron fuentes de la Agencia, confirmando así una multiplicación exponencial de los ciberataques en un periodo de tiempo muy corto.
+
+Frente a los recientes episodios que han sacudido tanto al sector sanitario como al de las tarjetas de pago, la AEPD ha actuado conforme a sus competencias normativas. La entidad ha recibido las notificaciones oficiales por parte de los responsables del tratamiento de las empresas afectadas y ha procedido a trasladar la información a la Subdirección General de Inspección de Datos, organismo encargado de llevar a cabo el análisis técnico y jurídico de los hechos.
+
+Más allá de las conclusiones específicas que se extraigan de estas investigaciones puntuales, la Agencia ha querido contextualizar la situación recordando el actual entorno de riesgo en materia de ciberseguridad. Se vive un escenario en el que la capacidad, la velocidad y la sofisticación de los ataques han aumentado de forma notable, impulsadas en gran medida por el uso malicioso de herramientas de inteligencia artificial. En este contexto, la AEPD insta a todas las organizaciones, tanto del ámbito público como del privado, a extremar las medidas de seguridad para garantizar la protección de los datos personales que manejan.
+
+Asimismo, la normativa vigente, concretamente el Reglamento General de Protección de Datos, impone a los responsables del tratamiento una obligación ineludible: comunicar sin dilación indebida las brechas de datos personales a las personas afectadas, siempre que sea probable que dichas incidencias entrañen un alto riesgo para sus derechos y libertades fundamentales.
+
+Ante esta realidad, la pregunta natural es qué acciones pueden emprender los ciudadanos. La recomendación oficial se dirige a los pacientes, usuarios o clientes de las entidades impactadas, aconsejándoles que verifiquen si han recibido alguna comunicación al respecto por parte de su centro sanitario o entidad financiera a través de los canales habituales de comunicación con estas organizaciones.
+
+«En caso de haber recibido una comunicación de este tipo, es especialmente importante que, una vez comprobada su autenticidad, sigan sin demora las indicaciones y recomendaciones de seguridad que se incluyan en ella. Estas medidas están dirigidas específicamente a evitar o reducir los posibles perjuicios derivados de la brecha», aconsejan los expertos de la Agencia.
+
+No obstante, la AEPD advierte sobre la táctica más habitual de los ciberdelincuentes, quienes suelen aprovechar la difusión mediática de estas brechas para lanzar campañas de ingeniería social. El modus operandi consiste en enviar comunicaciones fraudulentas suplantando la identidad de las entidades afectadas y solicitando, bajo el pretexto de reforzar la seguridad, la actualización de contraseñas, la confirmación de datos personales o bancarios, o la introducción de códigos de seguridad.
+
+«Ante este tipo de comunicaciones, se recomienda extremar la precaución, comprobar la autenticidad de las mismas directamente en los canales oficiales de las entidades y evitar acceder a través de los enlaces incluidos en mensajes de origen dudoso», concluyen los especialistas, subrayando la necesidad de una vigilancia activa y escéptica por parte del ciudadano frente a cualquier solicitud inusual de datos.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/rc/www/multimedia/sociedad/2026/12/15/ciberataque-U36686074876jlv-562x315%40RC.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title>El Ibex se desploma tras el ciberataque a la banca y cae por debajo de los 19.000 puntos</title>
+      <link>https://gasteizlive.vercel.app/?id=6655b9614e</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=6655b9614e</guid>
+      <pubDate>Tue, 15 Dec 2026 14:00:49 GMT</pubDate>
+      <author>El Correo</author>
+      <category>economia</category>
+      <description><![CDATA[La jornada bursátil del martes se ha caracterizado por una marcada presión vendedora que ha empujado al selectivo español, el Ibex-35, a perder la cota psicológica de los 19.000 puntos. Este descenso se ha materializado en un retroceso del 0,8% a media sesión, situando el índice en una lucha constante por sostenerse sobre los 18.900 puntos. El detonante de esta corrección ha sido el impacto inmediato que ha tenido en el mercado la revelación de un ciberataque contra la plataforma de pago Redsys, incident que, según los datos hechos públicos, dejó expuestas las claves de medio millón de tarjetas bancarias derivadas de operaciones realizadas el pasado 30 de noviembre.
+
+Aunque las autoridades y las entidades financieras han confirmado que no se han detectado fraudes derivados de esta vulneración, el daño reputacional y operativo ha sido significativo. Durante los últimos días, los bancos han procedido a informar a sus clientes afectados, notificándoles el bloqueo preventivo de sus tarjetas. Dado el peso específico que tiene el sector financiero en la composición del Ibex-35, la reacción del mercado no se ha hecho esperar: las entidades bancarias han arrastrado a la baja al conjunto del índice, acumulando pérdidas a lo largo de la mañana.
+
+En el detalle de las cotizaciones, Caixabank ha encabezado la lista de perdedores, con una caída del 2,2%, seguido de cerca por Unicaja, que se ha dejado un 2%. El resto de grandes cotizadas no han escapado al castigo: BBVA ha cedido un 1,9%, Banco Sabadell un 1,7% y Bankinter un 1,6%. Banco Santander ha sido la entidad que mejor ha resistido la presión, moderando su retroceso hasta el 1%. En la cara opuesta del mercado, Acerinox ha liderado las subidas del selectivo, logrando un avance del 4,3%.
+
+Esta tendencia bajista no ha sido exclusiva de la plaza española, sino que se ha insertado en un contexto europeo generalizado de cautela. La Bolsa de Milán ha sufrido una caída idéntica al Ibex, del 0,8%, mientras que los índices de Fráncfort y Londres han descendido un 0,7% y la de París un 0,5%, respectivamente. El sentimiento inversor ha estado dominado por la incertidumbre en torno al sector de la inteligencia artificial (IA).
+
+Esta desconfianza persiste a pesar de que Oracle presentara el lunes unos resultados que superaron las expectativas del mercado. Sin embargo, estos datos no han logrado disipar las dudas de los inversores, quienes cuestionan si la IA será capaz de convertir en beneficios tangibles las enormes inversiones que actualmente está demandando. Tampoco ha servido de ancla la moderación en el precio de la energía: el petróleo, que este martes cotiza sobre los 84 dólares por barril de Brent, ha derivado en cierto alivio en el mercado de deuda, pero no ha conseguido contener las desinversiones en renta variable.
+
+De cara al futuro inmediato, el mercado está descontando una nueva subida de tipos de interés por parte del Banco Central Europeo (BCE), que se produciría este jueves. La entidad europea elevaría los tipos al 2,75%, siguiendo la estela de la decisión tomada la semana pasada por la Reserva Federal (Fed). Si se confirma esta medida, el tipo de la facilidad de depósito se situaría fuera del rango de política monetaria neutral definido por el propio BCE, que abarca del 1,75% al 2,5%, entrando en un terreno ligeramente restrictivo.
+
+Los analistas coinciden en que esta probablemente sea la última subida en el horizonte inmediato. Además, el BCE se enfrenta a una etapa de transición institucional de gran calado, marcada por el relevo en la presidencia, donde Christine Lagarde dará paso a Pablo Hernández de Cos.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/rc/www/multimedia/economia/2026/12/15/1521516752-U06387225800PfY-562x315%40RC.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Aldabe y el Teatro Principal, en el punto de mira de Vitoria para 2027</title>
+      <link>https://gasteizlive.vercel.app/?id=d3c2251391</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=d3c2251391</guid>
+      <pubDate>Tue, 15 Dec 2026 13:39:27 GMT</pubDate>
+      <author>Diario de Noticias</author>
+      <category>alava</category>
+      <description><![CDATA[El ejercicio presupuestario de 2027 en Vitoria-Gasteiz se configura como un periodo de transformación profunda para el patrimonio municipal y la gestión ambiental, con una dotación global de 70.434.521,79 euros destinada al Departamento de Modelo de Ciudad, Urbanismo, Vivienda, Limpieza y Medio Ambiente. Esta asignación económica, detallada durante la comparecencia del concejal delegado, Borja Rodríguez, ante la comisión correspondiente, marca el inicio de intervenciones estructurales de gran envergadura, entre las que destacan la rehabilitación energética del centro cívico Aldabe y la continuidad de las obras de renovación del Teatro Principal, además de la puesta en marcha de una nueva contrata para el servicio de limpieza.
+
+La pieza central de esta estrategia de modernización es la transformación del centro cívico Aldabe, para la que se han reservado 3.995.357,14 euros. Los trabajos, que se prolongarán durante un periodo estimado de 18 meses, tienen como objetivo primordial reducir en un 45% el consumo de energía primaria no renovable, lo que conllevará, a su vez, una disminución significativa en los costes de mantenimiento del edificio. La intervención no se limitará a la eficiencia energética; el proyecto abarca la adaptación integral de la estructura a las normativas vigentes en materia de accesibilidad y protección contra incendios, garantizando así un espacio público más seguro y funcional para la ciudadanía.
+
+En paralelo, el proyecto presupuestario contempla una partida específica de 400.000 euros destinada a la rehabilitación de otros edificios municipales. Esta inversión busca lograr una mayor eficiencia global en el parque arquitectónico de la ciudad, con la intención explícita de reducir la dependencia de las energías fósiles e incorporar fuentes de origen renovable, tal y como ha señalado la dirección del área.
+
+El Teatro Principal ocupa otro lugar destacado en las prioridades de gasto, con una asignación de 3,6 millones de euros para dar continuidad a sus obras de renovación. Esta cifra se enmarca en un capítulo de gastos que supera los 70,4 millones de euros, dentro del cual también se incluyen inversiones significativas en el ámbito deportivo. Concretamente, se destinarán 200.000 euros a instalaciones deportivas municipales y 500.000 euros a la red de diferentes campos de fútbol. A estas partidas se suma una inversión de 100.000 euros para la redacción del proyecto técnico de unos nuevos vestuarios en la zona de Lakua-Arriaga, una actuación pendiente que busca modernizar las infraestructuras de este emblemático espacio.
+
+Más allá de las grandes obras, el departamento incorpora medidas de modernización administrativa y tecnológica. Se ha previsto una partida de 50.000 euros para la aplicación y desarrollo de nuevas tecnologías, orientadas a la adaptación de los métodos de trabajo y la facilitación de los procesos internos de la administración local.
+
+La transición energética también será un eje transversal de la gestión municipal. Se continuará impulsando la implantación de comunidades energéticas, publicitando las subvenciones recientemente aprobadas para su creación y gestión, que ascienden a un total de 610.000 euros. En este contexto, Borja Rodríguez ha anunciado el lanzamiento de una convocatoria para la ejecución de un proyecto piloto con una dotación de 275.000 euros. Este proyecto permitirá la sustitución de una caldera comunitaria que utiliza combustible fósil por otra que emplee nuevas energías sostenibles, consolidando la apuesta municipal por la progresiva presencia de fuentes renovables.
+
+Desde la vertiente medioambiental, las intervenciones se centrarán en la conservación del Anillo Verde exterior, con una asignación de 559.464 euros, así como en el mantenimiento de sus infraestructuras (70.000 euros) y en el arboreto de la zona de Olárizu (150.000 euros). Una de las acciones destacadas será la plantación de las especies seleccionadas en el recién habilitado Hortus, un espacio diseñado para cumplir el objetivo de ser el jardín de plantas útiles dentro de la estructura del Jardín Botánico de Olarizu.
+
+Finalmente, el presupuesto incluye diversas acciones de menor cuantía pero de gran relevancia estratégica para el modelo de ciudad. Se han contemplado 60.000 euros para acciones encaminadas a la conservación de la biodiversidad, 25.000 euros para impulsar la estrategia de Economía Circular, 20.000 euros destinados a misiones climáticas y 50.000 euros para inversiones en transición energética. Estas partidas reflejan el compromiso integral del Ayuntamiento con la sostenibilidad y la gestión eficiente de los recursos en el próximo ejercicio.
+
+La gestión ambiental y la economía circular se perfilan como los pilares fundamentales del proyecto presupuestario de Vitoria-Gasteiz para el ejercicio de 2027, una apuesta que Pascual Borja, concejal delegado de Gestión Ambiental, ha definido como "el auténtico motor presupuestario". Esta priorización se traduce en un incremento global de 8,15 millones de euros para su área, lo que supone un aumento cercano al 16% respecto al año anterior. Dentro de esta reestructuración financiera, la recogida y el transporte de residuos experimentan el mayor salto cuantitativo: su dotación crece en más de 5 millones de euros, elevando la cifra de 12,59 a 17,62 millones, un ascenso porcentual que roza el 40%. Paralelamente, la limpieza viaria incorpora 1,4 millones adicionales, un 8% más, para situarse en un total de 19,73 millones de euros.
+
+Estas inversiones no son solo numéricas, sino que responden a una hoja de ruta operativa clara. El objetivo central es avanzar en la implementación del nuevo pliego de condiciones, que permitirá extender el sistema de recogida puerta a puerta a todas las fracciones en la zona centro de la ciudad. Adicionalmente, se prevé la renovación de los equipos existentes, la optimización de las frecuencias de servicio, la instalación de nuevas islas de contenedores metálicos y la incorporación de los denominados minis garbigunes.
+
+Uno de los hitos técnicos más significativos para 2027 será la adecuación del vertedero municipal para cumplir con el Real Decreto 1481/2001. Para garantizar esta conformación normativa, el presupuesto destinado a esta infraestructura se multiplica por nueve, pasando de los 200.000 euros actuales a 1,8 millones de euros. Borja ha subrayado la importancia de esta intervención, describiéndola como "una obra estructural imprescindible para cumplir con la normativa, proteger nuestros suelos y asegurar los más altos estándares ambientales en la instalación". A esta inversión principal se suman otros 150.000 euros destinados a instalaciones del propio vertedero y 288.530 euros para su mantenimiento ordinario.
+
+Por su parte, Borja Rodríguez, concejal de Modelo de Ciudad, Urbanismo, Vivienda y Medio Ambiente, ha detallado las cifras correspondientes al Centro de Estudios Ambientales (CEA), organismo del que preside. En el ámbito de la activación ciudadana, se refuerzan las partidas vinculadas a la naturaleza y la educación. El Centro de Interpretación de los Humedales de Salburua, Ataria, verá incrementado su presupuesto en 30.000 euros, alcanzando los 536.000 euros. El Jardín Botánico de Olárizu contará con una dotación de 100.000 euros, mientras que el programa de educación ambiental asociado al Anillo Verde dispondrá de 36.000 euros. Asimismo, la iniciativa de Ciencia Ciudadana verá ampliada su financiación de 15.000 a 25.000 euros.
+
+La movilidad sostenible también recibe un impulso notable dentro de la estructura del CEA. La partida global asciende a 203.000 euros, lo que permite financiar diversas acciones: se incrementa en 5.000 euros la línea de movilidad sostenible (llegando a 86.000 euros), se eleva el presupuesto para la movilidad activa hacia los colegios de 69.000 a 102.000 euros, y se añaden 5.000 euros a las subvenciones para actividades de movilidad escolar, que sumarán un total de 15.000 euros. Rodríguez ha vinculado estas cifras con la ambición estratégica del municipio: "Todo ello para contribuir a que Vitoria-Gasteiz logre ser una ciudad neutra en carbono en 2030, uno de los compromisos adquiridos por nuestro municipio al formar parte de la Misión europea de ciudades climáticamente neutras".
+
+En el terreno del sistema alimentario, las líneas de acción del CEA se materializan en una partida específica de 117.000 euros, complementada por tres convenios de colaboración: 30.000 euros para la red de Semillas, 7.000 euros para el huerto del Campus de Álava de la EHU y otros 7.000 euros para Slow Food. A esta estructura se añaden dos subvenciones directas: 25.000 euros para huertos urbanos y 20.000 euros para huertos escolares, lo que eleva el total destinado al sistema alimentario a 206.000 euros. Finalmente, se reserva una partida de 24.000 euros para la circularidad de materiales y residuos.
+
+Borja Rodríguez ha concluido su intervención señalando que "el camino para lograr una ciudad sostenible, en línea con el segundo eje de actuación de nuestro programa de Gobierno, pasa por la colaboración público-privada", un principio que vertebra las inversiones anunciadas para el próximo ejercicio.
+
+El Ayuntamiento de Vitoria ha materializado un conjunto de acuerdos estratégicos orientados a consolidar su hoja de ruta hacia 2027, una meta que pone bajo la lupa la transformación de espacios emblemáticos como el barrio de Aldabe y el Teatro Principal. Para dotar de contenido técnico y científico esta ambición institucional, el consistorio ha cerrado un paquete de convenios con entidades especializadas, destinando una inversión total de 63.000 euros. La mayor partida de este fondo, asciende a 38.000 euros y se destina al BC3, el Centro vasco para el Cambio Climático. Complementariamente, se han suscrito tres acuerdos adicionales de menor cuantía: uno con la sociedad científica Aranzadi, dotado con 15.000 euros; otro con la organización conservacionista SEO Bird Life, por importe de 5.000 euros; y un último pacto con Ecodes, que también cuenta con una asignación de 5.000 euros.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/4b166e12-b0d7-41d8-85ab-c6fc17474e9c_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
+    </item>
     <item>
       <title>El Ejecutivo mantiene sin variaciones las cotizaciones de autónomos en 2027 por segundo ejercicio</title>
       <link>https://gasteizlive.vercel.app/?id=0ab2ab1851</link>
@@ -2169,68 +2257,6 @@ Mientras tanto, la campaña de sensibilización continúa con un nuevo enfoque. 
 
 La colaboración ciudadana sigue siendo el pilar fundamental de esta investigación. Los canales de comunicación permanecen abiertos para cualquier persona que haya visto al anciano o posea información relevante. Los interesados pueden contactar directamente a través del teléfono de emergencias 112 o bien llamar al número específico de SOS Desaparecidos, el 868 286 726. Asimismo, se facilita el envío de información a través del correo electrónico info@sosdesaparecidos.es, manteniendo la esperanza de que algún detalle aparentemente insignificante pueda ser la llave para resolver este caso.]]></description>
       <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/ee27a3c9-0a8e-4b98-bb27-1bb4b9e4108f_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Astérix lanza su próximo álbum el 28 de octubre de 2027</title>
-      <link>https://gasteizlive.vercel.app/?id=f3e3509d72</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=f3e3509d72</guid>
-      <pubDate>Mon, 14 Dec 2026 13:02:05 GMT</pubDate>
-      <author>El Correo</author>
-      <category>cultura</category>
-      <description><![CDATA[El calendario editorial de la saga de los galos acaba de recibir una fecha clave: el 28 de octubre de 2027. En ese momento, el público español podrá acceder al 42º álbum de *Astérix*, una nueva entrega que llegará a las librerías bajo el sello de la editorial Salvat. La continuidad creativa de la franquicia se mantiene firme con la dupla que ya dio vida a *Astérix en Lusitania* en octubre de 2025: Fabcaro, responsable del guion, y Didier Conrad, autor de los dibujos.
-
-Sin embargo, el rumbo narrativo experimentará un giro respecto a la anterior aventura. Mientras que en *Astérix en Lusitania* los protagonistas cruzaron fronteras para llegar hasta Portugal, esta vez la acción se circunscribirá estrictamente al poblado galo. Fabcaro, quien firma su tercer guion para la serie, ha justificado esta elección argumentando que la alternancia entre historias centradas en la aldea y aquellas que implican viajes a nuevos territorios constituye una fórmula dinámica que no solo resulta divertida para la creación, sino que también es bien recibida por el lectorado.
-
-El retorno a la aldea tiene como objetivo principal la recuperación de todo el elenco de habitantes, permitiendo así una perspectiva más amplia y diversa de los acontecimientos. Además, la ambientación visual y narrativa adoptará un tono más otoñal. El guionista ha indicado que el texto se encuentra «provisionalmente terminado», aunque ha matizado que el proceso creativo no concluye hasta que el álbum entra en imprenta. Hasta ese momento, señaló, aún es posible que se modifiquen detalles mínimos, como una viñeta concreta, una palabra o incluso una simple coma.
-
-Por su parte, Didier Conrad se enfrenta a este reto como el octavo álbum que ilustra dentro de la franquicia, tras cerca de quince años dedicado a dar vida a estos personajes. El ilustrador ha confesado sentirse cada vez más cómodo en este universo y ha subrayado que su trabajo se rige por el objetivo de respetar el legado de Albert Uderzo, el dibujante original de la saga, contando para ello con el asesoramiento de su hija, Sylvie. Conrad ha destacado, asimismo, la importancia de dejarse llevar por la intuición, un método de trabajo que atribuye directamente a Uderzo y que considera indispensable para capturar la esencia de *Astérix*.
-
-El dibujante ha reconocido que el guion de esta nueva aventura le ha provocado numerosas risas, un hecho que interpreta como una señal positiva de la calidad del texto. Tanto él como Fabcaro han adelantado que, siguiendo la tradición de las historias ambientadas en la aldea, la tranquilidad de los habitantes se verá alterada por la llegada de un personaje externo. De hecho, Conrad ha escondido una pista sobre la identidad de este intruso en la última viñeta, animando a los lectores a observar con atención el accesorio que dicho personaje lleva consigo.
-
-La salida de este 42º álbum no será el único acontecimiento relacionado con el universo de los galos en 2027. El año comenzará con el estreno cinematográfico de *Astérix. El reino de Nubia*, una película en la que una poción mágica transformará a los habitantes de la aldea en niños, obligando a dos galos especialmente desafortunados a afrontar una nueva hazaña. Esta historia también estará disponible en formato impreso, con una versión en álbum ilustrado publicada igualmente por Salvat.
-
-A lo largo del resto del año, la agenda editorial continuará con otras publicaciones destacadas. Entre ellas se encuentran *Astérix. La economía explicada*, una nueva edición de *El regalo del César* y una nueva entrega de la serie *Ideafix y los irreductibles*.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s3.ppllstatics.com/rc/www/multimedia/culturas/2026/12/14/1521636829-kQxF--562x315%40RC.JPG%3Fwidth%3D562" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Finalistas del campeonato de bertsolaris listos para el encuentro en el Navarra Arena</title>
-      <link>https://gasteizlive.vercel.app/?id=1e10d74983</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=1e10d74983</guid>
-      <pubDate>Mon, 14 Dec 2026 13:01:54 GMT</pubDate>
-      <author>El Correo</author>
-      <category>cultura</category>
-      <description><![CDATA[El Navarra Arena, situado en Pamplona, acogerá el próximo domingo la cita decisiva que determinará quién se alzarán con la txapela en el Campeonato de Euskal Herria de bertsolaris. Para preparar este encuentro, los ocho finalistas participaron este lunes en una presentación oficial que incluyó su primera toma de contacto con el escenario, un espacio donde Maialen Lujanbio defenderá su condición de campeona vigente. El interés del público por esta jornada es tal que las 12.000 entradas puestas a disposición han sido agotadas por completo.
-
-La alineación de contendientes y la sede mantienen la continuidad respecto a la edición de 2022, lo que implica que los ocho participantes se conocen a fondo. Durante la presentación, el respeto mutuo entre los rivales fue un denominador común, al igual que la coincidencia en valorar el «alto nivel» que se espera para la final, el «crecimiento» experimentado por todos los bertsolaris a lo largo de los últimos cuatro años y la «incertidumbre» que rodea al pronóstico. No obstante, el nombre de Lujanbio resuena con fuerza como la gran favorita para revalidar su título.
-
-De lograrlo, la representante de Hernani firmaría un hito histórico, al igualar la marca de Andoni Egaña, quien se convertirá en el cuarto campeón en alcanzar esa cifra. Será precisamente Egaña quien, el domingo, coloque la txapela al vencedor o vencedora, independientemente de quién sea. Según lo establecido por el reglamento, Lujanbio ha accedido directamente a la fase final sin necesidad de intervenir en las etapas previas, un privilegio derivado de su estatus como campeona saliente.
-
-Sobre esta particularidad competitiva, la bertsolari hernaniarra ha matizado que «por una parte es una ventaja porque sabes que vas a estar en la final, que es un privilegio, y por otra puede ser un problema porque estás fuera de la rueda del campeonato, que es un género de bertsolaritza aparte, distinto a lo que hacemos todo el año».
-
-En el resto del pelotón de finalistas, la markinarra Nerea Ibarzabal llega con el respaldo de haber obtenido la mayor puntuación en las citas anteriores, superando los 1.400 puntos y alzándose con la victoria tanto en Eibar como en Vitoria. Por su parte, Amets Arzallus, campeón en 2013 y actual subcampeón, también figura en las quinielas de los expertos como uno de los principales favoritos.
-
-El mapa geográfico de los finalistas revela una composición diversa: Ibarzabal es la única representante de Vizcaya; Guipúzcoa aporta a cuatro de los contendientes (Lujanbio, Martin, Gaztelumendi y Mendiluze); el territorio navarro está representado por Illarregi; y dos de los finalistas son labortanos, concretamente Colina y Arzallus.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s3.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/14/bertso-finala-kXpC--562x315%40El%2520Correo.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>El baloncesto ruso se obsesiona con Markus Howard: «El mejor tirador al que he enfrentado jamás»</title>
-      <link>https://gasteizlive.vercel.app/?id=e59e9a0cad</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=e59e9a0cad</guid>
-      <pubDate>Mon, 14 Dec 2026 13:01:43 GMT</pubDate>
-      <author>El Correo</author>
-      <category>deportes</category>
-      <description><![CDATA[Una figura de gran calado ha irrumpido con fuerza en el panorama del baloncesto ruso, demostrando que la inspiración puede volver con una intensidad desbordante cuando las circunstancias se alinean. Markus Howard, el escolta estadounidense, ha encontrado en su reencuentro con el técnico Dusko Ivanovic el catalizador perfecto para recuperar la chispa que parecía apagada. Tras una etapa en el Baskonia marcada en sus dos últimas campañas por una notable intermitencia, Howard ha recalibrado su rendimiento y se ha consolidado como una pieza fundamental para el Zenit de San Petersburgo.
-
-Las cifras respaldan esta transformación. En la VTB, la máxima competición liguera de Rusia, el jugador promedia 19 puntos por encuentro. Tras cinco jornadas disputadas, Howard se sitúa como el segundo máximo anotador de la liga, contribuyendo decisivamente a que su equipo ocupe la tercera plaza en la clasificación, por detrás del CSKA de Moscú y el Lokomotiv Kuban. Su rendimiento ha sido notablemente estable, ya que su anotación más baja en este tramo inicial se ha quedado en 15 puntos. Sin embargo, lo verdaderamente revelador de su actual momento de forma se ha puesto de manifiesto en el otro torneo doméstico de primer nivel: la Winline Basket Cup.
-
-Esta competición, que debutó la temporada pasada, cuenta con la participación de ocho clubes repartidos en dos grupos y se resuelve mediante un formato de Final Four. Fue en este escenario donde Howard estrenó su etapa con la camiseta del Zenit. Su debut fue un aviso claro de lo que estaba por venir: el 2 de noviembre, frente al Igokea bosnio, el escolta firmó una actuación estelar de 33 puntos en apenas veinte minutos de juego.
-
-La confirmación de su estatus de jugador determinante llegó este sábado, en un partido de alta tensión disputado en la fortaleza del CSKA de Moscú. El conjunto de Ivanovic se vio sumido en una profunda crisis durante el encuentro, llegando a caer por un margen de 17 puntos (47-30) ante el gigante capitalino. Fue entonces cuando Howard asumió el peso del equipo, protagonizando una remontada vital que cambió el rumbo del choque. El exjugador del Baskonia anotó 11 puntos en los tres últimos minutos de partido, una ráfaga que resultó decisiva.
-
-La secuencia final fue de una tensión extrema. A falta de un minuto para el cierre, Howard conectó un triple que igualó el marcador en 79-79. La presión se intensificó hasta el último suspiro, y con solo 37 segundos por jugar, el escolta encestó otro lanzamiento de tres puntos asombroso que colocó al Zenit por delante en el marcador (81-82). El CSKA, club accionista de la Euroliga, tuvo la última oportunidad de la victoria en manos de Casper Ware, pero su fallo en el tiro decisivo selló el resultado final de 83-85 a favor del Zenit. Con este triunfo, el equipo de San Petersburgo arrebató el liderato del grupo a su rival moscovita.
-
-La impresión causada por Howard en el baloncesto ruso es tal que trasciende las estadísticas. En sus siete partidos disputados hasta la fecha, promedia 20,28 puntos y un notable 50,8% de acierto en tiros de tres. La admiración de sus rivales es unánime. Melo Trimble, uno de los jugadores de mayor peso específico en la actual plantilla del CSKA de Moscú, un club que aún aguarda la oportunidad de cimentar su regreso a la Euroliga, no ha dudado en destacar la calidad del americano. "Es el mejor tirador contra el que he jugado nunca. Sin duda, es la cabeza de la serpiente", declaró Trimble, reconociendo la amenaza que representa Howard para cualquier defensa.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/elcorreo/www/multimedia/baskonia/2026/12/14/howard-zenit-U02186366707VlE-758x424%40El%2520Correo.jpg" length="0" type="image/jpeg" />
     </item>
   </channel>
 </rss>
