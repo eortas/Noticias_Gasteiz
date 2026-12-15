@@ -6,7 +6,7 @@
     <link>https://gasteizlive.vercel.app</link>
     <description>Últimas noticias de Vitoria-Gasteiz y Álava en castellano, analizadas por Inteligencia Artificial.</description>
     <language>es-ES</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:03:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:41:32 GMT</lastBuildDate>
     <generator>Gasteiz Live</generator>
     <ttl>60</ttl>
     <image>
@@ -14,6 +14,186 @@
       <title>Gasteiz Live – Noticias de Vitoria-Gasteiz (ES)</title>
       <link>https://gasteizlive.vercel.app</link>
     </image>
+    <item>
+      <title>El Baskonia enfrenta dudas en su preparación ante el Barça por lesiones de Joksimovic y Baugh</title>
+      <link>https://gasteizlive.vercel.app/?id=2eba4b407c</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=2eba4b407c</guid>
+      <pubDate>Tue, 15 Dec 2026 11:30:50 GMT</pubDate>
+      <author>El Correo</author>
+      <category>deportes</category>
+      <description><![CDATA[La incertidumbre se ha instalado en el vestuario del Baskonia a medida que se acerca el duelo contra el Barcelona. Velimir Perasovic, el técnico croata, se ha topado con una de esas noticias que cualquier estratega de la Euroliga detesta: la afección gripal de dos de sus piezas clave. A su llegada al Buesa Arena, el entrenador confirmó que Stefan Joksimovic y Damion Baugh atraviesan un proceso gripal leve, una situación que ha puesto en duda su disponibilidad para el encuentro. «Vamos a ver ahora si alguno se presenta o no. Para el entrenamiento de hoy supongo que no», declaró Perasovic, evidenciando su preocupación por la evolución de ambos jugadores en las próximas horas.
+
+Esta posible baja obligaría al Baskonia a reestructurar su juego exterior, reduciéndolo a un quinteto base compuesto por Simmons, Spagnolo, Lawson, Stewart y Duarte. Ante esta carencia de profundidad, las miradas se dirigen hacia Sedekerskis y Frisch, quienes podrían cubrir posiciones de alero, aunque su participación sigue condicionada a la evolución de los dos jugadores afectados. La situación no termina ahí, ya que el entrenador tampoco ha definido si reintegrará a Kenneth Faried y Rodions Kurucs en la rotación. Ambos estuvieron fuera de la dinámica de grupo durante la semana anterior para pulir su puesta a punto, y Perasovic admitió que aún no ha podido trabajarlos en una sesión completa: «Hoy es el primer entrenamiento que lo vamos a ver, entonces es muy complicado responder a esta pregunta».
+
+Más allá de las dudas tácticas y las bajas, el croata tiene muy claro el camino a seguir para mantener la racha positiva del equipo. Su filosofía se centra en una defensa férmez, la capacidad para robar balones y asegurar el rebote para lanzar el contraataque. Perasovic analizó su última actuación en A Coruña, señalando que solo gracias a la jornada de Duarte lograron alcanzar una puntuación elevada. El técnico es consciente de que el conjunto azulgrana pierde fluidez cuando se ve forzado a atacar en posición estática, por lo que su objetivo es imponer este ritmo.
+
+El Barça, que visita el Buesa Arena este miércoles a las 20:30 horas, llega con la intención de desplegar su estilo característico. Según el propio Perasovic, el equipo catalán es un conjunto que disfruta corriendo, que busca tiros en transición y que basa gran parte de su potencial en la agresividad. «Hay que parar su juego rápido, sus tiros de tres en transición y su agresividad», reclamó el entrenador, subrayando la necesidad de frenar esas dinámicas ofensivas para poder competir en igualdad de condiciones.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s1.ppllstatics.com/elcorreo/www/multimedia/baskonia/2026/12/15/20261213_LEYMA-BASKONIA_FACTORIA9_055-U23602438084daQ-562x315%40El%2520Correo.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Tecnología de datos e IA para mejorar la gestión de los residuos</title>
+      <link>https://gasteizlive.vercel.app/?id=6fd910c34b</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=6fd910c34b</guid>
+      <pubDate>Tue, 15 Dec 2026 11:30:48 GMT</pubDate>
+      <author>El Correo</author>
+      <category>sociedad</category>
+      <description><![CDATA[Transformar el tratamiento de residuos, hacerlo más eficiente y poner en manos de las administraciones, por pequeñas que sean, toda la información es ahora posible gracias a los datos. Ése es el objetivo de Ecoembes al impulsar la plataforma SmartWaste, que recaba y analiza datos de los distintos procesos del reciclado. Disponer de información de mayor calidad y más transparente, permite aumentar la eficiencia y la sostenibilidad, tomar mejores decisiones y adaptarse con facilidad a las nuevas normativas y a las necesidades de cada territorio.
+
+Smartwaste supone un paso adelante en la digitalización de los servicios públicos basada en datos, que procura una mejor coordinación entre los participantes de cada proceso y un conocimiento más preciso de lo que ocurre en cada municipio. «Nuestro objetivo es que SmartWaste evolucione de manera que pueda convertirse en una herramienta para una gestión del reciclaje cada vez más digital, eficiente, transparente y basada en datos», explica Miriam Martín, Product Owner de Tecnología de Ecoembes.
+
+En su opinión, «no se trata sólo de recopilar información, sino de conseguir que esos datos puedan mejorar la gestión: optimizar rutas, dimensionar los contenedores, integrar automáticamente información de recogidas y plantas, detectar anomalías y reducir procesos manuales. La información permitirá evolucionar de una gestión reactiva a una más predictiva: no solo se podrá saber qué ha ocurrido, sino utilizar el histórico y tecnologías como la inteligencia artificial para detectar anomalías, simular escenarios y ayudar a tomar las decisiones más adecuadas», señala Martín.
+
+¿Qué otros cambios introduce SmartWaste en la gestión de residuos? Lo esencial es que proporciona la posibilidad de integrar la información que antes procedía de distintas fuentes para tener un seguimiento más exacto del reciclaje y, por tanto, una gestión mejor. Con la plataforma es posible conocer la situación real del servicio; visualizar y gestionar puntos de recogida, vehículos y rutas; obtener el número de kilos de residuos que llegan a cada planta, comprobar cuáles están disponibles y cuál es su efectividad, así como la calidad de su producción, tratamiento y almacenamiento. Además, permite generar herramientas visuales, como los mapas de calor, que proporcionan información territorial y facilitan la facturación basada en datos reales.
+
+Su implantación está siendo progresiva en distintos puntos de España y en diferentes grados de desarrollo. En la actualidad, Smartwaste está presente en más de760 municipios y da cobertura a cinco millones de ciudadanos, el 10% de la población española.
+
+El sistema integra ya más de 92.000 contenedores y 1.125 vehículos conectados, y monitoriza la producción del 12 % de las plantas de gestión de residuos. Solo en 2026, ha registrado 154.776 rutas y 423 millones de kilos gestionados. «La implantación es un proceso progresivo. El contacto con administraciones y gestores nos permite identificar necesidades reales y evolucionar», asegura Miriam Martín.
+
+El «feedback» de los usuarios es fundamental porque SmartWaste se construye sobre procesos reales. Cada municipio tiene una realidad tecnológica y operativa diferente, y ese contacto permite detectar dificultades, incorporar mejoras y hacer que la plataforma sea cada vez más sencilla y útil para quienes gestionan el servicio.
+
+«No es una herramienta para concienciar sobre el reciclaje, pero sí desempeña un papel indirecto muy importante, porque permite conocer mejor cómo funciona el sistema», señala Miriam Martín. A su juicio, «disponer de datos objetivos ayuda a que administraciones y gestores puedan entender mejor los hábitos de los ciudadanos y diseñar acciones mucho más dirigidas. Disponer de trazabilidad y datos fiables permite hacer más visible el resultado del esfuerzo colectivo. La visión que se plantea para SmartWaste es avanzar hacia un sistema de gestión de residuos más transparente y conectado con la ciudadanía».]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/rc/www/multimedia/sociedad/2026/12/15/54000988382_e7fc5f9327_b-kIr--562x315%40RC.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Uno de cada cinco españoles tiene dudas sobre la eficacia de las vacunas</title>
+      <link>https://gasteizlive.vercel.app/?id=21d7c53b82</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=21d7c53b82</guid>
+      <pubDate>Tue, 15 Dec 2026 11:30:46 GMT</pubDate>
+      <author>El Correo</author>
+      <category>sociedad</category>
+      <description><![CDATA[Uno de cada cinco españoles tiene dudas sobre las vacunas frente a un 80,2% que las considera eficaces para prevenir enfermedades o reducir sus ... complicaciones. Además, el 75,4% de la población confía en las recomendaciones de vacunación de los profesionales sanitarios y el 74,4% cree que las vacunas son seguras para la salud, según el primer Barómetro de la Asociación Española de Vacunología (AEV) de confianza vacunal en España 2026, presentado este martes.
+
+Los datos del estudio muestran una percepción positiva de las vacunas en la sociedad, una buen pilar sobre el que seguir avanzando para alcanzar mayores índices de inmunización. «Partimos de una base de confianza muy sólida. La gran mayoría de la población confía en las vacunas y entiende que vacunarse es también una forma de cuidar a los demás. El reto es que esa confianza se convierta en un hábito y que la vacunación forme parte del cuidado de la salud a lo largo de toda la vida, no solo de momentos puntuales», señala el presidente de la AEV, Jaime Jesús Pérez.
+
+El experto cree una parte importante de ese 20% de los ciudadanos que no cree completamente en la eficacia de los compuestos «son ganables para la causa». «No todos ellos son antivacunas», agrega Pérez, que reduce el número de los que resultan imposibles de convencer para vacunarse a menos del 5% de la población.
+
+Entre los motivos por los que la población duda de la eficacia de los compuestos o se enfrenta a alguna barrera ante los pinchazos, los entrevistados apuntan a los posibles efectos secundarios de algunas vacunas (el 60,3%), a los posibles cambios en las recomendaciones (55,8%), a dudas sobre alguna vacuna concreta, aunque no sobre todas (el 51,8%) y a la necesidad de contrastar varias fuentes antes de vacunarse (el 49,2%).
+
+El informe, que se ha elaborado a través de 3.379 cuestionarios, ofrece otros datos sobre la percepción de la vacunación de las enfermedades respiratorias, que centran las campañas periódicas de las administraciones sanitarias. En este sentido, casi la mitad de los españoles (el 46,3%) se vacuna todos o casi todos los años cuando existe una recomendación sanitaria (29,7% todos los años y 16,6% casi todos), mientras que el 11,3% lo hace algunos años, el 27,7% solo en alguna ocasión y el 11,6% declara no hacerlo nunca.
+
+En cambio, el 51% de los participantes afirma que no ha recibido ninguna recomendación de un profesional sanitario para vacunarse frente a la gripe, la covid-19 u otra enfermedad respiratoria en los últimos doce meses. Solo el 25,2% la recibió de forma clara y el 18%, de forma general o poco concreta.
+
+El estudio pone el foco en la importancia de que el personal sanitario ejerza, con sus recomendaciones y con su ejemplo, de puente hacia la vacunación a los ciudadanos. El personal sanitario es la fuente de información en la que más confían los pacientes (el 79,8% lo hace), ligeramente por encima de las sociedades científicas y colegios profesionales (76,6%) y las autoridades sanitarias (66,9%). Muy por detrás se sitúan los familiares y amigos (44,1%), los medios de comunicación (38,9%), las redes sociales (21,8%) y los influencers (21,1%).
+
+Además, tres de cada cuatro españoles (75,4%) confían en las recomendaciones de vacunación de los profesionales sanitarios, el 74,2% cree que las autoridades sanitarias recomiendan las vacunas cuando existe evidencia suficiente y el 70,1% sostiene que las vacunas pasan controles suficientes antes de ser aprobadas.
+
+«El profesional sanitario que se vacuna recomienda la vacunación de una forma mucho más activa que el que no se vacuna», asegura Jaime Jesús Pérez, que matiza los bajos datos que en ocasiones se ofrecen sobre la vacunación de este grupo de población.
+
+«Debemos tener en cuenta que entre los profesionales sanitarios se incluyen administrativos, celadores y otros trabajadores que no pertenecen propiamente al ámbito científico y que pueden bajar la media de vacunación del grupo. Pero entre los puramente sanitarios, las cifras se elevan un 20% más que en los que no lo son. Aun así, tenemos que dar un ejemplo a la sociedad», asevera Pérez.
+
+La vacuna contra la gripe es vista como la más eficaz, con un 77% de la población que así lo considera, trece puntos por encima de la de la covid-19, que se queda en el 63,9%. Pero todas las evidencias dejan claro que vacunarse es mucho mejor que no vacunarse. El presidente de la AEV recuerda que en Estados Unidos se han notificado 17 muertes por sarampión entre personas que no se han vacunado.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s1.ppllstatics.com/rc/www/multimedia/sociedad/2026/12/15/menor-vacunada-palencia-U43662147323oBA-562x315%40RC.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title>El jefe de la Policía Local de Badajoz da positivo en drogas tras un accidente de tráfico</title>
+      <link>https://gasteizlive.vercel.app/?id=afb26a3be2</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=afb26a3be2</guid>
+      <pubDate>Tue, 15 Dec 2026 11:30:44 GMT</pubDate>
+      <author>El Correo</author>
+      <category>sociedad</category>
+      <description><![CDATA[El superintendente de la Policía Local de Badajoz, Rubén Muñoz, ha dado positivo en un test de drogas este lunes tras un accidente de tráfico ... en la capital pacense.
+
+El siniestro ha tenido lugar sobre las nueve de la mañana en la avenida Príncipe de Asturias, cuando conducía un vehículo del cuerpo sin rotular.
+
+El suceso no ha provocado heridos y se ha tratado de un choque contra un árbol. La Policía Judicial de Tráfico tiene abierta una investigación para esclarecer qué ha ocurrido. Las fuentes consultadas señalan que Muñoz, de 48 años, perdió el control del vehículo y colisionó contra el árbol, por lo que se le imputan presuntos daños contra el patrimonio.
+
+El protocolo que se ha seguido esta mañana con el conductor incluye la elaboración de pruebas de consumo de alcohol y drogas. En el primero ofreció un resultado negativo, pero el segundo dio positivo. Los resultados y las muestras del análisis se han remitido a una empresa que se encarga de verificar el primer diagnóstico para confirmar que efectivamente se encontraba bajo los efectos de estas sustancias al volante.
+
+Según ha podido saber este periódico , el Ayuntamiento de la capital pacense está a la espera de recibir estos segundos resultados para adoptar medidas sobre la persona que está al frente del cuerpo de la Policía Local.
+
+Para ello, le tendrían que abrir expediente disciplinario al tratarse de una falta muy grave y, como tal, podría conllevar la separación del servicio.
+
+La unidad de atestados ha elaborado un informe y la investigación continúa abierta. Casi doce horas después de la colisión, el Gobierno local no ha adoptado ninguna decisión al respecto. Las adoptarán, según ha podido saber este medio, cuando los investigadores hayan podido esclarecer todas las circunstancias del incidente. Las primeras informaciones apuntan a que circulaba solo en el vehículo.
+
+Muñoz llegó al Ayuntamiento de Badajoz en 2013, donde comenzó a ejercer el cargo de forma interina. Dos años después tomó posesión de la plaza. Lleva, por tanto, trece años al frente del cuerpo municipal, aunque en 2021 aspiró a un puesto en la Policía de Salamanca. Sus últimos años han estado rodeados de polémicas.
+
+Otro suceso que levantó suspicacias alrededor de Rubén Muñoz ocurrió en mayo de 2022, cuando se detuvo a un hombre en Badajoz tras denunciarse que había encañonado con una pistola a Rubén Muñoz, jefe de la Policía Local de la ciudad, después de que este le diera el alto en su coche camuflado en la zona de la calle Sepúlveda y el Casco Antiguo.
+
+El superintendente de la Policía Local afirmó que todo sucedió cuando detuvo su vehículo camuflado para identificar a un hombre que había arrojado un papel de plata al suelo.
+
+El mando policial explicó a la Policía Nacional que ese día estaba realizando «labores propias de la Policía Local» en la calle Sepúlveda cuando observó la presencia de un varón de unos 50 años que, tras advertir su presencia, tiró al suelo un papel de plata. Fue en ese momento, según el relato del superintendente, cuando decidió detener el vehículo policial camuflado en el que se desplazaba para darle el alto y requerir la documentación al sospechoso. Para ello le mostró el carné profesional y la placa policial.
+
+Sin embargo, en febrero de 2023 el juzgado archivó la causa al comprobar que la investigación de la Policía Nacional no encontró indicios suficientes y que las cámaras y los testigos no acreditaron que se cometiera el delito.
+
+En el mismo año del episodio de la pistola, el superintendente denunció al Ayuntamiento en los juzgados para cobrar 4.295 horas extraordinarias realizadas entre 2013 y 2018. Reclamó 250.000 euros y llegó hasta el Supremo, donde le denegaron la reivindicación.
+
+En su decisión, el Supremo establece que «las sentencias de primera instancia y apelación desestiman la demanda al considerar que muchas de las actividades que se alegan como horas extraordinarias eran previsibles, y por tanto no se ajustan a la definición que sobre las horas extraordinarias establece la legislación. A ello se añade que se han dictado en el Ayuntamiento, regulando estas cuestiones (y cita varios acuerdos de pleno) que el complemento que tiene el puesto asignado retribuye la dedicación de una forma que impide, expresamente, el cobro de gratificaciones».
+
+Llegó a presentar otro recurso para cobrar las horas extra entre 2018 y 2021. Pero desistió de seguir adelante al conocer que el TSJEx ratificaba la sentencia de primera instancia del primer pleito y que daba la razón al Ayuntamiento. Esto es, que no le correspondía percibir 251.919 euros que pedía por trabajos realizados entre 2013 y 2018.
+
+Muñoz obtuvo en un primer momento la segunda mejor nota, tenía 35 años, trabajaba en la sección de tráfico de la Policía Local de Salamanca y era licenciado en Derecho cuando peleó en el Ayuntamiento de Badajoz por su puesto hace trece años.
+
+En España rige el principio de tolerancia cero respecto al consumo de drogas al volante, sancionando tanto la mera presencia en el organismo como la conducción bajo su influencia real. Las consecuencias varían según si el caso se tramita por la vía administrativa o por la vía penal.
+
+En el primer caso, de acuerdo con el artículo 14 de la Ley de Tráfico y Seguridad Vial, está prohibido circular con presencia de drogas en el organismo, sin necesidad de que exista afectación visible en la conducción. La multa es de 1.000 euros (catalogada como infracción muy grave) y retirada de 6 puntos del permiso de conducir. Además, los agentes pueden inmovilizar el vehículo si no existe otro conductor habilitado que pueda hacerse cargo.
+
+En el segundo supuesto, si los agentes demuestran que el consumo altera las capacidades físicas o mentales para manejar el vehículo (por síntomas externos o maniobras), el caso pasa a ser un delito según el artículo 379.2 del Código Penal. Además, el juez impone una de estas tres medidas: cárcel de 3 a 6 meses, multa económica de 6 a 12 meses, o trabajos comunitarios de 31 a 90 días, así como la retirada de carné y por tanto la prohibición de conducir vehículos a motor y ciclomotores durante un plazo de más de 1 año y hasta 4 años.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/rc/www/multimedia/nacional/2026/12/15/accidente-badajoz-policia-local-U20140197619153E-kZFE--562x315%40RC.jpg" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Vitoria registra un gasto de agua doméstico de 102 litros diarios por habitante</title>
+      <link>https://gasteizlive.vercel.app/?id=726cd9211d</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=726cd9211d</guid>
+      <pubDate>Tue, 15 Dec 2026 11:28:36 GMT</pubDate>
+      <author>Diario de Noticias</author>
+      <category>alava</category>
+      <description><![CDATA[El Palacio de Villa Suso acoge hoy la jornada «El reto de la inversión en el ciclo urbano del agua», organizada por DAQUAS -Asociación Española del Agua Urbana-, en colaboración con AMVISA. Este encuentro reúne a responsables públicos, operadores y expertos para analizar las necesidades de inversión en las infraestructuras de abastecimiento y saneamiento.
+
+La alcaldesa de Vitoria-Gasteiz, Maider Etxebarria, ha inaugurado la jornada en la que ha defendido la necesidad de “mantener una inversión constante para garantizar un servicio de agua seguro, eficiente y sostenible”. En este sentido, ha advertido de que desafíos como el cambio climático, las nuevas exigencias ambientales y la modernización de las redes obligan a las administraciones a anticiparse y planificar con visión de futuro.
+
+Etxebarria ha puesto en valor el compromiso de Vitoria-Gasteiz con la sostenibilidad y los resultados alcanzados gracias a la gestión de AMVISA. Entre ellos, ha destacado que el consumo doméstico de agua se sitúa en torno a los 102 litros por habitante y día, mientras que el rendimiento de las redes de distribución alcanza el 90 %.
+
+Asimismo, ha subrayado el importante esfuerzo inversor realizado por la empresa municipal de aguas en los últimos cinco años en los que AMVISA ha pasado de invertir 8 millones de euros anuales a los 15 millones actuales, destinando por primera vez el 50 % de su presupuesto a infraestructuras.
+
+”Tenemos la responsabilidad de anticiparnos, tomar decisiones con visión de futuro y realizar las inversiones necesarias para que nuestras ciudades sigan contando con infraestructuras preparadas para afrontar los desafíos de las próximas décadas”, ha señalado la alcaldesa.
+
+Finalmente, Maider Etxebarria ha destacado la importancia de encuentros como este para compartir experiencias, debatir sobre modelos de financiación y buscar soluciones conjuntas que permitan afrontar los retos del sector. “Desde Vitoria-Gasteiz y desde AMVISA queremos seguir contribuyendo a ese objetivo, convencidos de que proteger el agua es proteger nuestro futuro”, ha concluido.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/aa5badc5-9b59-444d-bc5e-0db32928bd86_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Vitoria destina 17,6 millones para &quot;reforzar la apuesta por los servicios, la actividad física y el bienestar&quot;</title>
+      <link>https://gasteizlive.vercel.app/?id=3ef549f7af</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=3ef549f7af</guid>
+      <pubDate>Tue, 15 Dec 2026 11:16:44 GMT</pubDate>
+      <author>Diario de Noticias</author>
+      <category>alava</category>
+      <description><![CDATA[El Ayuntamiento de Vitoria-Gasteiz ha puesto sobre la mesa un proyecto de presupuestos para el Departamento de Deporte, Salud y Cooperación al Desarrollo que supone un salto cualitativo y cuantitativo en la inversión pública. La propuesta, que contempla un incremento del 12% respecto al ejercicio actual, fija la dotación global para el año 2027 en 17.627.141,85 euros. Esta cifra no es casualidad: responde al objetivo explícito de reforzar la apuesta institucional por los servicios públicos, la promoción de la actividad física y la mejora del bienestar de la ciudadanía.
+
+Ana López de Uralde, responsable del área, ha defendido estas partidas durante la presentación de las cuentas, insistiendo en la necesidad de facilitar el desarrollo de programas que vayan más allá del mero ejercicio físico. Su propuesta abarca un espectro amplio que incluye el fomento de la salud física y mental, la promoción de la solidaridad y la atención al bienestar animal, pilares fundamentales para una gestión integral de la calidad de vida en la ciudad.
+
+El epicentro de este incremento presupuestario se encuentra en el Servicio de Deporte, que verá cómo su asignación asciende hasta los 12.489.795,38 euros, lo que representa un aumento del 16% en comparación con el año en curso. Para López de Uralde, este esfuerzo económico no es baladí: "Este importante incremento refleja el esfuerzo presupuestario que realizamos para mantener y desarrollar la actividad deportiva municipal". La edil subraya que se trata de los incrementos cuantitativos más significativos en la historia reciente de este departamento, consolidando una apuesta muy fuerte por los servicios deportivos y las actividades dirigidas a la vecindad.
+
+El desglose de estas inversiones revela una estrategia clara centrada en la oferta de actividades y la mejora de los servicios. Así, se destinan 2,5 millones de euros específicamente a la programación de actividades físicas. Paralelamente, la partida de servicios deportivos experimenta un notable crecimiento, pasando de los 2,06 millones de euros actuales a una previsión de 3.315.000 euros. Esta ampliación busca garantizar que la red deportiva funcione con la eficiencia y la calidad que exige la demanda ciudadana.
+
+La inversión en infraestructuras también forma parte de este compromiso con la calidad del servicio. Se ha reservado una partida de 175.000 euros para el mantenimiento y las mejoras de las instalaciones deportivas municipales. Según ha explicado la concejala, existe una necesidad permanente de cuidar estos espacios para no perder el estándar de calidad. "Seguiremos trabajando para priorizar las actuaciones necesarias, junto con las inversiones que se desarrollen a través de otros instrumentos presupuestarios y de gestión de otros departamentos", ha señalado, recordando que la calidad de la oferta deportiva depende intrínsecamente de los recursos destinados a atender las instalaciones y prestar los servicios.
+
+La planificación estival tampoco queda al margen de esta política de refuerzo. La previsión de gasto para la campaña deportiva de verano aumenta desde los 800.000 euros del curso actual hasta los 820.000 euros. Este incremento tiene como objetivo mantener un servicio de especial relevancia durante los meses de calor, asegurando la continuidad de las alternativas de actividad deportiva y ocio saludable que la ciudadanía demanda en esta época del año.
+
+Además del apoyo a la infraestructura y la programación general, el presupuesto incorpora movimientos específicos de apoyo al tejido asociativo y federativo. El Servicio de Deporte duplica la partida destinada al convenio con el club Gaztedi, que se situará en 40.000 euros, una decisión motivada por el salto de categoría de su conjunto femenino. En el ámbito del ciclismo, se destinarán 10.000 euros a la Federación Alavesa de Ciclismo, con el fin de cubrir los costes de organización y disputa de la prueba de BTT femenino 'Hiru Hiriburuak'.
+
+López de Uralde ha querido dejar claro que el deporte municipal es un ecosistema que no se sostiene únicamente con la acción directa del Ayuntamiento. "El deporte municipal no se construye únicamente desde el Ayuntamiento, se construye también con el trabajo diario de los clubes, las federaciones y las entidades deportivas", ha manifestado. En consonancia con esta visión de colaboración, el documento presupuestario recoge las cantidades asignadas a diversas entidades y clubes de la ciudad, incluyendo a Araski, Zuzenak, Fundación 5+11, Gloriosas, Aspace, Apdema, Autismo Araba, Parabadminton, así como las convocatorias generales de subvenciones que permiten financiar la actividad de numerosos agentes del sector.
+
+Por su lado, el Servicio de Salud Pública contará con un presupuesto de 1,7 millones de euros, para desarrollar programas de prevención, vigilancia y protección de la salud pública, así como de bienestar animal.
+
+La concejala responsable del área ha destacado que estas cuentas refuerzan "el compromiso del Gabinete Etxebarria con la protección de la salud y el bienestar de la ciudadanía". En este sentido, López de Uralde ha destacado el refuerzo de partidas para la prevención de adicciones, la promoción de la salud, el control de plagas, la atención animal y la protección ante emergencias sanitarias.
+
+Entre las principales partidas, destaca el incremento del 20% en el programa de prevención de adicciones, que dispondrá de 140.000 euros, 23.000 más que en el ejercicio actual. López de Uralde ha señalado que esta apuesta responde a la importancia de "la prevención, la sensibilización y el trabajo con diferentes colectivos, especialmente con la población joven".
+
+También aumentará un 9,5%, hasta alcanzar los 186.000 euros, la partida destinada a los programas de desinfección, desinsectación y desratización, fundamentales para la prevención y la protección de la salud pública y ambiental.
+
+En materia de bienestar y protección animal, se reforzarán los recursos destinados a la atención de los animales. La partida de alimentación aumentará un 26%, hasta los 39.100 euros, mientras que el suministro de farmacia animal contará con 46.600 euros, incrementando en un 20% la del año en curso.
+
+Asimismo, el convenio con GADEN para el control de las colonias felinas se incrementará en 5.000 euros, hasta alcanzar los 32.000 euros. El presupuesto también contempla un aumento para el mantenimiento de los 48 desfibriladores municipales, que pasa de 13.491 a 17.000 euros.
+
+Por otra parte, el 42% del presupuesto del Servicio de Salud Pública, un total de 732.000 euros, se destinará a convenios y subvenciones. De esta cantidad, 470.000 euros se asignarán a la convocatoria de ayudas para la promoción de la salud, mientras que los 262.000 euros restantes se destinarán a financiar los convenios con asociaciones como Zuzenak, Asajer y Fundación Jeiki, entre otras, así como con Aspanafoa, cuyo convenio aumentará en 4.000 euros, hasta alcanzar los 10.000 euros.
+
+El Servicio de Cooperación al Desarrollo contará el próximo ejercicio con un presupuesto de 3.239.029 euros, un 5% más que en el ejercicio anterior. Más de la mitad de esta dotación se destinará a la convocatoria de subvenciones a proyectos de cooperación, que aumentará en 151.569 euros, hasta alcanzar los 2.229.730 euros.
+
+Por su parte, la partida destinada a convenios ascenderá a 885.500 euros, con el mantenimiento de los acuerdos de colaboración con entidades como Euskal Fondoa, AFANIS y la Asociación Africanista Manuel Iradier, entre otras.
+
+Asimismo, se mantendrá la colaboración con la Diputación Foral de Álava para el Fondo Alavés de Emergencia (FAE), al que el Ayuntamiento propone aportar 175.000 euros, un 3% más que en el ejercicio vigente. Además, en 2027 el Gobierno municipal mantendrá el compromiso de destinar el 0,7% de su presupuesto a la cooperación al desarrollo.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/7845781e-00be-4a15-bae1-093f3a65a736_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
+    </item>
     <item>
       <title>La película &#x27;La bola negra&#x27; lidera los Goya con 20 candidaturas</title>
       <link>https://gasteizlive.vercel.app/?id=ae8964a567</link>
@@ -2123,122 +2303,6 @@ El origen de las pesquisas se remonta al momento en que los agentes recibieron i
 
 El conflicto que motivó esta extrema medida radicaba en una intensa disputa entre ambos hermanos por el reparto de la herencia de su padre, quien falleció hace aproximadamente un año. El difunto legó a sus hijos una vivienda y una finca, bienes que se convirtieron en el foco de la contienda familiar. Tras su puesta a disposición judicial, el juzgado competente en la investigación ha impuesto al detenido una medida cautelar consistente en una orden de alejamiento de mil metros respecto de la víctima.]]></description>
       <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/rc/www/multimedia/sociedad/2026/12/14/detenido-talavera-k0QH--562x315%40RC.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>El sector metalúrgico vizcaíno amenaza con un conflicto si la patronal no reanuda las negociaciones</title>
-      <link>https://gasteizlive.vercel.app/?id=28188d58b8</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=28188d58b8</guid>
-      <pubDate>Mon, 14 Dec 2026 10:31:05 GMT</pubDate>
-      <author>El Correo</author>
-      <category>economia</category>
-      <description><![CDATA[La negociación para la renovación del convenio colectivo del sector metalúrgico en Bizkaia ha entrado en una fase crítica, marcada por la inmovilidad de la patronal y la creciente tensión social. Esta mañana, cientos de trabajadores del metal han tomado las calles para visibilizar su rechazo al estancamiento de las conversaciones, una movilización convocada de forma conjunta por los cuatro sindicatos presentes en la mesa negociadora: ELA, CC OO, LAB y UGT. La protesta ha tenido como objetivo principal ejercer presión sobre la Federación Vizcaína de Empresas del Metal (FVEM), a quien las centrales sindicales acusan de mantener un bloqueo que impide alcanzar un nuevo acuerdo. Según denuncian los representantes de los trabajadores, el proceso, iniciado hace prácticamente un año, ha acumulado más de una decena de reuniones que se han cerrado sin registrar ningún avance significativo.
-
-La jornada de protesta ha seguido un itinerario simbólico y estratégico: ha arrancado frente a la sede de la FVEM, situada en la Plaza Euskadi, y ha concluido en las inmediaciones de la sede del Consejo de Relaciones Laborales (CRL), lugar donde se estaba celebrando una nueva sesión de la mesa negociadora. En ese contexto, Mikel Etxebarria, responsable del área de Industria y Metal de ELA, ha lanzado una advertencia tajante sobre las consecuencias de la persistencia del impasse. «Si el bloqueo sigue adelante, tendremos que encaminarnos a un escenario de conflicto. Ha pasado casi un año de bloqueo permanente por parte de la patronal», ha afirmado, subrayando la gravedad de la situación.
-
-La desconfianza hacia la parte empresarial no es reciente. Ya en octubre, los cuatro sindicatos articularon una plataforma conjunta con el propósito específico de desencallar las negociaciones. No obstante, Marta Ayala, representante de Industria de CC OO, ha señalado que esa iniciativa no ha fructificado. «La patronal no nos ha contestado los 25 puntos que planteamos, y lo único que traen son medidas regresivas», ha indicado, reflejando la percepción de que la FVEM se limita a proponer retrocesos en las condiciones laborales en lugar de abordar las demandas planteadas.
-
-En la misma línea de crítica, Iratxe Azkue, responsable de Industria de LAB, ha remarcado que «a la FVEM se le han acabado las excusas, porque la negociación está totalmente bloqueada y no tiene voluntad para avanzar». Para Azkue, la movilización de este lunes marca un punto de inflexión: «el Metal vizcaíno ha entrado en una nueva fase». Aunque ha reconocido que «no tenemos muchas esperanzas en la reunión de hoy», ha dejado claro el camino a seguir en caso de que no se alcancen avances concretos: «si no logramos avances, está claro que saldremos a la lucha, porque es el único modo que tenemos de lograr acuerdos, que es lo que pasó en los dos convenios anteriores».
-
-Por su parte, Raúl Ayuso, responsable de UGT FICA (Federación de Industria, Construcción y Agro) en Euskadi, ha cerrado el ciclo de declaraciones reafirmando la determinación del sindicato de no permitir que la inacción empresarial se prolongue. «No vamos a permitir que bloqueen la negociación durante más tiempo. Si no vienen con alguna respuesta real, nos veremos otra vez en la calle», ha concluido, dejando abierta la posibilidad de nuevas movilizaciones si la FVEM no presenta propuestas concretas y viables en la mesa de negociación.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/14/IMG_8861-U52734263284xji-562x315%40El%2520Correo.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>España se opone a la reducción del 20% en la cuota de merluza sur propuesta por la UE para 2027</title>
-      <link>https://gasteizlive.vercel.app/?id=7cc07de0c8</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=7cc07de0c8</guid>
-      <pubDate>Mon, 14 Dec 2026 10:31:01 GMT</pubDate>
-      <author>El Correo</author>
-      <category>economia</category>
-      <description><![CDATA[La mesa de negociación de las posibilidades de pesca para el Atlántico y el Mediterráneo, que se ha puesto en marcha este lunes en Bruselas, se perfila como uno de los enfrentamientos más complejos de los últimos tiempos. Así lo ha advertido el ministro de Agricultura, Pesca y Alimentación, Luis Planas, a su llegada a la capital belga, quien ha calificado la jornada como «de ... las más difíciles». El punto de fricción principal radica en el rechazo total del Gobierno español al punto de partida marcado por la Comisión Europea, que incluye un recorte del 20% en la cuota de merluza sur y una reducción del 15% en las capturas de lenguado. Estas dos medidas impactan de lleno en la flota vasca, afectando especialmente a los barcos de artes menores que operan desde puertos como Bermeo y Hondarribia.
-
-La propuesta del Ejecutivo comunitario, que determina los límites de extracción basándose en el estado de salud de las especies, contempla rebajar las oportunidades de captura de la merluza sur hasta las 13.956 toneladas. Esta cifra tendrá una incidencia significativa en parte de la flota de altura de Ondarroa, que faena en el Golfo de Bizkaia. Ante esta situación, el ministro Planas ha dejado clara la postura de Madrid: «Nos oponemos a la propuesta del recorte del 20% en la merluza sur. Existe la posibilidad de que las reducciones sean menores».
-
-Además de la merluza, la delegación española defenderá ante los Veintisiete que tanto la sardina ibérica como la lubina queden al margen del sistema de cuotas de la Unión Europea. En la actualidad, son los Estados miembros —Francia, España y Portugal— quienes fijan estas capturas a nivel nacional. Planas ha argumentado que se trata de «planes de gestión que funcionan, que están validadas por el ICES y que aseguran la sostenibilidad de esta pesquerí», insistiendo en la eficacia de los mecanismos actuales frente a la imposición de una cuota comunitaria.
-
-El escenario se complica aún más con las negociaciones relativas al Mediterráneo, donde Bruselas plantea una drástica reducción del 32% en los días de pesca. Para España, esto supondría limitar la actividad a 97 días al año por buque. El ministro ha calificado esta iniciativa de la Comisión de «decepcionante» e «inaceptable», subrayando que «es una bofetada a un sector que ha hecho un inmenso esfuerzo». La tensión, por tanto, se mantiene alta en una cumbre que busca un equilibrio entre la sostenibilidad biológica y la viabilidad económica de las flotas europeas.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/rc/www/multimedia/economia/2026/12/14/planas-efe-keEB--758x424%40RC.jpg" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Concurso abierto para el cartel de las Fiestas de San Prudencio y Estíbaliz en Álava</title>
-      <link>https://gasteizlive.vercel.app/?id=3b64ebce7a</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=3b64ebce7a</guid>
-      <pubDate>Mon, 14 Dec 2026 10:21:24 GMT</pubDate>
-      <author>Diario de Noticias</author>
-      <category>alava</category>
-      <description><![CDATA[La Diputación Foral de Álava, a través de su Departamento de Cultura y Deporte, ha lanzado la convocatoria oficial para la selección del cartel que anunciará las Fiestas de Álava, San Prudencio y Nuestra Señora de Estíbaliz de 2027. Esta iniciativa no busca únicamente definir la imagen gráfica de unas celebraciones que son un emblema del Territorio Histórico, sino que persigue un doble objetivo cultural: dinamizar la participación artística local y servir de plataforma de apoyo para la creatividad emergente, especialmente entre los jóvenes diseñadores.
-
-La estructura del concurso se divide en dos vías de participación claramente diferenciadas. Por un lado, existe una categoría general de acceso universal, abierta a cualquier persona física sin distinción de nacionalidad ni lugar de residencia. Por otro, se ha habilitado una modalidad específica denominada 'Gazte', reservada exclusivamente a menores de 25 años que acrediten estar cursando o haber cursado estudios oficiales vinculados al ámbito de las artes o el diseño.
-
-El presupuesto económico destinado a esta edición asciende a un total de 3.500 euros, distribuidos de la siguiente manera: en la categoría general, las cinco propuestas que accedan a la fase de finalistas recibirán una dotación individual de 350 euros. En la modalidad 'Gazte', la propuesta que resulte ganadora obtendrá la misma cantidad, 350 euros. A estas cantidades se suma el premio principal: el autor o autora del cartel ganador percibirá 1.400 euros. Esta cifra es acumulable si el participante ha sido previamente seleccionado como finalista en la categoría general o si ha ganado la categoría 'Gazte', lo que elevaría el ingreso total a 1.750 euros. Como es preceptivo, todos los premios estarán sujetos a las retenciones fiscales correspondientes.
-
-El proceso de presentación de las obras varía según la categoría elegida. Los aspirantes a la categoría general deberán entregar un dosier elaborado conforme al modelo aprobado en la convocatoria. Este documento debe contener entre tres y cinco ilustraciones o diseños, con la exigencia de que al menos dos de ellos sean carteles. Una vez que el jurado haya seleccionado las cinco propuestas finalistas, sus autores tendrán la obligación de elaborar un cartel definitivo. En cambio, quienes opten por la categoría 'Gazte' deberán presentar directamente su propuesta de cartel, acompañada de la acreditación de los requisitos formativos exigidos. En esta modalidad, se permite la presentación de más de un cartel por participante.
-
-Desde el punto de vista técnico y normativo, los diseños finales deben incorporar obligatoriamente una tipografía bilingüe, otorgando la posición preferente al euskera. El texto exacto que debe figurar en el cartel es: 'ARABAKO JAIAK San Prudentzio eta Estibalizko Andre Maria Apirilak 28-maiatzak 1/2027 FIESTAS DE ÁLAVA San Prudencio y Nuestra Señora de Estíbaliz 28 de abril-1 de mayo/2027'. Asimismo, las bases establecen que las obras deben ser originales e inéditas, no haber sido premiadas con anterioridad en otros certámenes y ser de autoría directa de la persona participante. Una de las prohibiciones más destacadas de esta edición es la utilización de inteligencia artificial (IA) en la elaboración de los diseños, una restricción que busca garantizar la autenticidad del trazo humano.
-
-El plazo para presentar las candidaturas permanecerá abierto hasta el 25 de enero de 2027, a las 23.59 horas. Los interesados pueden realizar el envío a través de dos vías: de forma electrónica, accediendo a la Sede Electrónica de la Diputación Foral de Álava, o de manera presencial, depositando la documentación en el Registro General de la institución, situado en la calle Ramiro de Maeztu, número 14, en Vitoria-Gasteiz. Quienes deseen consultar las bases completas o descargar el formulario de solicitud, pueden hacerlo en la página web de la Diputación Foral de Álava, bajo el título de la convocatoria 2027 para el cartel anunciador de las Fiestas de Álava, San Prudencio y Nuestra Señora de Estíbaliz.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/b9fd80c6-568c-4c59-a51f-393402dc1849_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>&quot;Estafa del buen empleado&quot; avanza en Euskadi y genera alarma en comercios y negocios</title>
-      <link>https://gasteizlive.vercel.app/?id=de4e9037cb</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=de4e9037cb</guid>
-      <pubDate>Mon, 14 Dec 2026 10:01:10 GMT</pubDate>
-      <author>El Correo</author>
-      <category>sociedad</category>
-      <description><![CDATA[El Ministerio del Interior, a través de la Guardia Civil, ha emitido este lunes una alerta de máxima prioridad ante la proliferación de una nueva modalidad de fraude telefónico que está generando preocupación entre el tejido comercial y empresarial de Euskadi. Detección reciente de las fuerzas de seguridad revela un incremento significativo de llamadas fraudulentas dirigidas a comercios y empresas de la Comunidad Autónoma vasca en las últimas semanas. Esta práctica, conocida como la «estafa del buen empleado», se fundamenta en sofisticadas técnicas de ingeniería social y 'vishing', una forma específica de estafa que explota la confianza y la vulnerabilidad percibida en el interlocutor.
-
-El modus operandi de estos ciberdelincuentes es meticuloso y se centra en la suplantación de identidad. Los estafadores contactan con trabajadores de diversas compañías haciéndose pasar por jefes directos, directores o altos responsables de la organización. No obstante, el alcance de la suplantación no se limita exclusivamente al ámbito jerárquico interno; en numerosas ocasiones, los delincuentes asumen la identidad de representantes de organismos públicos, empresas de mensajería, asesores legales o proveedores de otros servicios externos. La táctica principal consiste en forjar una relación de confianza instantánea con el empleado y, simultáneamente, crear un escenario de urgencia extrema que impulse al trabajador a actuar de forma precipitada, omitiendo los protocolos de verificación habituales.
-
-Para materializar el fraude, los autores comunican al empleado la existencia de supuestas deudas, multas administrativas, facturas pendientes de pago o compras urgentes que deben liquidarse de inmediato para evitar graves perjuicios a la empresa. En otros casos, simulan que el propio responsable del negocio está al otro lado de la línea o que ha autorizado previamente dicha operación, añadiendo una capa de verosimilitud al engaño. Una vez lograda la confianza de la víctima, los estafadores proceden a solicitar el uso de fondos de la caja registradora o, incluso, de dinero personal del trabajador. La exigencia es que el pago se realice de manera inmediata y a través de métodos financieros que dificultan o impiden la recuperación de los fondos, tales como tarjetas regalo, códigos prepago, criptomonedas o transferencias bancarias inmediatas.
-
-Además de la presión económica, los delincuentes emplean estrategias de presión psicológica para aislar a la víctima. Solicitan explícitamente al trabajador que no consulte la situación con ningún compañero de equipo ni con ningún responsable superior, aprovechándose de la buena fe del empleado y de su deseo de resolver rápidamente el supuesto problema para proteger la integridad de la empresa.
-
-Ante esta amenaza, las autoridades han establecido una serie de recomendaciones operativas que los negocios deben implementar de forma inmediata para blindarse contra este tipo de ataques:
-
-En primer lugar, es fundamental establecer protocolos internos estrictos. Los empleados no deben realizar pagos imprevistos ni facilitar información confidencial por teléfono sin contar con la autorización expresa y verificada del responsable.
-
-En segundo lugar, ante cualquier duda, la acción correcta es cortar la comunicación y proceder a la verificación directa. El trabajador debe contactar con el responsable o encargado utilizando su número de teléfono habitual y conocido. Bajo ningún concepto se debe utilizar el número telefónico facilitado por el supuesto responsable durante la llamada fraudulenta, ya que este suele estar controlado por los estafadores.
-
-Tercero, se debe desconfiar de la urgencia. La presión para realizar una operación financiera de forma inmediata constituye una de las principales señales de alerta de una posible estafa.
-
-Cuarto, está prohibido facilitar información confidencial, códigos de acceso o credenciales durante llamadas no solicitadas.
-
-Quinto, en el caso de que se haya realizado algún pago, se debe contactar inmediatamente con la entidad bancaria para intentar bloquear la transacción y denunciar los hechos ante las Fuerzas y Cuerpos de Seguridad del Estado, aportando todos los datos disponibles sobre la llamada y la operación realizada.
-
-La Guardia Civil concluye recordando que, ante cualquier petición urgente e inesperada, la medida más eficaz es detenerse, cortar la comunicación y comprobar directamente la información. Las autoridades advierten que este procedimiento prudente «puede evitar que una empresa sea víctima de una estafa».]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s1.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/14/estafa-buen-empleado-euskadi-kzME--562x315%40El%2520Correo.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Las pensiones de 2027, con revalorización aprobada este martes por el Gobierno</title>
-      <link>https://gasteizlive.vercel.app/?id=c19600e8d1</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=c19600e8d1</guid>
-      <pubDate>Mon, 14 Dec 2026 10:01:08 GMT</pubDate>
-      <author>El Correo</author>
-      <category>economia</category>
-      <description><![CDATA[El Consejo de Ministros reunido este martes pondrá sobre la mesa la aprobación de la revalorización de las pensiones correspondientes al ejercicio 2027. Esta decisión se tomará en un contexto político singular, dado que el Gobierno se encuentra en funciones, y llegará tras la confirmación del dato de inflación de noviembre por parte del Instituto Nacional de Estadística. Fuentes gubernamentales han confirmado a este medio la información que había sido adelantada previamente por la prensa.
-
-El Ejecutivo se encontraba en la obligación de esperar al menos hasta esta jornada para poder determinar con exactitud la inflación promedio que servirá de guía para el incremento de estas cuantías. Dicha media se calcula tomando como base el Índice de Precios al Consumidor (IPC) comprendido entre diciembre de 2025 y noviembre del año en curso.
-
-Hace apenas dos semanas, cuando el dato adelantado del IPC se hizo público, el Gobierno ya se había mostrado satisfecho con la cifra y anunció, a solo 48 horas de las elecciones generales, una serie de subidas: las pensiones mínimas experimentarían un aumento del 3,5%, mientras que las pensiones no contributivas se incrementarían en un rango que oscila entre el 8,8% y el 14,2%.
-
-En términos estadísticos, la cifra final de inflación rara vez sufre variaciones significativas una vez que se confirma el dato definitivo. Incluso en el improbable caso de que ocurra algún ajuste, la magnitud de dicha variación no suele ser lo bastante grande como para alterar el promedio de los doce meses y, por consiguiente, modificar de manera relevante el porcentaje de revalorización ya anticipado.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s1.ppllstatics.com/rc/www/multimedia/economia/2026/12/14/1520917221-U32525785005wPZ-562x315%40RC.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>La licitación del centro de acogida a víctimas de violencia machista en Álava queda anulada</title>
-      <link>https://gasteizlive.vercel.app/?id=d6b204f454</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=d6b204f454</guid>
-      <pubDate>Mon, 14 Dec 2026 09:32:29 GMT</pubDate>
-      <author>Diario de Noticias</author>
-      <category>alava</category>
-      <description><![CDATA[El Órgano Administrativo Foral de Recursos Contractuales (OAFRC) ha declarado nulo el proceso de licitación correspondiente al Centro de Acogida Inmediata (CAI) destinado a mujeres víctimas de violencia de género en la provincia de Álava. Esta decisión judicial administrativa se ha tomado tras estimar el recurso presentado por el sindicato ESK, quien cuestionaba la base legal y operativa de la contratación.
-
-El organismo foral ha dado la razón a las alegaciones sindicales al considerar que el Instituto Foral de Bienestar Social (IFBS) no ha logrado demostrar adecuadamente la inexistencia de medios propios para gestionar este servicio. Asimismo, la resolución subraya que la dotación de personal contemplada en el pliego de condiciones resulta insuficiente para garantizar el cumplimiento de las obligaciones inherentes a la gestión del centro.
-
-La sentencia es contundente respecto a la gestión histórica del IFBS, al señalar que el uso de alojamientos alternativos ha sido contrario a la normativa vigente. El texto legal aclara que este tipo de recursos debe tener un carácter totalmente excepcional y complementario; sin embargo, la administración ha incurrido en un error estructural al emplear los hoteles como una solución permanente y no como un apoyo puntual.
-
-Ante esta situación, ESK ha detallado que, en la actualidad, se están utilizando once hoteles o apartahoteles para ofrecer refugio a las víctimas, una medida adoptada debido a la carencia de plazas fijas en el centro de acogida. El sindicato ha aprovechado la resolución para exigir una ampliación del número de plazas disponibles y la incorporación de un equipo de trabajo con plantilla suficiente. Esta reivindicación busca asegurar condiciones laborales dignas para el personal y, en consecuencia, garantizar la prestación de un servicio de calidad y adecuado a las necesidades de las mujeres maltratadas.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/846da1d8-8aab-4f7c-849f-c2677ae73e5b_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
     </item>
   </channel>
 </rss>
