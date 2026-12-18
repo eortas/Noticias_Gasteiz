@@ -6,7 +6,7 @@
     <link>https://gasteizlive.vercel.app</link>
     <description>Últimas noticias de Vitoria-Gasteiz y Álava en castellano, analizadas por Inteligencia Artificial.</description>
     <language>es-ES</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:05:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:31:54 GMT</lastBuildDate>
     <generator>Gasteiz Live</generator>
     <ttl>60</ttl>
     <image>
@@ -14,6 +14,28 @@
       <title>Gasteiz Live – Noticias de Vitoria-Gasteiz (ES)</title>
       <link>https://gasteizlive.vercel.app</link>
     </image>
+    <item>
+      <title>El Tribunal Supremo exige más garantías para solicitar indemnizaciones por el impuesto de hidrocarburos</title>
+      <link>https://gasteizlive.vercel.app/?id=87f2c5ce35</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=87f2c5ce35</guid>
+      <pubDate>Fri, 18 Dec 2026 15:30:53 GMT</pubDate>
+      <author>El Correo</author>
+      <category>economia</category>
+      <description><![CDATA[La Sala de lo Contencioso-Administrativo del Tribunal Supremo ha cerrado el 16 de diciembre una puerta que, de haberse abierto, habría supuesto una presión insoportable sobre las finanzas públicas: la vía rápida para reclamar indemnizaciones por el «tramo autonómico» del Impuesto sobre Hidrocarburos. En un fallo que desestima la pretensión de la constructora y firma de ingeniería Licuas, S. A. de recuperar 247.852 euros (una cifra que asciende a 335.866 euros al actualizarla y sumar los intereses), el Alto Tribunal ha establecido un criterio de exigencia probatoria que cambiará la suerte de las más de 5.000 demandas pendientes en los tribunales españoles. La conclusión es tajante: presentar la factura de la gasolinera ya no será suficiente para cobrar del Estado.
+
+Para entender la magnitud de esta decisión, es necesario retroceder hasta el diseño fiscal que originó el litigio. Entre 2013 y 2018, las comunidades autónomas gozaron de la facultad de añadir un recargo propio al tipo estatal de los carburantes. Esta potestad generó una disparidad en el precio del combustible, de tal modo que un mismo litro de gasóleo resultaba más o menos gravado dependiendo del territorio donde se repostara. Sin embargo, en mayo de 2024, el Tribunal de Justicia de la Unión Europea (TJUE) sentenció que dicho sistema vulneraba la directiva comunitaria sobre impuestos a la energía, declarando la ilegitimidad de la medida.
+
+El nudo de la cuestión radica en la mecánica de cobro del Impuesto sobre Hidrocarburos, un tributo que se aplica en una única fase de la cadena de distribución. Son los grandes operadores del sector quienes liquidan esta deuda ante la Agencia Tributaria en el momento en que el combustible sale de fábrica o del depósito fiscal. Una vez pagado, el carburante fluye hacia los distribuidores y las estaciones de servicio hasta llegar al consumidor final, quien asume el coste en el precio de venta del surtidor, pero no mantiene una relación directa de ingreso con Hacienda. Esta particularidad estructural obligó al Supremo a dirimir si el Estado estaba obligado a devolver el dinero a quienes adquirieron el combustible en las gasolineras y, de ser así, determinar con precisión qué cantidades les correspondían.
+
+El razonamiento judicial descarta la premisa de que el mero pago de un litro más caro para una empresa que utiliza el combustible como un elemento de su coste operativo constituya, por sí solo, una pérdida patrimonial demostrable. El tribunal ha fijado que, para que prospere la reclamación, el afectado debe «abrir sus libros» y aportar documentación propia e ineludible: contratos con sus clientes, cláusulas de revisión de precios, la evolución de sus márgenes o sus cuentas anuales. El objetivo es demostrar de forma inequívoca que la empresa no trasladó ese sobrecoste a sus tarifas, absorbiendo el golpe en su propio balance.
+
+En el caso concreto de Licuas, la falta de rigor documental fue determinante. Pese a presentar un estudio económico centrado en el transporte de viajeros, un ámbito ajeno a la actividad principal de obra civil de la firma, la empresa no aportó ninguna documentación sobre sus contratos ni sobre la estructura de sus precios. Ante esta carencia, y aunque la sentencia reconoce que la existencia de mecanismos de revisión de precios no implica automáticamente que el recargo se haya trasladado al cliente, el tribunal concluyó que era imposible resolver a favor de la constructora sin esa base probatoria.
+
+Más allá de la resolución individual, el fallo actúa como un escudo protector para Hacienda frente al riesgo de una doble reparación económica. El Estado no puede, bajo ningún concepto, devolver la misma cuota impositiva a la petrolera que la ingresó y, simultáneamente, compensar a la empresa que consumió el combustible. Asimismo, la sentencia aclara que de cualquier futura indemnización concedida deberá restarse la cantidad que el reclamante haya podido recuperar previamente mediante la devolución parcial del gasóleo profesional.
+
+En un gesto de prudencia ante la naturaleza inédita del asunto, el tribunal optó por no imponer las costas procesales a la constructora, al apreciar «serias dudas jurídicas» en la interpretación de la norma. No obstante, el mensaje que trasciende de esta sentencia para el resto de afectados es nítido y sin ambigüedades: si bien haber soportado un impuesto contrario a las directivas europeas abre la puerta a la reclamación, no garantiza el cobro. La carga de la prueba recae ahora íntegramente en cada empresa, que deberá demostrar con sus propias cuentas que el sobrecoste se quedó en su balance y no se diluyó en sus precios de mercado.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s3.ppllstatics.com/rc/www/multimedia/elecciones/2026/12/18/OCH_GASOLINERA_13-U01686320853ROb-562x315%40RC.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
+    </item>
     <item>
       <title>Fatal ataque de perro en Lugo deja un muerto y otro herido grave</title>
       <link>https://gasteizlive.vercel.app/?id=4fc320f5d9</link>
@@ -2177,20 +2199,6 @@ El flujo de caja generado por las participadas ha sido significativo: la entidad
 
 Paralelamente a la distribución de beneficios, CriteriaCaixa ha mantenido una actividad de inversión robusta entre enero y junio, con un desembolso total de 2.009 millones de euros. Dentro de estas operaciones, destacan dos movimientos estratégicos: la adquisición de un 2,5% adicional de acciones de Naturgy, por un valor de 612 millones, lo que eleva su participación en la compañía al 28,5%; y la compra de un 1,3% adicional en ACS, por importe de 510 millones, operación que permite a la entidad alcanzar una participación del 10,6% en dicha constructora.]]></description>
       <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s3.ppllstatics.com/rc/www/multimedia/economia/2026/12/17/1505189952-U51108400301NbP-562x315%40RC.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Kilómetro a kilómetro: el primer AVE Madrid-Sevilla tras el accidente de Urda</title>
-      <link>https://gasteizlive.vercel.app/?id=1b5a5c18a9</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=1b5a5c18a9</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:57 GMT</pubDate>
-      <author>El Correo</author>
-      <category>economia</category>
-      <description><![CDATA[La alta velocidad ha recuperado su conexión con el sur peninsular tras un paréntesis de un mes y medio marcado por la incertidumbre. El servicio se reanudó este lunes a las 8.01 horas, lo que supuso un retraso de apenas un minuto respecto al horario previsto. Fue el AVE 02080 de Renfe el que emprendió la marcha desde la estación madrileña Almudena Grandes-Puerta de Atocha, con Sevilla, concretamente la estación de Santa Justa, como destino final.
-
-Este retorno se produce 51 días después del trágico accidente ocurrido en Urda, en la provincia de Toledo, un siniestro que cobró la vida de 69 personas y que paralizó la operativa ferroviaria en la zona. El trayecto, que abarca una distancia total de 470 kilómetros, tenía un tiempo estimado de viaje de dos horas y 39 minutos. Sin embargo, la realidad del recorrido fue distinta: la travesía culminó con una duración de dos horas y 53 minutos. Esta dilatación se debió a la necesidad de atravesar diversos tramos con limitaciones de velocidad impuestas por las obras de reparación, así como a una parada inmovilizada de 16 minutos en las inmediaciones de Adamuz.
-
-Mientras el tren avanzaba a un ritmo inferior al habitual, el indicador virtual del servicio, representado por un punto gris que marca la posición teórica según el horario original, acumulaba ya catorce minutos de espera. La diferencia temporal entre la posición real del convoy y la proyectada en el mapa sintetiza el estado actual de la infraestructura: la línea ferroviaria ha vuelto a abrirse al tráfico, no obstante, la plena normalidad en los tiempos de viaje aún no se ha restablecido por completo.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/rc/www/multimedia/economia/2026/12/17/AVE02080_fotolead_1920x1080.png" length="0" type="image/jpeg" />
     </item>
   </channel>
 </rss>
