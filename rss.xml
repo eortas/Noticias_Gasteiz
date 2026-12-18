@@ -6,7 +6,7 @@
     <link>https://gasteizlive.vercel.app</link>
     <description>Últimas noticias de Vitoria-Gasteiz y Álava en castellano, analizadas por Inteligencia Artificial.</description>
     <language>es-ES</language>
-    <lastBuildDate>Fri, 18 Dec 2026 17:31:28 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:01:51 GMT</lastBuildDate>
     <generator>Gasteiz Live</generator>
     <ttl>60</ttl>
     <image>
@@ -14,6 +14,16 @@
       <title>Gasteiz Live – Noticias de Vitoria-Gasteiz (ES)</title>
       <link>https://gasteizlive.vercel.app</link>
     </image>
+    <item>
+      <title>El Baskonia inaugura este sábado torneo mixto con y sin discapacidad</title>
+      <link>https://gasteizlive.vercel.app/?id=46c9b2b86f</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=46c9b2b86f</guid>
+      <pubDate>Fri, 18 Dec 2026 18:00:54 GMT</pubDate>
+      <author>El Correo</author>
+      <category>deportes</category>
+      <description><![CDATA[El Baskonia se prepara para inaugurar este sábado una jornada deportiva de carácter inédito, al poner en marcha el primer torneo mixto que integra en la misma competición a jugadores con y sin discapacidad. Esta iniciativa, que marca un hito en la programación del club, busca fomentar la inclusión a través del deporte, rompiendo las barreras habituales entre ambas realidades y ofreciendo una experiencia compartida sobre la cancha.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/elcorreo/www/multimedia/baskonia/2026/12/18/baskonia-mixed-abiliity-U57275313745FPc-562x315%40El%2520Correo.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
+    </item>
     <item>
       <title>Detienen a pareja en Logroño por violencia de género y doméstica recíproca</title>
       <link>https://gasteizlive.vercel.app/?id=29f0a2b5f0</link>
@@ -2227,20 +2237,6 @@ Paralelamente a la expansión industrial, CIE Automotive ha anunciado la adquisi
 
 Sobre esta alianza tecnológica, el máximo responsable de la compañía ha señalado que «Datawake es una inversión totalmente alineada con la apuesta del Grupo por la digitalización y la innovación tecnológica, que nos permitirá avanzar en el desarrollo de soluciones de fábrica inteligente (Smart Factory), para mejorar la eficiencia operativa, facilitar la toma de decisiones en tiempo real e impulsar la competitividad de las plantas del Grupo a nivel global».]]></description>
       <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s3.ppllstatics.com/elcorreo/www/multimedia/economia/2026/12/17/1502194176--562x315.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>La Agencia Tributaria advierte sobre «consultas masivas no autorizadas» de datos personales en su portal</title>
-      <link>https://gasteizlive.vercel.app/?id=1453406b00</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=1453406b00</guid>
-      <pubDate>Thu, 17 Dec 2026 18:00:52 GMT</pubDate>
-      <author>El Correo</author>
-      <category>economia</category>
-      <description><![CDATA[La Agencia Estatal de Administración Tributaria (AEAT) ha confirmado ser el último blanco de la creciente ola de ciberataques que, en los últimos meses, ha golpeado con fuerza a diversas organizaciones vinculadas a las Administraciones Públicas. El organismo fiscal ha detallado que ha detectado una intrusión que consistía en una «consulta no autorizada de nombres y apellidos a partir del NIF en la sede electrónica» de la institución.
-
-A través de un comunicado oficial, la entidad ha precisado los plazos y la mecánica del incidente, señalando que «entre el 4 y el 9 de diciembre de 2026 se realizaron consultas masivas no autorizadas mediante un sistema de ayuda a la presentación del formulario de declaración del modelo 289 de la Agencia Tributaria».
-
-La vulnerabilidad explotada por los atacantes residía en el método de identificación requerido para acceder a dicha herramienta. Para utilizar el formulario, los usuarios debían identificarse en la sede electrónica empleando un certificado digital. Según la información proporcionada por la agencia, en los accesos fraudulentos detectados se utilizaron certificados electrónicos válidos pertenecientes a colaboradores sociales. La AEAT apunta a que estos credenciales podrían haber sido sustraídos por los responsables del incidente, lo que les permitió operar bajo una apariencia de legitimidad ante el sistema de seguridad.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s3.ppllstatics.com/rc/www/multimedia/economia/2026/12/17/tributaria-ep-kKgE--562x315%40RC.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
     </item>
   </channel>
 </rss>
