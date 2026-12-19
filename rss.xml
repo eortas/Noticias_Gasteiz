@@ -6,7 +6,7 @@
     <link>https://gasteizlive.vercel.app</link>
     <description>Últimas noticias de Vitoria-Gasteiz y Álava en castellano, analizadas por Inteligencia Artificial.</description>
     <language>es-ES</language>
-    <lastBuildDate>Sat, 19 Dec 2026 15:32:27 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:01:46 GMT</lastBuildDate>
     <generator>Gasteiz Live</generator>
     <ttl>60</ttl>
     <image>
@@ -14,6 +14,30 @@
       <title>Gasteiz Live – Noticias de Vitoria-Gasteiz (ES)</title>
       <link>https://gasteizlive.vercel.app</link>
     </image>
+    <item>
+      <title>GLS cae en el &#x27;diciembre negro&#x27; de ciberataques tras filtrarse datos de proveedores y clientes</title>
+      <link>https://gasteizlive.vercel.app/?id=640aa99a19</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=640aa99a19</guid>
+      <pubDate>Sat, 19 Dec 2026 16:00:53 GMT</pubDate>
+      <author>El Correo</author>
+      <category>economia</category>
+      <description><![CDATA[La compañía de transporte y mensajería GLS Spain se ha visto envuelta en una crisis de seguridad digital que ha expuesto la vulnerabilidad de sus sistemas frente a intrusiones externas. Un acceso no autorizado a la extranet de la empresa ha permitido a un tercero infiltrarse en el entorno corporativo y sustraer información sensible, dejando al descubierto los datos personales de un sector de sus proveedores y destinatarios. Esta vulneración se enmarca en una oleada de incidentes cibernéticos que, en apenas una semana, ha sacudido a sectores tan dispares como el ferroviario, el aéreo, la hostelería, la administración fiscal y el sistema financiero, afectando incluso a medio millón de tarjetas bancarias.
+
+La propia firma de mensajería ha confirmado la situación a través de su página web oficial, donde detalla que la intrusión permitió extraer parte de la información alojada en sus servidores. Entre los datos comprometidos figuran nombres y apellidos, direcciones postales, direcciones de correo electrónico y números de teléfono. No obstante, GLS se ha mostrado cautelosa a la hora de cuantificar el daño, evitando precisar el volumen exacto de personas afectadas ni el alcance definitivo de la brecha.
+
+Lo que la compañía sí ha desglosado es la secuencia de acciones emprendidas tras la detección de la anomalía. Activó de inmediato su protocolo de respuesta a incidentes, colaborando con equipos especializados en ciberseguridad. Asimismo, presentó la correspondiente notificación ante la Agencia Española de Protección de Datos (AEPD) y reforzó las defensas de la plataforma comprometida. Según sus declaraciones, desde la aplicación de estas nuevas medidas de seguridad no se ha vuelto a registrar ninguna actividad sospechosa.
+
+La preocupación, no obstante, trasciende el mero hecho del robo de información y se centra en el uso potencial que los ciberdelincuentes puedan hacer de ella. Disponer de un nombre vinculado a un teléfono concreto y a una dirección postal específica permite a los atacantes diseñar estafas de ingeniería social mucho más verosímiles y personalizadas, superando en eficacia a los mensajes masivos y genéricos de épocas anteriores.
+
+Este episodio no es aislado, sino que forma parte de una cadena de vulneraciones que ha marcado el reciente calendario. La operadora ferroviaria, que ha puesto los hechos en manos del Centro Criptológico Nacional (CCN), la Guardia Civil y la AEPD, descarta por el momento la filtración de datos bancarios o documentos oficiales de identidad. Aun así, la investigación sigue abierta para medir con precisión el alcance de la brecha, la cual expone igualmente a sus viajeros a campañas de phishing dirigidas.
+
+El alcance de esta sucesión de ataques no se limita al transporte de mercancías ni al ferrocarril. El pasado jueves salieron a la luz otros dos frentes de vulnerabilidad. Por un lado, la Agencia Tributaria confirmó que un ataque sufrido entre los días 4 y 9 de diciembre dejó expuestos los nombres y números de identificación fiscal (NIF) de contribuyentes. Por otro, Hoteles RH comunicó a sus clientes que, en la tarde del 15 de diciembre, un tercero sustrajo información de sus reservas, incluyendo nombres, correos electrónicos, hoteles reservados, fechas de estancia e importes totales.
+
+Aún más grave resulta el episodio reconocido el lunes por Redsys, que eleva el riesgo de los datos personales al terreno estrictamente financiero. La plataforma de pagos admitió un incidente detectado el 30 de noviembre, coincidiendo con la jornada del Black Friday, que habría dejado expuestos los datos de medio millón de tarjetas bancarias. La información comprometida incluye números completos de tarjeta, fechas de caducidad y códigos de seguridad, en compras realizadas por internet donde los usuarios introdujeron la información manualmente. Aunque no se han detectado operaciones fraudulentas vinculadas directamente al robo y el fallo quedó neutralizado el mismo día, los bancos han extremado la vigilancia y varias entidades han optado directamente por bloquear o sustituir las tarjetas afectadas.
+
+A esta sucesión de brechas se sumó también el lunes Aena, tras detectar un acceso no autorizado que filtró información de varios repositorios documentales. Este incidente comprometió datos de clientes de Aena Parking, incluidos nombres, correos electrónicos, teléfonos y matrículas de vehículos. El gestor aeroportuario ha recalcado que la operativa de los aeropuertos no se vio alterada por este suceso.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/rc/www/multimedia/economia/2026/12/19/mensajeria-U48208071725jgD-758x424%40RC.jpg" length="0" type="image/jpeg" />
+    </item>
     <item>
       <title>Diferencias en el impacto de la jubilación en la memoria según género y vida laboral</title>
       <link>https://gasteizlive.vercel.app/?id=12dbceaee9</link>
@@ -2031,18 +2055,6 @@ En términos cuantitativos, las obras de modernización realizadas han conseguid
 
 Jon Armentia, concejal de Hacienda, ha subrayado tanto las ventajas medioambientales como las económicas derivadas de esta operación. Según ha señalado el edil, "Gracias a las mejoras realizadas en el alumbrado público, Vitoria consume menos energía, reduce emisiones y ahora obtiene un retorno económico adicional que revertirá en beneficio de la ciudadanía". Armentia ha defendido, asimismo, la necesidad de explotar al máximo las posibilidades que ofrece este mecanismo para asegurar que las inversiones municipales en eficiencia energética no solo cumplan su función técnica, sino que también aporten valor económico a las arcas públicas. "Actuaciones como esta nos permiten aprovechar al máximo el valor generado por las inversiones municipales en eficiencia energética", ha concluido el responsable de Hacienda.]]></description>
       <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/8d8c9e13-a915-4762-9374-4a5bfb2cd0c4_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>El Ayuntamiento de Vitoria eleva a 168.491 euros el presupuesto del cheque autónomos para 2026</title>
-      <link>https://gasteizlive.vercel.app/?id=1dd50ecd06</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=1dd50ecd06</guid>
-      <pubDate>Fri, 18 Dec 2026 10:33:32 GMT</pubDate>
-      <author>Diario de Noticias</author>
-      <category>alava</category>
-      <description><![CDATA[El Consistorio vitoriano ha decidido elevar a 168.491 euros la dotación presupuestaria destinada al cheque autónomos para el ejercicio 2026, una medida que refuerza su compromiso con el tejido emprendedor local. Dado que el plazo para solicitar estas ayudas cerró el pasado martes 15 de diciembre, existe la probabilidad de que el número de beneficiarios se incremente de forma significativa. La resolución definitiva sobre la concesión de estas subvenciones verá la luz en el Boletín Oficial de la Provincia de Álava (BOTHA) una vez que se haya finalizado el proceso de instrucción.
-
-Esta iniciativa municipal se inscribe dentro de la línea de ayudas para la promoción empresarial impulsada por el Ayuntamiento, y consiste en una subvención a fondo perdido de 960 euros por persona. Dicha cantidad, que equivale a un soporte mensual de 80 euros, se entrega en un único pago anual. El objetivo principal es asistir a las personas emprendedoras de Vitoria-Gasteiz, quienes no solo reciben este apoyo económico, sino que también disfrutan de un acompañamiento integral por parte de la institución. Este servicio abarca desde la fase inicial de creación del negocio hasta su consolidación, incluyendo asesoramiento continuo, la provisión de semilleros para el desarrollo de la actividad y otras subvenciones específicas orientadas a la puesta en marcha de las empresas.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/bbf1ae3c-0e44-434c-aaa4-09db49c7b29c_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
     </item>
   </channel>
 </rss>
