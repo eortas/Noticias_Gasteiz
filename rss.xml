@@ -6,7 +6,7 @@
     <link>https://gasteizlive.vercel.app</link>
     <description>Últimas noticias de Vitoria-Gasteiz y Álava en castellano, analizadas por Inteligencia Artificial.</description>
     <language>es-ES</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:03:57 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:32:41 GMT</lastBuildDate>
     <generator>Gasteiz Live</generator>
     <ttl>60</ttl>
     <image>
@@ -14,6 +14,30 @@
       <title>Gasteiz Live – Noticias de Vitoria-Gasteiz (ES)</title>
       <link>https://gasteizlive.vercel.app</link>
     </image>
+    <item>
+      <title>Guía para prevenir una crisis en el mercado de criptomonedas</title>
+      <link>https://gasteizlive.vercel.app/?id=179f47cbfb</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=179f47cbfb</guid>
+      <pubDate>Sun, 20 Dec 2026 11:30:43 GMT</pubDate>
+      <author>El Correo</author>
+      <category>sociedad</category>
+      <description><![CDATA[La arquitectura de seguridad que sostiene la mayor parte de la red global descansa sobre un principio matemático asimétrico: operaciones que resultan triviales de ejecutar en una dirección, pero que se convierten en tareas prácticamente imposibles de invertir. Un ejemplo ilustrativo de esta asimetría es el factorizado de números: determinar a mano qué dos primos multiplicados dan 5.962.987 supondría un esfuerzo intelectual descomunal, mientras que verificar que la solución es 1987 × 3001 requiere apenas unos segundos. Este mecanismo es la piedra angular del algoritmo RSA, cuyas iteraciones contemporáneas emplean cifras de cientos de dígitos, haciendo que su factorización en primos constituyentes exija miles de millones de años de tiempo de cómputo. Junto a este sistema existe la criptografía de curva elíptica, un pariente cercano que se fundamenta en cálculos cuya reversibilidad parece igualmente inalcanzable. Durante décadas, la comunidad científica partía de la premisa de que ningún matemático encontraría un atajo viable para vulnerar estos algoritmos clásicos mediante computación digital convencional. Sin embargo, la inminencia de los ordenadores cuánticos, capaces de factorizar números grandes con rapidez, comenzó a erosionar esta confianza, anticipando una transición obligatoria hacia técnicas «poscuánticas» o resistentes a la computación cuántica, aunque con la advertencia de que los datos cifrados actualmente podrían ser interceptados y descifrados en el futuro.
+
+El panorama ha cambiado drásticamente con la irrupción de la inteligencia artificial, que ha debilitado el optimismo histórico que brindaba la resistencia del cifrado clásico frente a la inteligencia humana. Los modelos de IA más avanzados han superado las capacidades de los matemáticos tradicionales, resolviendo problemas de alta complejidad, refutando una conjetura de 27 años sobre la dificultad de ciertos cálculos y, lo que resulta más impactante, demostrando la hipótesis de Riemann, un desafío que había permanecido sin resolver durante casi dos siglos. El 7 de diciembre, el investigador de Anthropic encargado de dicha demostración anunció nuevos avances de gran envergadura. La velocidad y la eficacia de estos modelos han llegado a un punto tal que resulta imposible predecir con certeza los siguientes pasos. Incluso en octubre, Terence Tao, una figura de renombre en el ámbito matemático, sostenía que la demostración de la hipótesis de Riemann exigía «algo más allá de la IA actual» y que este hito podría no materializarse hasta «quizá en 2050».
+
+Esta evolución tecnológica genera amenazas emergentes para los algoritmos criptográficos diseñados por el ser humano. Afortunadamente, la identificación de una vulnerabilidad no equivale automáticamente a una amenaza inminente. Aunque los detalles de los hallazgos se mantienen bajo estricto secreto, es plausible que descifrar una curva elíptica específica requiera ahora décadas de procesamiento en centros de datos, en lugar de los miles de millones de años estimados previamente. Ante esta realidad, los gobiernos y las grandes corporaciones tecnológicas han urgemiento a los ingenieros a acelerar la migración hacia técnicas resistentes a la computación cuántica. Hasta donde se tiene conocimiento, estos nuevos métodos no pueden ser descifrados, lo que garantiza una protección tanto contra los ataques actuales como frente a la potencia de los ordenadores cuánticos futuros.
+
+No obstante, la incertidumbre persiste, ya que es prácticamente seguro que se producirán más descubrimientos. Con el paso del tiempo, la IA podría convertir el desciframiento de los métodos criptográficos clásicos en una tarea trivial e incluso podría llegar a vulnerar la propia criptografía poscuántica. La comunidad científica no conoce los límites matemáticos absolutos del cifrado. Además, a diferencia de los métodos clásicos, las técnicas poscuánticas carecen de un historial de resistencia probada contra el ingenio humano a lo largo de un periodo prolongado, lo que añade una capa adicional de riesgo a esta transición tecnológica crítica.
+
+La amenaza que se cierne sobre el ecosistema de las criptomonedas exige una respuesta inmediata y estructurada para evitar que una crisis se desborde. El punto de partida fundamental radica en asegurar que los avances en el campo de la criptografía, así como los modelos de inteligencia artificial capaces de lograrlos, permanezcan bajo estricto control, una medida necesaria para ganar tiempo en un entorno cada vez más digitalizado. Exponer una vulnerabilidad criptográfica en estas circunstancias equivale a dejar escapar un patógeno letal de un laboratorio: las consecuencias serían devastadoras. Por ello, lo más prudente sería que la investigación en este ámbito se circunscribiera exclusivamente a entornos autorizados y bajo la supervisión directa de los gobiernos. En esta línea, la empresa Anthropic ha declarado que impedirá a sus clientes emplear sus modelos con este propósito específico.
+
+Una vez que se identifiquen fallos, la prioridad absoluta debe centrarse en el desarrollo de nuevos métodos de cifrado, un desafío en el que las inteligencias artificiales asumirán inevitablemente el liderazgo. No es un secreto que los servicios de inteligencia de Estados Unidos han mantenido abiertas ciertas vulnerabilidades cibernéticas bajo una política de exclusividad, conocida como «nadie más que nosotros», con el objetivo de explotarlas para la recolección de información. No obstante, el escenario cambia drásticamente cuando una vulnerabilidad criptográfica es descubierta por una IA, ya que su detección por parte de terceros, incluidos adversarios que recurren a modelos de código abierto que cualquier persona puede descargar y modificar, se producirá con una celeridad inminente.
+
+Ante este panorama, tanto los gobiernos como el sector empresarial deben aprender a acelerar sus procesos de actualización. Esta necesidad podría implicar una mayor centralización de las infraestructuras; por ejemplo, reorganizar las redes de manera que el cifrado de los dispositivos conectados a Internet se gestione desde un único nodo, diseñado para ser sustituido con facilidad a medida que las técnicas evolucionen. Es probable que se requieran inversiones significativas para reemplazar aquellos dispositivos antiguos cuyo software resulte imposible de actualizar. Para incentivar esta renovación, la legislación debería establecer responsabilidades claras para las empresas que no cumplan con los estándares criptográficos vigentes. Asimismo, los grandes servidores web deberían negarse a interactuar con equipos obsoletos. De hecho, Google ya ha anunciado que, a partir de marzo, el navegador Chrome comenzará a emitir advertencias a los usuarios para que eviten acceder a sitios web que utilicen alguno de los algoritmos sospechosos.
+
+El mayor riesgo latente es que las nuevas vulnerabilidades halladas en la criptografía sean tratadas como un incidente aislado. Sin embargo, a medida que la inteligencia artificial avance, descifrando técnicas criptográficas existentes y, se espera, diseñando otras nuevas, la sociedad entera debe prepararse para un cambio de paradigma: la necesidad de sustituir las cerraduras digitales con una frecuencia y rapidez constantes.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s3.ppllstatics.com/abc/www/multimedia/sociedad/2026/12/20/economist_1920x1080-kkLB-U40935460953lcF-562x315%40diario_abc.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
+    </item>
     <item>
       <title>Santos y Baugh, ausentes, buscan al Barça su novena victoria consecutiva</title>
       <link>https://gasteizlive.vercel.app/?id=11090a1004</link>
@@ -2337,20 +2361,6 @@ La puesta en escena de esta edición arrancó puntualmente a las 17.30 horas, pr
       <category>deportes</category>
       <description><![CDATA[El encuentro entre el Baskonia y el París Basketball, correspondiente a la temporada 2026-2027 de la Euroliga, se está desarrollando en este momento. La cobertura de este directo incluye las últimas noticias, la clasificación actualizada, los resultados y una amplia gama de información adicional relacionada con la competición europea.]]></description>
       <enclosure url="https://external-content.duckduckgo.com/iu/?u=//static.vocstatic.com/sportsdata/assets/equipos/g/5037.png" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Perasovic readmite a Faried y excluye a Frisch y Baugh</title>
-      <link>https://gasteizlive.vercel.app/?id=c5c7252d1c</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=c5c7252d1c</guid>
-      <pubDate>Fri, 18 Dec 2026 19:01:04 GMT</pubDate>
-      <author>El Correo</author>
-      <category>deportes</category>
-      <description><![CDATA[El encuentro que el Baskonia disputará contra el París Basketball se presentará con un cambio de guion significativo en la rotación de Drazan Perasovic. La principal novedad es el regreso de Kenneth Faried, una ausencia que se había prolongado durante los once partidos anteriores. El conocido como 'Manimal' se reincorpora a la convocatoria tras superar la lesión muscular que sufrió en el duelo frente al Partizan, una dolencia que le tuvo apartado de las pistas durante algo más de un mes. Su vuelta se produce en un momento clave, precisamente cuando la baja definitiva de Perrin, quien no volverá a competir hasta el año 2027, ha abierto una vía para su reaparición en el quinteto titular.
-
-Con esta incorporación, el técnico esloveno recupera a aquel jugador que, en varias jornadas pasadas, fue su único pívot disponible. La situación actual del bloque ofensivo ha cambiado drásticamente: Perasovic dispone ahora de cuatro interiores, sumando a Smits y Kurucs, a los que en distintos tramos de los partidos ha empleado como referentes ofensivos, utilizando su altura como arma estratégica. Esta abundancia de alternativas en la pintura ha terminado por cerrar las puertas a Clément Frisch, el ala-pívot francés que se verá obligado a perderse su séptimo partido consecutivo.
-
-La última vez que Frisch pisó la cancha fue ante el Maccabi, donde apenas acumuló dos minutos y cuarenta segundos de juego. Una dinámica similar vive Damion Baugh, el base estadounidense nacionalizado por la República Democrática del Congo, quien ha sido descartado en los cuatro últimos compromisos. La consolidación de Simmons como timonel de referencia, junto al creciente estado de confianza de Joksimovic y Spagnolo, ha mermado considerablemente el espacio del congoleño en la rotación. A esta falta de minutos se suma un contratiempo físico reciente: al inicio de la semana, Baugh sufrió un proceso vírico que le impidió realizar la sesión de entrenamiento del martes, complicando aún más su situación de cara al partido.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/elcorreo/www/multimedia/baskonia/2026/12/18/HY8locqWwAAQLJR-U47464655215dGe-758x424%40El%2520Correo.jpg" length="0" type="image/jpeg" />
     </item>
   </channel>
 </rss>
