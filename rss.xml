@@ -6,7 +6,7 @@
     <link>https://gasteizlive.vercel.app</link>
     <description>Últimas noticias de Vitoria-Gasteiz y Álava en castellano, analizadas por Inteligencia Artificial.</description>
     <language>es-ES</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:33:05 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:03:13 GMT</lastBuildDate>
     <generator>Gasteiz Live</generator>
     <ttl>60</ttl>
     <image>
@@ -14,6 +14,22 @@
       <title>Gasteiz Live – Noticias de Vitoria-Gasteiz (ES)</title>
       <link>https://gasteizlive.vercel.app</link>
     </image>
+    <item>
+      <title>El Buesa Arena se llena de peluches para una campaña benéfica</title>
+      <link>https://gasteizlive.vercel.app/?id=77c8560e66</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=77c8560e66</guid>
+      <pubDate>Sun, 20 Dec 2026 13:00:53 GMT</pubDate>
+      <author>El Correo</author>
+      <category>deportes</category>
+      <description><![CDATA[La atmósfera que se respiraba en las gradas del Buesa Arena durante el encuentro entre el Baskonia y el MoraBanc Andorra no se limitó a la tensión competitiva que se vivía sobre la cancha. Tras una primera mitad marcada por un juego denso y trabado, el pabellón vivió un momento de efervescencia colectiva al activarse la tradicional "lluvia de peluches". Esta iniciativa, que el club ha mantenido viva a lo largo de varias temporadas, otorgó a los aficionados presentes el permiso explícito para lanzar cientos de muñecos y juguetes hacia la pista. Entre la avalancha de objetos se distinguieron piezas de grandes dimensiones, destacando la presencia de un oso de considerable tamaño, lo que convirtió el acto en una imagen visualmente impactante y cargada de simbolismo solidario.
+
+El objetivo final de esta actividad es eminentemente benéfico: los cientos de peluches recogidos en el suelo por el personal del club no se quedan en el pabellón, sino que se canalizan hacia las familias más desfavorecidas de la ciudad. La logística de esta donación recae en manos de entidades locales comprometidas con la infancia en situación de vulnerabilidad. Concretamente, las organizaciones Aspanafoa, Cáritas y Accem serán las responsables de gestionar la distribución de estos juguetes, asegurando que lleguen a los niños que más lo necesitan.
+
+La implicación en esta causa trascendió las gradas para extenderse también a la plantilla del Baskonia. Cada uno de los jugadores llegó al recinto deportivo portando un peluche de la marca Aker, aportando así su propio grano de arena a la iniciativa. Esta acción se enmarca en una tradición que ya es habitual en numerosos pabellones de la Liga ACB y que, además, se ha extendido a otras plazas deportivas de todo el continente europeo.
+
+Más allá de la lluvia de peluches, el partido presentó otras singularidades organizadas por el club para dinamizar la experiencia del espectador. Entre ellas, cabe destacar la visita especial de los personajes Olentzero y Maridomingi, quienes se sumaron a la fiesta deportiva para completar una jornada que, más allá del resultado deportivo, dejó un claro mensaje de solidaridad y comunidad.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s1.ppllstatics.com/elcorreo/www/multimedia/baskonia/2026/12/20/HZ200L1XUAAgzbK-U37576282880Ojm-758x424%40El%2520Correo.jpg" length="0" type="image/jpeg" />
+    </item>
     <item>
       <title>OCU recomienda cavas navideños económicos por menos de 5 euros</title>
       <link>https://gasteizlive.vercel.app/?id=76f78b57b5</link>
@@ -2379,16 +2395,6 @@ Paralelamente, el mercado de Aenkomer, situado en el parque de la Florida y cuya
       <category>alava</category>
       <description><![CDATA[La plaza de Santa María acogerá el 18 y 19 de diciembre, a partir de las siete de la tarde, la segunda edición del Belén viviente organizado por la asociación Berakah. Esta iniciativa, que busca recrear la escena navideña de manera inmersiva, cuenta con la participación de más de 50 personas que darán vida a los distintos personajes de la tradición. Entre los roles destacados se encuentran las figuras de época y un ángel encargado de anunciar el nacimiento de Jesús a los pastores. La celebración de este evento incluirá, además, la proyección de un vídeo como parte de la programación prevista para estas dos jornadas.]]></description>
       <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/67bf9a20-74be-4841-a364-79c722c843be_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Vitoria-Gasteiz se ilumina con la Noche de las Velas</title>
-      <link>https://gasteizlive.vercel.app/?id=7bbdfd939a</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=7bbdfd939a</guid>
-      <pubDate>Fri, 18 Dec 2026 19:35:17 GMT</pubDate>
-      <author>Diario de Noticias</author>
-      <category>alava</category>
-      <description><![CDATA[El centro de la capital alavesa se sumergirá este jueves en un ambiente de contemplación y recogimiento gracias a la celebración de la Noche de las Velas, una cita que transformará el paisaje urbano con 15.000 luces de parafina encendidas. La jornada comenzará a las 17.30 horas, instante en el que los paseantes podrán comenzar a recorrer las vías principales acompañados por el resplandor cálido de estas velas. La experiencia lumínica se extenderá hasta las 21.00 horas, momento en el que la actividad concluirá y los asistentes tendrán la oportunidad de llevarse una de las velas como recuerdo tangible de esta efeméride.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/fa9ac041-5127-4cbf-a0d9-8d8eca511199_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
     </item>
   </channel>
 </rss>
