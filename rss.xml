@@ -6,7 +6,7 @@
     <link>https://gasteizlive.vercel.app</link>
     <description>Últimas noticias de Vitoria-Gasteiz y Álava en castellano, analizadas por Inteligencia Artificial.</description>
     <language>es-ES</language>
-    <lastBuildDate>Sun, 20 Dec 2026 13:32:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:02:38 GMT</lastBuildDate>
     <generator>Gasteiz Live</generator>
     <ttl>60</ttl>
     <image>
@@ -14,6 +14,20 @@
       <title>Gasteiz Live – Noticias de Vitoria-Gasteiz (ES)</title>
       <link>https://gasteizlive.vercel.app</link>
     </image>
+    <item>
+      <title>La Media Maratón de Vitoria-Gasteiz deja basura y lluvia: el conflicto por la limpieza urbana resurge</title>
+      <link>https://gasteizlive.vercel.app/?id=d128b731de</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=d128b731de</guid>
+      <pubDate>Sun, 20 Dec 2026 13:54:15 GMT</pubDate>
+      <author>Diario de Noticias</author>
+      <category>alava</category>
+      <description><![CDATA[La cita deportiva más esperada del año en la capital alavesa ha concluido, pero su estela no se ha limitado a la celebración atlética. La 48.ª edición de la Media Maratón de Vitoria-Gasteiz, celebrada este domingo 20 de diciembre, ha reabierto el debate sobre la gestión de los residuos urbanos, un conflicto que vuelve a cobrar vigencia cada vez que grandes eventos masivos transitan por las vías de la ciudad. La jornada, marcada por la lluvia, dejó un doble impacto: por un lado, la competición deportiva; por otro, un paisaje urbano salpicado de decenas de botellines acumulados en bordillos y calzadas empapadas, una situación que el paso del tráfico y la propia agua terminan de dispersar antes de que las brigadas de limpieza logren completar su tarea de retirada.
+
+El desarrollo de la carrera se vio condicionado por la meteorología y por las obras en curso. El recorrido oficial, modificado a causa de los trabajos en Portal de Legutiano, tuvo su punto de partida en Portal de Lasarte, concretamente junto al parking de Mendizabala. Desde allí, los participantes avanzaron hacia la meta, situada en la plaza de Amadeo García Salazar, en las inmediaciones del parking de Mendizorroza. Para garantizar la seguridad vial y peatonal, se establecieron cortes escalonados en el entorno de Mendizorroza que se extendieron desde las 9.30 hasta las 13.00 horas, siendo la salida de la prueba a las 10.30 horas. El itinerario atravesó ejes neurálgicos de la ciudad, incluyendo las calles Beato Tomás de Zumárraga, Adriano VI, Pío XII, Los Herrán, Francia, La Florida, Avenida Gasteiz, Portal de Castilla y el Paseo de Cervantes.
+
+Más allá de la controversia por la limpieza, el apartado deportivo arrojó resultados destacados. Urko Herrán y Elena Loyo se alzaron con la victoria en esta edición. El atleta alavés, Urko Herrán, firmó un resultado histórico al encadenar su sexto triunfo consecutivo en la prueba, consolidando su dominio en la distancia de 21 kilómetros en Vitoria-Gasteiz.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/68b1c03f-1d11-4ff1-abdd-b9383a5dc437_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
+    </item>
     <item>
       <title>El Buesa Arena se llena de peluches para una campaña benéfica</title>
       <link>https://gasteizlive.vercel.app/?id=77c8560e66</link>
@@ -2385,16 +2399,6 @@ En este recorrido, al que asistieron también turistas procedentes de otras prov
 
 Paralelamente, el mercado de Aenkomer, situado en el parque de la Florida y cuya inauguración contó con la intervención de la Coral Manuel Iradier, mantiene abiertas sus puertas con una docena de puestos. En estas casetas de madera, los visitantes podrán adquirir hasta el 6 de enero productos variados que incluyen flores, bisutería y joyas, cerámica, accesorios, libros, cerveza artesana, aceite, café, garrapiñadas, repostería y talos.]]></description>
       <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s3.ppllstatics.com/elcorreo/www/multimedia/local/2026/12/18/noche-velas-vitoria-navidad-kIOH--562x315%40El%2520Correo.jpg" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Belén viviente de Berakah: segunda edición con vídeo en celebración</title>
-      <link>https://gasteizlive.vercel.app/?id=f032e67e34</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=f032e67e34</guid>
-      <pubDate>Fri, 18 Dec 2026 20:25:37 GMT</pubDate>
-      <author>Diario de Noticias</author>
-      <category>alava</category>
-      <description><![CDATA[La plaza de Santa María acogerá el 18 y 19 de diciembre, a partir de las siete de la tarde, la segunda edición del Belén viviente organizado por la asociación Berakah. Esta iniciativa, que busca recrear la escena navideña de manera inmersiva, cuenta con la participación de más de 50 personas que darán vida a los distintos personajes de la tradición. Entre los roles destacados se encuentran las figuras de época y un ángel encargado de anunciar el nacimiento de Jesús a los pastores. La celebración de este evento incluirá, además, la proyección de un vídeo como parte de la programación prevista para estas dos jornadas.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/67bf9a20-74be-4841-a364-79c722c843be_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
     </item>
   </channel>
 </rss>
