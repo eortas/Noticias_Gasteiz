@@ -6,7 +6,7 @@
     <link>https://gasteizlive.vercel.app</link>
     <description>Últimas noticias de Vitoria-Gasteiz y Álava en castellano, analizadas por Inteligencia Artificial.</description>
     <language>es-ES</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:31:58 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 22:02:14 GMT</lastBuildDate>
     <generator>Gasteiz Live</generator>
     <ttl>60</ttl>
     <image>
@@ -14,6 +14,16 @@
       <title>Gasteiz Live – Noticias de Vitoria-Gasteiz (ES)</title>
       <link>https://gasteizlive.vercel.app</link>
     </image>
+    <item>
+      <title>Coros llenan de música las calles de Gasteiz en evento visual</title>
+      <link>https://gasteizlive.vercel.app/?id=8c54af8fe8</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=8c54af8fe8</guid>
+      <pubDate>Mon, 21 Dec 2026 21:02:12 GMT</pubDate>
+      <author>Diario de Noticias</author>
+      <category>alava</category>
+      <description><![CDATA[La ciudad de Vitoria-Gasteiz se prepara para recibir una vibrante oleada sonora que transformará sus espacios públicos en auténticos escenarios al aire libre. Durante este evento, las calles y plazas del municipio quedarán impregnadas de ritmos y melodías gracias a la actuación de coros, fanfarres y diversos grupos instrumentales. Estas formaciones musicales recorrerán los rincones más emblemáticos de la capital alavesa, ofreciendo a los vecinos y visitantes una experiencia cultural inmersiva que fusiona la música en directo con el disfrute del patrimonio urbano.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/eb178137-0c6b-4b80-a0aa-17eb9984e6d1_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
+    </item>
     <item>
       <title>&quot;Me lanzó una ensaladera y intentó ahogarme&quot;: declaraciones de Freire ante el juez</title>
       <link>https://gasteizlive.vercel.app/?id=f17fc7b61c</link>
@@ -2242,20 +2252,6 @@ En el terreno del consumo y la protección al ciudadano, la Organización de Con
 
 Finalmente, en materia de políticas públicas, la Seguridad Social ha confirmado la extensión de los beneficios del Ingreso Mínimo Vital. Esta prestación económica llegará a los menores de 30 años que cumplan con un requisito específico: haber vivido de forma independiente durante un período mínimo de dos años. Esta medida busca reforzar el apoyo a los jóvenes que, a pesar de su corta edad, ya sostienen sus propios hogares y enfrentan los costes de la vida adulta de manera autónoma.]]></description>
       <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s1.ppllstatics.com/elcorreo/www/multimedia/alaves/2026/08/20/directo-alaves-elche-dos-kHQ--562x315%40El%2520Correo.jpg" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>El Alavés disfruta de unas fiestas navideñas plenas de tranquilidad</title>
-      <link>https://gasteizlive.vercel.app/?id=3da9608750</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=3da9608750</guid>
-      <pubDate>Sun, 20 Dec 2026 20:00:54 GMT</pubDate>
-      <author>El Correo</author>
-      <category>deportes</category>
-      <description><![CDATA[El Deportivo Alavés se adentra en el periodo de fiestas navideñas con la sensación de haber sellado las vacaciones más serenas de los últimos cinco años. La reciente victoria ante el Elche, conseguida con una solidez que evitó cualquier sobresalto, no solo aseguró los tres puntos, sino que otorgó a la escuadra albiazul una ventaja de once puntos sobre la línea de descenso. Este margen, considerablemente holgado, permite a los dirigidos por Quique Sánchez Flores despedir el 2026 desde una posición estratégica privilegiada, donde la mirada se proyecta con mayor optimismo hacia la posibilidad de alcanzar competición continental que hacia el riesgo de la zona roja.
-
-Las modificaciones tácticas impuestas por las bajas no alteraron la esencia competitiva del equipo. La vuelta de Lucas Boyé a la alineación y la entrada de Adrián Rodríguez, que ocupó el lugar de Antonio Sivera debido a su sanción, se integraron sin perturbar la dinámica ofensiva. Desde el pitido inicial, el Alavés asumió el control del encuentro, mientras que la visita ilicitana, situada en penúltima posición, adoptó una postura puramente defensiva. El ataque local se concentró en torno a la figura de Matías Dituro, acumulando oportunidades que, no obstante, chocaron contra una resistencia visitante que se mantuvo firme hasta bien entrado el segundo tiempo.
-
-Fue en el minuto sesenta cuando Toni Martínez rompió el empate y estableció el 1-0, desactivando la muralla táctica del Elche. A partir de ese momento, el Alavés desplegó su velocidad por las bandas, encontrando en Ángel Pérez a un asistente constante. Fue precisamente el mediocampista quien habilitó a Boyé para el gol definitivo que selló el resultado. La atmósfera en Mendizorroza cambió drásticamente; la afición vitoriana vivió los compases finales con una relajación inusual, lejos de la tensión que suele caracterizar a los partidos de alta exigencia. La ausencia total de sufrimiento en los últimos instantes consolidó una racha de nueve partidos consecutivos sin conocer la derrota, un logro que inunda de felicidad al entorno alavesista de cara a estas fechas festivas.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s1.ppllstatics.com/elcorreo/www/multimedia/alaves/2026/08/20/cronica-resultado-alaves-elche-laliga-U201395183839ZeC-U24803760635lNd-758x424%40El%2520Correo.jpg" length="0" type="image/jpeg" />
     </item>
   </channel>
 </rss>
