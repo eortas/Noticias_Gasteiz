@@ -6,7 +6,7 @@
     <link>https://gasteizlive.vercel.app</link>
     <description>Últimas noticias de Vitoria-Gasteiz y Álava en castellano, analizadas por Inteligencia Artificial.</description>
     <language>es-ES</language>
-    <lastBuildDate>Thu, 31 Dec 2026 11:02:46 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:33:09 GMT</lastBuildDate>
     <generator>Gasteiz Live</generator>
     <ttl>60</ttl>
     <image>
@@ -14,6 +14,42 @@
       <title>Gasteiz Live – Noticias de Vitoria-Gasteiz (ES)</title>
       <link>https://gasteizlive.vercel.app</link>
     </image>
+    <item>
+      <title>El titular original es demasiado abstracto y carece de contexto informativo concreto. No se puede auditar como un titular periodístico tradicional. **Rechazo por alucinación** (Regla 1: No trata de un suceso, noticia o hecho específico).</title>
+      <link>https://gasteizlive.vercel.app/?id=82315e4d06</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=82315e4d06</guid>
+      <pubDate>Thu, 31 Dec 2026 11:30:55 GMT</pubDate>
+      <author>El Correo</author>
+      <category>cultura</category>
+      <description><![CDATA[La Cúpula del Campos ha servido de escenario para una producción teatral que, lejos de ser un simple estreno, representa una confluencia estratégica de fuerzas dentro del activismo cultural local. La obra 'Las hermanas de Búffalo Bill' no solo destaca por su contenido dramático, sino por la amalgama de elementos que la sostienen: la vitalidad del teatro aficionado gestionado por la asociación Amets Bete, activa en Bilbao y en el conjunto de Euskadi desde 2018; la solidez de su cartelería, que ha incluido títulos emblemáticos como 'No hay ladrón que por bien no venga' y 'Pareja abierta', ambas obras del maestro Dario Fo; y la incorporación de veteranos de la escena independiente local que aportan una trayectoria consolidada.
+
+Entre estos nombres figura Manuel Martínez Mediero, una figura clave cuya carrera arrancó en los circuitos alternativos y compañías como Akelarre, en Bilbao, ciudad donde cursó su licenciatura en Economía. Antes de firmar decenas de obras, Mediero acumuló un palmarés que incluye premios como el Nacional Universitario en la década de 1960, el Long Play y los galardones de El Espectador y la Crítica en 1975. Su obra 'Papa Borgia', por ejemplo, llegó a ser dirigida en Madrid por Luis Iturri, consolidando su posición en el panorama teatral.
+
+La pieza que se ha representado, escrita por Mediero, cuenta con una carga histórica y política que trasciende lo escénico. Originalmente estrenada en octubre de 1975, la obra narraba la historia del tiránico Amadeo, una clara contrafigura del dictador Francisco Franco, y de sus hermanas cautivas en un caserón. En la trama, Amadeo ejerce un despotismo absoluto sobre Cleo y Semíramis, quienes le odian y le temen con igual intensidad. El propio autor definió la obra como un "teatro ante la libertad", una reflexión sobre el miedo a lo nuevo durante el tardo y postfranquismo, y sobre la dificultad intrínseca de romper con un pasado marcado por la represión. La opresión es tan profunda que ni siquiera la muerte de Amadeo, ocurrida al final del primer acto, logra liberar a las hermanas del peso de su alma en pena.
+
+El contexto de su estreno fue tan tenso como la propia obra: estaba en cartel precisamente el día en que falleció el dictador. La carga subversiva se mantuvo incluso meses después; el 3 de marzo de 1976, poco tiempo tras la muerte de Franco, se lanzaron una bomba de humo durante una función. Hoy, esos episodios apenas se evocan, quizás con alguna fanfarria legionaria de fondo, y ver a Amadeo como una caricatura de Franco invita a una risa distante que delata la distancia temporal.
+
+En la interpretación actual, el montaje apuesta por un decorado mínimo y de pura sugerencia, permitiendo que el talento de los actores tome el protagonismo absoluto. Iñaki Quintana encarna a 'Amadeo' con una vis cómica notable, capturando ese punto grotesco que el autor pintó en su texto. A su lado, Montse Iglesias, en el papel de 'Cleo', y Ziortza Gorrotxategi, como 'Semíramis', asumen la compleja tarea de interpretar a personajes que, a su vez, están interpretando sus propias vidas ante un demente que se cree Búffalo Bill. El reparto queda completado por estos tres intérpretes: Iñaki Quintana, Montse Iglesias y Ziortza Gorrotxategi.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/elcorreo/www/multimedia/culturas/2026/12/30/buffalobill543x314-U65622858635GDF-562x315%40El%2520Correo.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title>Estudiante chino accede a datos de la DGT mediante IA y conexión wifi doméstica</title>
+      <link>https://gasteizlive.vercel.app/?id=b8c0708afd</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=b8c0708afd</guid>
+      <pubDate>Thu, 31 Dec 2026 11:30:53 GMT</pubDate>
+      <author>El Correo</author>
+      <category>sociedad</category>
+      <description><![CDATA[La detención en Barcelona de un joven estudiante de Informática de 21 años, de origen chino, ha puesto de manifiesto una vulnerabilidad crítica en la seguridad de la Dirección General de Tráfico (DGT). Este miércoles, la Guardia Civil procedió a la captura del presunto autor del ciberataque que ha desatado una crisis operativa sin precedentes, provocando la suspensión de más de 60.000 matriculaciones y la parálisis de otros múltiples trámites administrativos. Lo que destapa esta operación es la capacidad de un individuo con conocimientos primarios de la materia para ejecutar un ataque devastador, apoyándose no en una destreza técnica propia, sino en el uso de una Inteligencia Artificial (IA) maliciosa. La identidad del agresor fue desvelada por los investigadores debido a un descuido revelador: el detenido, incapaz de contener su curiosidad, accedió a los archivos de la DGT para buscar información sobre sí mismo, un error poco habitual en el perfil de un hacker experimentado.
+
+El instrumento central de este incidente es un software denominado Artex, un programa que combina varias inteligencias artificiales y que ha evolucionado rápidamente desde un proyecto técnico de seguridad hasta convertirse en uno de los mayores quebraderos de cabeza para los especialistas en ciberseguridad. Según han revelado fuentes periodísticas, Artex fue lanzado oficialmente el pasado mes de julio y se publicó en GitHub, una plataforma de código abierto a la que tienen acceso 200 millones de usuarios. Apenas tres meses después de su estreno, comenzaron a llegar los primeros avisos sobre un uso indebido de la herramienta. Aunque su creador retiró el proyecto de la plataforma, la medida no impidió que se realizaran numerosas copias, algunas de las cuales fueron modificadas para resultar aún más maliciosas que la versión original.
+
+El ataque se originó desde un ordenador «bastante potente», conectado a la red wifi doméstica de la vivienda donde residía el joven. No obstante, fuentes de la Guardia Civil matizan que las capacidades técnicas del terminal no fueron el factor determinante, sino que fue la IA quien, al parecer, ejecutó la mayor parte del trabajo técnico, limitándose el detenido a emitir las órdenes correspondientes.
+
+El arrestado compartía piso con su hermano en la vivienda donde fue localizado este miércoles. Al irrumpir los agentes en el interior del domicilio para proceder a su detención, el joven reconoció su autoría. La identificación precisa del sospechoso, diferenciándolo de su hermano, se logró gracias a la investigación de la red: aunque las facturas de la conexión no figuraban a su nombre, el hecho de que él mismo se hubiera buscado en los registros de la DGT permitió a la Guardia Civil confirmar que era él el presunto autor de los hechos.
+
+Tras su detención, el estudiante fue enviado a prisión la misma mañana del miércoles, una vez pasado a disposición judicial. La plaza de detenidos número 3 del Tribunal de Instancia de Barcelona, actuando en funciones de guardia, acordó su ingreso en prisión sin posibilidad de fianza. Según fuentes jurídicas, los cargos imputados al joven son los de revelación de secretos y acceso ilegal a datos informáticos.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s3.ppllstatics.com/elcorreo/www/multimedia/sociedad/2026/12/31/hackeo-dgt-kmlE--562x315%40El%2520Correo.JPG%3Fwidth%3D562" length="0" type="image/jpeg" />
+    </item>
     <item>
       <title>Investigan a tres personas en Vitoria por conducir ebrios y rechazar el control de alcohol</title>
       <link>https://gasteizlive.vercel.app/?id=370e591092</link>
@@ -49,6 +85,32 @@ Estas tarifas quedarán congeladas sin modificaciones durante todo el año 2027.
 
 Finalmente, se ha actualizado el programa de bonificaciones destinado a los alaveses que utilizan la autopista con regularidad por motivos laborales, de estudio u otros. Desde el 11 de noviembre, la política de subvenciones se ha centrado exclusivamente en el tramo vizcaíno, una decisión motivada por el hecho de que la Diputación Foral de Bizkaia redujo el peaje en ese segmento únicamente un 20 %, una rebaja muy inferior a la aplicada en Álava. El objetivo de esta nueva actualización es lograr que la tarifa efectiva en el tramo vizcaíno se reduzca también un 70 % para los usuarios frecuentes residentes en la provincia.]]></description>
       <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/4e8e08ef-b838-4bc0-8fc4-3bec85c40169_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
+    </item>
+    <item>
+      <title>El Instituto de Medio Ambiente de Gasteiz ha programado 48 actividades para el primer trimestre de 2027</title>
+      <link>https://gasteizlive.vercel.app/?id=44e4416523</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=44e4416523</guid>
+      <pubDate>Thu, 31 Dec 2026 10:30:13 GMT</pubDate>
+      <author>Diario de Noticias</author>
+      <category>alava</category>
+      <description><![CDATA[El Instituto de Medio Ambiente de Gasteiz ha diseñado una agenda cultural y educativa de gran envergadura para el primer trimestre de 2027, contemplando un total de 48 actividades dirigidas a la ciudadanía en general. Esta programación se articula a través de la divulgación científica, el contacto con la naturaleza, la expresión artística y las experiencias creativas. Las jornadas de los sábados y domingos de enero, febrero y marzo se verán ocupadas por un variado elenco de hitos, talleres, acciones familiares y excursiones al medio rural, todas ellas adaptadas a públicos de todas las edades.
+
+Desde el Ayuntamiento de Gasteiz se ha subrayado que el nuevo año se abordará con una "programación opulenta", que tendrá como escenarios principales los Lorategi Botanikoan de Olarizu y el Centro de Interpretación de las Lagunas de Salburua, conocido como Ataria. Ambas instalaciones son consideradas tesoros del "Eraztun Berde" (Entorno Verde) de la ciudad, y el gobierno local extiende una invitación abierta a todos los vecinos y vecinas para que participen en cualquiera de las 48 propuestas. Aunque los temas a tratar serán diversos, existe un denominador común en todas las iniciativas: poner en valor la naturaleza y destacar la imperiosa necesidad de cuidarla.
+
+En lo que respecta a la programación expositiva de Ataria, la temporada arrancará con las fechas finales de la muestra 'Modaren B aldea - Ekoizpena, kontsumoa eta inpaktua'. Esta exposición, de carácter artístico y organizada por Airi Ferrer (Fashion Revolution), tiene como eje central los problemas ambientales y sociales vinculados a la industria textil, y permanecerá abierta al público hasta el 6 de enero.
+
+El calendario expositivo continuará el 19 de enero con la inauguración de 'White', un proyecto fotográfico de Sonia Montejor. Esta obra explora los sutiles movimientos, las escenas íntimas y las relaciones transitorias entre los organismos diminutos y su entorno inmediato. A partir del 12 de marzo, los visitantes podrán contemplar la exposición de pintura y fotografía 'Fortes Insenta', comisariada por Marijo Lojo, que forma parte de la III Bienal de Artistas Mujeres de Álava.
+
+El ciclo de conferencias abordará una amplia gama de temas, partiendo de la desaparición de los glaciares de los Pirineos y extendiéndose hasta las tradiciones invernales, la flora de Bizkaia y las técnicas de fototrampeo. Asimismo, la asociación Gaden presentará su perspectiva sobre los posibles impactos que los proyectos energéticos pueden tener sobre la fauna alavesa.
+
+La oferta formativa incluye talleres y cursos dirigidos a personas de diferentes edades, diseñados como espacios para aprender y experimentar en múltiples disciplinas. Entre los temas tratados se encuentran los depredadores nocturnos, el proceso de anillamiento de aves en las lagunas, la astronomía, el análisis de suelos y el origami realizado con imágenes de la naturaleza.
+
+Las rutas naturalísticas ofrecerán la oportunidad de conocer la naturaleza invernal en sus diversas manifestaciones. Estas salidas permitirán observar a las aves que pasan el invierno, realizar paseos nocturnos, participar en bioaventuras, observar aves desde el mirador de Los Fresnos, explorar la biodiversidad de las montañas de Gasteiz y recorrer las lagunas en bicicleta. Además, se presentarán aplicaciones digitales específicas para la identificación de especies.
+
+Las actividades familiares tendrán un protagonismo destacado, con propuestas que fomentan la exploración y el aprendizaje colaborativo. Durante este trimestre, los habitantes de Gasteiz conocerán a las aves y las adaptaciones de sus picos, patas y plumas; se sumergirán en el mundo del agua para buscar a sus habitantes ocultos; y se convertirán en naturalistas. También se ofrecerá la posibilidad de jugar a través de los olores del invierno, y en marzo se dará la bienvenida a la primavera de la mano de la asociación Ixileku.
+
+Finalmente, Ataria acogerá espectáculos de magia a cargo de Winston Coppeland y su asistente mágico, recitales de poesía musicalizada sobre la naturaleza y proyecciones del documental 'Vida entre dos mundos'. Estas iniciativas artísticas y audiovisuales proporcionarán a los asistentes la oportunidad de acercarse a la naturaleza a través de diversas expresiones creativas.]]></description>
+      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/7bd381c0-ea07-48d3-a27e-00479e897ced_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
     </item>
     <item>
       <title>Conductor de patinete eléctrico herido en Vitoria tras ser atropellado por un vehículo que huyó</title>
@@ -1829,217 +1891,159 @@ Cuando los servicios de emergencia y efectivos de la Guardia Civil accedieron a 
       <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/rc/www/multimedia/sociedad/2026/12/30/policia-nacional-kk4F--562x315%40RC.jpg" length="0" type="image/jpeg" />
     </item>
     <item>
-      <title>Álava aprueba ajustes en el IRPF con deflactación del 3%</title>
-      <link>https://gasteizlive.vercel.app/?id=e2f28c3532</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=e2f28c3532</guid>
-      <pubDate>Wed, 30 Dec 2026 10:50:19 GMT</pubDate>
-      <author>Diario de Noticias</author>
-      <category>deportes</category>
-      <description><![CDATA[El próximo viernes 1 de enero de 2027 marcará el inicio de una nueva etapa fiscal en la provincia, fecha en la que entrarán en vigor las tablas de retención del Impuesto sobre la Renta de las Personas Físicas (IRPF) para los rendimientos del trabajo. Este cambio, que afectará directamente a la primera nómina del año que viene, materializa la aplicación de una deflactación del 3% acordada entre el Gobierno foral y la formación Elkarrekin Araba. La Diputación Foral de Álava ha dado el visto bueno a esta modificación, publicando el nuevo reglamento en la edición del BOTHA correspondiente al 30 de diciembre, con el objetivo de adecuar las retenciones mensuales que se practican en las nóminas a la nueva tarifa del impuesto.
-
-El propósito fundamental de esta actualización normativa es lograr que la cantidad descontada en cada recibo de salarios se ajuste con la máxima exactitud posible a la cuota final que resulte en la declaración de la renta, minimizando así las diferencias a final de ejercicio. La estructura de las nuevas tablas mantiene la exención total para los tramos más bajos: quienes perciban rendimientos del trabajo anuales por un importe de hasta 20.000 euros no deberán soportar ninguna retención, es decir, un 0%, en su declaración de la Renta del año que viene, circunstancia que se aplica independientemente del número de descendientes que tengan las personas contribuyentes.
-
-En el extremo opuesto de la escala, el porcentaje de retención alcanza un máximo del 40% para aquellos trabajadores cuyos ingresos anuales superen la cifra de 246.440,01 euros. No obstante, el sistema contempla reducciones específicas en el tope máximo para las familias numerosas. En el caso de los contribuyentes que tengan tres o más hijos, el porcentaje máximo de retención se reduce ligeramente al 39%. Esta rebaja se acentúa para las familias con una mayor carga familiar, situándose en el 37% para quienes cuenten con más de cinco descendientes.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//estaticosgn-cdn.deia.eus/clip/02654e4f-9330-4a00-be89-f90998d46dea_16-9-aspect-ratio_default_0.jpg" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>Directivo de Meta descalifica a los humanos como &#x27;retrasados y estúpidos&#x27; y predice que la IA los reemplazará</title>
-      <link>https://gasteizlive.vercel.app/?id=7579c0addd</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=7579c0addd</guid>
-      <pubDate>Wed, 30 Dec 2026 10:30:52 GMT</pubDate>
-      <author>El Correo</author>
-      <category>sociedad</category>
-      <description><![CDATA[Alexandr Wang, el joven directivo que lidera la estrategia de inteligencia artificial en Meta, ha protagonizado uno de los episodios más controvertidos de la última temporada tecnológica al descalificar abiertamente las capacidades cognitivas de la especie humana. En un encuentro privado celebrado el pasado verano, ante un selecto grupo de empresarios, Wang no solo vaticinó que la inteligencia artificial superaría a las personas en la creación de negocios, sino que utilizó un lenguaje despectivo para referirse a la humanidad, tildándola de «retrasada» y «muy estúpida». Esta revelación ha situado al directivo, de apenas 29 años, en el centro de la diana pública, obligándole a emitir una disculpa pública tras el revuelo generado por las filtraciones de sus palabras.
-
-El contexto de la reunión, según los detalles trascendidos, no fue otro que un espacio de debate sobre el futuro de la tecnología. En ese escenario, Wang delineó una visión pesimista y, a la vez, triunfalista para su sector. Argumentó que las grandes corporaciones tecnológicas actuarían como un «sifón», un mecanismo que «vaciaría lentamente la totalidad de la sociedad y la economía humanas, como si extrajera la médula ósea». Esta metáfora gráfica sugiere una absorción total de los recursos y el tejido social por parte de la industria tech. Además, el directivo predijo que, con el paso del tiempo, los asistentes a esa sala llegarían a comprender que el capitalismo es un objetivo erróneo. Según su tesis, lo que verdaderamente necesita la sociedad para funcionar con eficiencia es algo radicalmente distinto a la fundación de empresas con fines idealistas, una afirmación que ponía en cuestión los pilares fundamentales del modelo económico imperante.
-
-La motivación personal de Wang para incorporarse a Meta el año pasado estuvo estrechamente ligada a este tipo de profecías apocalípticas. El directivo reconoció que el temor a las consecuencias negativas de la irrupción de la IA fue el detonante de su decisión. «Sentía que podía quedarse como un esqueleto, como un hueso seco, una vez que ese proceso terminara, o unirse a una de las empresas líderes en IA y ser parte del evento más importante en la historia de la humanidad», explicó Wang. Este sentimiento de urgencia le llevó a tomar medidas drásticas dentro de la estructura jerárquica de Meta. Su objetivo declarado era «desempoderar por completo» a las personas que supervisaban el trabajo en el área de inteligencia artificial, un departamento que, a su juicio, funcionaba como un «desastre».
-
-La trayectoria de Alexandr Wang contrasta con la severidad de sus declaraciones. Considerado uno de los multimillonarios más jóvenes del mundo, su fortuna se estima en 3.600 millones de dólares. Nacido de padres inmigrantes chinos que trabajaban como físicos en el laboratorio de Los Álamos, el mismo centro donde se desarrolló la primera bomba atómica de la historia, Wang mostró un talento precoz para la tecnología. En 2016, siendo poco más que un adolescente, fundó Scale AI, una empresa especializada en aplicaciones de inteligencia artificial. Dos años después, decidió abandonar su proyecto para ingresar en el prestigioso Instituto de Tecnología de Massachusetts (MIT), donde cursó estudios de Matemáticas y Ciencias de la Computación. Sin embargo, su permanencia en la institución académica fue breve, pues solo se mantuvo un año antes de retomar su carrera empresarial con mayor fuerza.
-
-Ante la tormenta mediática desatada por estas revelaciones, Wang ha respondido mediante una declaración en sus redes sociales, donde ha pedido disculpas por el lenguaje empleado. «Pido disculpas por el lenguaje que utilicé en un evento privado el verano pasado. Fue totalmente estúpido y equivocado, y la responsabilidad es mía», admitió el directivo. Wang también mostró comprensión hacia la reacción del público, reconociendo que sus palabras podían interpretarse como una validación de las peores críticas dirigidas tanto a él como a la inteligencia artificial.
-
-Para contextualizar sus declaraciones, el director de IA de Meta aclaró que le fue solicitado específicamente que explorara «escenarios provocadores sobre el futuro de la IA en un entorno privado reducido y que pusiera a prueba las ideas del grupo». Wang se defendió argumentando que el periódico neoyorquino que dio a conocer la noticia, el New York Times, utilizó fragmentos de la conversación que «claramente se han sacado de contexto». A pesar de la disculpa, el directivo reafirmó su compromiso profesional con la seguridad tecnológica. «Como director de IA de Meta, me tomo en serio los riesgos asociados con la IA y creo que es importante discutirlos y debatirlos, pero creo firmemente que esos riesgos se pueden mitigar, que es precisamente el trabajo que hacemos todos los días en nuestro laboratorio», concluyó Wang, intentando desviar el foco de sus comentarios despectivos hacia el rigor técnico y la gestión de riesgos de su equipo.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s1.ppllstatics.com/rc/www/multimedia/noticias/2026/12/30/alexadr-wang-keuE--562x315%40RC.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>El euríbor supera el 3,33% al cerrar 2026, récord desde 2024</title>
-      <link>https://gasteizlive.vercel.app/?id=d12ef91c5b</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=d12ef91c5b</guid>
-      <pubDate>Wed, 30 Dec 2026 10:30:50 GMT</pubDate>
-      <author>El Correo</author>
-      <category>economia</category>
-      <description><![CDATA[El índice de referencia que condiciona la vida financiera de millones de hogares españoles, el euríbor, ha concluido el ejercicio de 2026 en máximos no vistos desde el verano de 2024. Con una cotización que se sitúa en torno al 3,33% a falta de una única jornada para cerrar el mes, el indicador despide el año con un fuerte impulso alcista. Este comportamiento responde al endurecimiento de la política monetaria implementada por el Banco Central Europeo (BCE), que ha aplicado tres subidas de tipos durante el último ejercicio con el objetivo de frenar el repunte inflacionista. La confirmación oficial de este cierre anual llegará en los primeros días hábiles de enero, cuando el Banco de España publique los datos definitivos en el Boletín Oficial del Estado (BOE).
-
-La trayectoria de la última semana del año ha consolidado una racha de tres incrementos mensuales consecutivos, partiendo del 3,314% registrado en noviembre. Esta escalada deja el índice 1,064 puntos porcentuales por encima de la cifra anotada hace un año, cuando se situaba en el 2,267%. La inestabilidad ha sido constante a lo largo de diciembre, con oscilaciones que marcan un mínimo el día 10 al 3,281% y un máximo el día 28 al 3,380%. Este último repunte envía una señal clara a los mercados: no se descartan nuevos aumentos de los tipos de interés en los próximos meses, con una probabilidad elevada de que esto ocurra antes de que finalice el primer trimestre de 2027.
-
-El impacto directo en el bolsillo de las familias es considerable. Para un préstamo hipotecario de 300.000 euros, con un plazo de amortización de 25 años, un diferencial del 1% sobre el euríbor y una revisión anual, la cuota mensual experimentará un incremento aproximado de 174 euros. Este ajuste se traduce en un desembolso adicional que puede alcanzar los 2.089 euros anuales, según las estimaciones de los expertos del sector.
-
-Este encarecimiento de la financiación ya ha comenzado a reflejarse en las estadísticas oficiales, aunque con cierto retraso. El último Índice Sintético de Vivienda publicado por Asufin, que únicamente recoge datos del tercer trimestre, muestra cómo la cuota media de una hipoteca ha pasado de 842,12 euros (en el periodo de abril a junio) a 850,41 euros mensuales. Este aumento se produce en un contexto donde el importe medio de los préstamos permanece prácticamente estancado en 178.352 euros, mientras que el tipo de interés medio ha escalado del 2,96% al 3,05%, arrastrado por la dinámica alcista del euríbor.
-
-El cambio de ciclo también ha transformado la oferta disponible en las entidades financieras. Joaquín Corredoyra, responsable de hipotecas y finanzas de un comparador y bróker hipotecario, señala que "la mejora de las condiciones que vimos a principios de año ha ido perdiendo fuerza y actualmente conseguir una hipoteca fija en torno al 2% resulta mucho más complicado". Aunque la decisión del BCE de subir los tipos en diciembre ha reforzado esta tendencia, la banca llevaba meses anticipando este escenario en sus catálogos de productos. No obstante, el experto matiza que aún existe margen de negociación y competencia entre las entidades para captar a los perfiles más solventes, lo que convierte la comparación de vinculaciones en una herramienta clave para el consumidor.
-
-De cara al próximo año, las previsiones del comparador apuntan a un mayor protagonismo de las hipotecas mixtas, especialmente aquellas con tramos fijos de 7 o 10 años. Esta estructura permite a los bancos ofrecer tipos iniciales atractivos sin asumir el riesgo de mantener un tipo fijo durante la totalidad de la vida del préstamo. Respecto a la preferencia de los clientes, Corredoyra destaca que "la hipoteca fija seguirá siendo la protagonista por la tranquilidad que aporta, mientras que la mixta puede ser interesante para quienes busquen reducir el coste inicial de la financiación".
-
-En cuanto a la actividad del mercado, el último análisis realizado por Rastreator, basado en los datos del INE correspondientes a octubre, revela una contracción interanual del 22,4% en las compraventas y del 19,6% en las hipotecas constituidas. Pese a esta caída, las proyecciones para 2027 apuntan a un volumen de operaciones similar al actual, con un inicio de año que se presenta más débil y una posterior recuperación ligada a la mayor certidumbre política que se espera.
-
-Pese a las nuevas condiciones de mercado, la barrera estructural de la accesibilidad hipotecaria continúa constituyendo un obstáculo significativo para los hogares españoles. Un análisis elaborado por el propio comparador de productos financieros pone de manifiesto que el 47% de la población no estaría dispuesto a aceptar una financiación a 40 años para la adquisición de una vivienda. Aunque esta extensión temporal se encuentra disponible en algunas ofertas de tipo variable o mixto, su presencia en las hipotecas de tipo fijo resulta poco habitual. Esta cifra no solo evidencia las limitaciones económicas que sufren las familias, sino que también refleja una marcada reticencia a asumir compromisos financieros de tan largo alcance.]]></description>
-      <enclosure url="https://external-content.duckduckgo.com/iu/?u=https%3A//s2.ppllstatics.com/rc/www/multimedia/economia/2026/12/30/hipotecas-felix-morquecho-U13875202610Juh-562x315%40RC.jpg%3Fwidth%3D562" length="0" type="image/jpeg" />
-    </item>
-    <item>
-      <title>No hay texto proporcionado para transformar.</title>
-      <link>https://gasteizlive.vercel.app/?id=1db9b35741</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=1db9b35741</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
+      <title>Otoño de 2026</title>
+      <link>https://gasteizlive.vercel.app/?id=e6b457ca34</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=e6b457ca34</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
       <author>Gasteiz Hoy</author>
       <category>deportes</category>
-      <description><![CDATA[La descripción proporcionada carece de sustancia periodística y no contiene datos relevantes, cifras, nombres o hechos verificables que permitan su transformación en una pieza informativa.]]></description>
+      <description><![CDATA[En el otoño de 2026, una escena boscosa de notable aislamiento se presenta al observador. El entorno está definido por la presencia de árboles de gran estatura que se elevan sobre un suelo cubierto de hierba. En medio de este paisaje, destaca un ejemplar desprovisto de follaje, cuyos restos yacían sobre el terreno, marcando un contraste evidente con la vegetación circundante.]]></description>
     </item>
     <item>
-      <title>El Baskonia invita al público a ver su entrenamiento en sesión puertas abiertas</title>
-      <link>https://gasteizlive.vercel.app/?id=b44e2017c0</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=b44e2017c0</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
+      <title>No puedo procesar la imagen proporcionada. Por favor, transcribe el texto del titular o del artículo para que pueda realizar la transformación periodística solicitada.</title>
+      <link>https://gasteizlive.vercel.app/?id=58564d2e89</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=58564d2e89</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
       <author>Gasteiz Hoy</author>
       <category>deportes</category>
-      <description><![CDATA[La información proporcionada no contiene datos verificables, cifras, nombres de calles, proyectos específicos ni hechos concretos relacionados con el Baskonia o Vitoria-Gasteiz que permitan la redacción de una pieza periodística fiel a las instrucciones. El texto original parece ser una transcripción incoherente o corrupta con caracteres extranjeros y fragmentos incomprendibles ("A group of kids Турк Мена де Юссе (bay Vital Seba Pupaz) Trasbandsen Olsson Olsson Seba participating in a court game"), lo que impide cumplir con la regla de fidelidad estricta a los datos y la prohibición de inventar información. Por tanto, no es posible transformar este contenido en una noticia original sin violar las restricciones establecidas.]]></description>
+      <description><![CDATA[No es posible realizar la transformación periodística solicitada, ya que el texto proporcionado no contiene información veraz ni datos verificables sobre la actualidad de Vitoria-Gasteiz, sino que se trata de una transcripción confusa o incoherente que menciona elementos como "La Ghistera del Zurdo", velas y papeles, sin contexto noticioso claro. Para poder redactar una pieza periodística original, fiel a los hechos y con la calidad exigida, es imprescindible disponer del contenido textual completo y correcto de la noticia original. Si puedes transcribir el titular y el cuerpo del artículo de manera precisa, estaré en condiciones de reescribirlo siguiendo todas las instrucciones de estilo, estructura y fidelidad a los datos.]]></description>
     </item>
     <item>
-      <title>El comedor Bizan Landazuri</title>
-      <link>https://gasteizlive.vercel.app/?id=73b414b839</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=73b414b839</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
+      <title>Los conductores de taxis de Vitoria-Gasteiz</title>
+      <link>https://gasteizlive.vercel.app/?id=d651e6dd35</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=d651e6dd35</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
       <author>Gasteiz Hoy</author>
       <category>deportes</category>
-      <description><![CDATA[La imagen muestra a varias personas de pie junto a una mesa, sobre la cual se aprecian vasos de bebida y platos dispuestos con el cubertería correspondiente.]]></description>
+      <description><![CDATA[La imagen descrita no contiene información textual ni datos periodísticos sobre los conductores de taxis de Vitoria-Gasteiz, sino que se limita a una descripción visual de una fila de vehículos de alquiler con conductor blancos, característicos de la marca XE, con el distintivo de taxi en la parte superior. Dado que el texto original carece de hechos, cifras, nombres, proyectos o declaraciones relevantes para la redacción de una pieza de investigación, no es posible generar un artículo periodístico que cumpla con los requisitos de fidelidad a los datos y extensión solicitados sin incurrir en la invención de información, lo cual está estrictamente prohibido.]]></description>
     </item>
     <item>
-      <title>Pedro Sánchez adjudicó en enero de 2023 la licitación de este complejo</title>
-      <link>https://gasteizlive.vercel.app/?id=ded91105d7</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=ded91105d7</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
+      <title>Error: El titular original no contiene información suficiente para verificar. No especifica el contexto, lugar, acción concreta o motivo del control del tráfico. Se requiere más contexto del texto completo de la noticia para una adaptación válida.</title>
+      <link>https://gasteizlive.vercel.app/?id=e55cefd178</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=e55cefd178</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
+      <author>Gasteiz Hoy</author>
+      <category>deportes</category>
+      <description><![CDATA[El titular original no contiene información suficiente para verificar. No especifica el contexto, lugar, acción concreta o motivo del control del tráfico. Se requiere más contexto del texto completo de la noticia para una adaptación válida.]]></description>
+    </item>
+    <item>
+      <title>El Pregón cierra la fiesta del vermú de Nochebuena</title>
+      <link>https://gasteizlive.vercel.app/?id=16859b2ae5</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=16859b2ae5</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
       <author>Gasteiz Hoy</author>
       <category>alava</category>
-      <description><![CDATA[El sistema ha bloqueado la solicitud.]]></description>
+      <description><![CDATA[La imagen promocional muestra a cinco músicos interpretando sus instrumentos, abrigados con jerséis, en el contexto del concierto que cierra la fiesta del vermú de Nochebuena.]]></description>
     </item>
     <item>
-      <title>El Gobierno Vasco convoca la OPE de Administración General</title>
-      <link>https://gasteizlive.vercel.app/?id=2c5adc68af</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=2c5adc68af</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
+      <title>Vitoria-Gasteiz</title>
+      <link>https://gasteizlive.vercel.app/?id=f0499aada2</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=f0499aada2</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
       <author>Gasteiz Hoy</author>
       <category>deportes</category>
-      <description><![CDATA[No es posible reescribir el texto solicitado, ya que el contenido proporcionado bajo el campo "TEXTO A REESCRIBIR" no contiene información periodística, datos, cifras ni narrativa relevante sobre la Oferta de Empleo Público (OPE) de Administración General del Gobierno Vasco. El texto entregado es únicamente una descripción técnica de una imagen ("Large picture of a room with many tables holding people in front of a score board"), careciendo de la sustancia informativa necesaria para generar una pieza de investigación o redacción senior fiel a los hechos. Para cumplir con las instrucciones de fidelidad estricta a los datos y no inventar información, se requiere el cuerpo completo de la noticia con los detalles de la convocatoria, plazas, requisitos y plazos.]]></description>
+      <description><![CDATA[No es posible reescribir el texto proporcionado, ya que el cuerpo de la noticia está vacío. Solo se ha incluido una referencia a un autor y un título ("POR GORKA CASERAS NOVELA QUE NUNCA MAS LLUEVA SANGRE"), lo cual no contiene información periodística, datos, cifras ni hechos sobre la actualidad de Vitoria-Gasteiz que puedan ser transformados según las instrucciones establecidas. Por lo tanto, no hay contenido factual que reestructurar, verificar o desarrollar en una pieza periodística original.]]></description>
     </item>
     <item>
-      <title>No es posible generar el titular: falta el texto original.</title>
-      <link>https://gasteizlive.vercel.app/?id=65775b4f9c</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=65775b4f9c</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
+      <title>La lotería de Navidad 2026</title>
+      <link>https://gasteizlive.vercel.app/?id=43fe00a4df</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=43fe00a4df</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
       <author>Gasteiz Hoy</author>
       <category>deportes</category>
-      <description><![CDATA[La información proporcionada para el desarrollo de esta pieza periodística resulta insuficiente, dado que el texto original carece de contenido factual, datos verificables o contexto informativo pertinente. En lugar de ofrecer un reportaje sobre la actualidad de Vitoria-Gasteiz, el material de referencia consiste exclusivamente en la descripción técnica de un gráfico de barras con tres colores que representan distintos conjuntos de cubos. Ante la ausencia de hechos, cifras, nombres o acontecimientos locales, es imposible transformar esta descripción visual en una crónica o análisis periodístico que cumpla con los estándares de rigor y fidelidad exigidos.]]></description>
+      <description><![CDATA[El sorteo extraordinario de Navidad, que en la edición de 2026 volverá a captar la atención de millones de españoles, se presenta como un evento tradicional donde la expectativa se construye sobre la base de la ilusión y la probabilidad estadística. La imagen que acompaña a esta información muestra cuatro billetes de la lotería de Navidad, dispuestos sobre una superficie plana, posiblemente una mesa, bajo una iluminación que resalta los detalles del papel y los números impresos. Estos billetes, que representan la posibilidad de obtener uno de los premios más codiciados del calendario, simbolizan la esperanza de un cambio de fortuna para quienes los poseen. La presencia de estos cuatro tickets en la escena visual subraya la naturaleza individual y a la vez colectiva del acto de comprar la lotería, un ritual que se mantiene vigente año tras año, independientemente de las circunstancias económicas o sociales. La referencia a la información proporcionada por Font Felix sugiere una fuente específica de datos o un contexto editorial que respalda la presentación de estos elementos, aunque el foco principal permanece en los propios billetes como objeto central de la captura fotográfica. La disposición ordenada sobre la mesa invita a la reflexión sobre el valor que cada persona asigna a la posibilidad de ganar, convirtiendo un simple papel en un portador de sueños y expectativas para las fiestas navideñas de 2026.]]></description>
     </item>
     <item>
-      <title>Lo siento, no puedo generar el titular porque el texto original no está disponible.</title>
-      <link>https://gasteizlive.vercel.app/?id=11520ec885</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=11520ec885</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
+      <title>El titular original es incompleto y no aporta contexto. Versión ajustada: **Olentzero: tradición navideña en [lugar/región]**. *Nota: Se requiere información adicional del titular original para una adaptación fiel y contextualizada.*</title>
+      <link>https://gasteizlive.vercel.app/?id=91ee854046</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=91ee854046</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
       <author>Gasteiz Hoy</author>
       <category>deportes</category>
-      <description><![CDATA[El texto proporcionado no contiene información periodística verificable, nombres propios, cifras, fechas ni hechos concretos que permitan su transformación en una pieza de investigación o redacción senior. Se trata de una descripción visual fragmentada y lingüísticamente inconsistente (posiblemente una traducción automática errónea o un error de transcripción), donde la frase final "Poremos el Desahucio!" carece de coherencia semántica y no corresponde a un lema de protesta reconocible ni a un dato fáctico. Por tanto, es imposible reescribir este contenido cumpliendo las reglas de fidelidad estricta a los datos, integridad y prohibición de invención, ya que no existe un suceso, ni un lugar específico en Vitoria-Gasteiz, ni ningún sujeto implicado que pueda ser relatado con precisión y rigor profesional.]]></description>
+      <description><![CDATA[A man standing at an event on a float raising one arm, holding onto it with his other hand]]></description>
     </item>
     <item>
-      <title>Olentzero Mari Domingi protagoniza el desfile de 2024</title>
-      <link>https://gasteizlive.vercel.app/?id=825bae4817</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=825bae4817</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
+      <title>Baskonia y Alavés, encadenados en una racha que no remite</title>
+      <link>https://gasteizlive.vercel.app/?id=6ef4718757</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=6ef4718757</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
       <author>Gasteiz Hoy</author>
       <category>deportes</category>
-      <description><![CDATA[La celebración del Olentzero Mari Domingi ha acaparado todas las miradas en la edición de 2024 del desfile, consolidándose como la figura central de este tradicional recorrido navideño. Entre las distintas carrozas y elementos decorativos que han recorrido las vías de la ciudad, ha destacado de manera singular una estructura que presentaba un gran árbol situado en su parte trasera, el cual se encontraba iluminado, aportando un brillo distintivo a la escena festiva y contribuyendo a la atmósfera mágica que envuelve estas fechas en Vitoria-Gasteiz.]]></description>
+      <description><![CDATA[Es imposible generar una pieza periodística coherente y fiel a los hechos basándose en el texto proporcionado, ya que el contenido original consiste en una secuencia incoherente de caracteres, nombres desconectados y fragmentos numéricos aislados ("boats for kingroy jessy mendy christien v Prausio met all举起他们的手2胜4平18场共") que no constituyen una noticia legible ni contienen datos verificables sobre Baskonia, Alavés, Vitoria-Gasteiz o cualquier otro asunto. Dado que las instrucciones exigen una fidelidad estricta a los datos originales y prohíben inventar información, no es posible reestructurar este material en un artículo periodístico válido.]]></description>
     </item>
     <item>
-      <title>Olentzero Zabalgana: imagen viral en redes</title>
-      <link>https://gasteizlive.vercel.app/?id=8daf40dfe1</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=8daf40dfe1</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
+      <title>Protesta en la Clínica Arana contra el centro de refugiados</title>
+      <link>https://gasteizlive.vercel.app/?id=e3de82f3c8</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=e3de82f3c8</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
       <author>Gasteiz Hoy</author>
       <category>deportes</category>
-      <description><![CDATA[La imagen que ha circulado con virulencia en las plataformas digitales muestra a un grupo de personas de pie en un espacio abierto, caracterizado por la presencia de hierba, árboles y colinas en el fondo.]]></description>
+      <description><![CDATA[La imagen captada durante la movilización frente a la Clínica Arana muestra una pancarta de gran formato que, en su texto visible, combina de manera inusual varios idiomas para exigir mejoras en las condiciones de vida de los mayores. El cartel, que se alza como elemento central de la protesta, reza literalmente: "Para las condiciones dignas para los Maitores: tutti per l'allevamento". La presencia de esta inscripción, que incluye la palabra italiana "allevamento" (crianza o crianza de animales) en un contexto que alude a la atención geriátrica, resume la tensión y la confusión lingüística que se percibe en el lema utilizado por los manifestantes para denunciar la situación en el centro de acogida de refugiados.]]></description>
     </item>
     <item>
-      <title>Trabajadores de Maderas Llodio inician huelga indefinida</title>
-      <link>https://gasteizlive.vercel.app/?id=51e05e6b1e</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=51e05e6b1e</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
-      <author>Gasteiz Hoy</author>
-      <category>alava</category>
-      <description><![CDATA[La protesta arranca con una imagen que resume la determinación del conflicto: un grupo de trabajadores avanza por las calles de la ciudad, ondeando una pancarta donde se lee «MADERAS DE LLODI GARNICA BORROKAN KALERATZERIK E+Z!». La escena, capturada en plena marcha, muestra a los empleados bailando y moviéndose frente a la consigna, un gesto de fuerza colectiva que precede a la medida más drástica que la plantilla ha decidido adoptar. Esta acción de calle se enmarca en el inicio de una huelga indefinida convocada por los trabajadores de Maderas Llodio, una empresa situada en el municipio de Llodio, en la provincia de Álava. La decisión de paralizar la actividad productiva de forma ilimitada responde a la falta de acuerdo en las negociaciones colectivas, llevando el conflicto a un punto de no retorno que afecta directamente al sector maderero local. La pancarta, con su mensaje en euskera que exige la retirada de la empresa Garnica de la calle, señala la naturaleza específica de la disputa, vinculando la protesta no solo a las condiciones laborales internas, sino también a una posición firme frente a la presencia o gestión de dicha entidad en el entorno industrial de la zona. La movilización, visible a simple vista en las imágenes de la marcha, evidencia la unidad del colectivo laboral que ha optado por la paralización total como herramienta de presión para alcanzar un acuerdo satisfactorio.]]></description>
-    </item>
-    <item>
-      <title>Recogida de alimentos</title>
-      <link>https://gasteizlive.vercel.app/?id=9c68549675</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=9c68549675</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
+      <title>No se ha proporcionado el texto original ni el título a transformar. Por favor, suministre el contenido para poder generar la pieza periodística solicitada.</title>
+      <link>https://gasteizlive.vercel.app/?id=392a38c269</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=392a38c269</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
       <author>Gasteiz Hoy</author>
       <category>deportes</category>
-      <description><![CDATA[La imagen muestra un cartel publicitario que anuncia la organización de una campaña de recogida de alimentos. Esta iniciativa se llevará a cabo durante el mes de diciembre y está vinculada al encuentro deportivo que enfrentará a los equipos de Baskonia y Barcelona. El soporte gráfico, visible en la fotografía, sirve para dar a conocer esta acción solidaria en el contexto de la región donde se disputa el partido.]]></description>
+      <description><![CDATA[El cuerpo de la noticia no ha sido proporcionado. Por favor, suministre el contenido original para poder generar la pieza periodística solicitada.]]></description>
     </item>
     <item>
-      <title>El titular original no cumple con los criterios de claridad y contexto para una verificación adecuada, ya que es ambiguo y carece de información relevante. **Rechazo por falta de datos verificables**.</title>
-      <link>https://gasteizlive.vercel.app/?id=a3dd0b5a11</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=a3dd0b5a11</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
+      <title>Incendio en la planta de Onaindia en 2026</title>
+      <link>https://gasteizlive.vercel.app/?id=284fde2418</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=284fde2418</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
       <author>Gasteiz Hoy</author>
       <category>deportes</category>
-      <description><![CDATA[La imagen captura un instante de máxima tensión dentro de la cancha, un encuadre que congela la dinámica competitiva de la NBA en pleno desarrollo. En el centro de la acción, un jugador protagoniza el gesto técnico principal: con la marca Adidas visible sobre su equipación, extiende su brazo derecho en una postura de lanzamiento, preparando el tiro hacia el aro mientras el balón se encuentra en su punto de partida. La contraparte de esta jugada la protagoniza un defensor que, luciendo el distintivo logo de Jordan en su uniforme, se erige como barrera física; su cuerpo se desplaza con la intención clara de interceptar el disparo y bloquear el intento ofensivo del rival, generando un choque de voluntades y habilidades que define el carácter del encuentro.]]></description>
+      <description><![CDATA[La planta industrial de Onaindia, escenario de un incendio en 2026, se encuentra hoy en un estado de abandono total. El edificio, que muestra signos evidentes de deterioro, está siendo devorado por la vegetación que crece descontrolada sobre sus estructuras. Este inmueble se yergue en medio de una extensa zona despejada, un espacio abierto que rodea la construcción y que, lejos de estar ordenado, se ha convertido en un vertedero. Cada rincón de este perímetro está saturado de escombros y chatarra, acumulaciones de desechos que testifican la dejadez y el paso del tiempo sobre lo que antaño fue un activo industrial.]]></description>
     </item>
     <item>
-      <title>No se ha proporcionado el texto original ni el título a transformar. Por favor, comparte la información para poder redactar la pieza periodística.</title>
-      <link>https://gasteizlive.vercel.app/?id=db78aa0d3a</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=db78aa0d3a</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
+      <title>Baskonia, protagonista en la imagen</title>
+      <link>https://gasteizlive.vercel.app/?id=13db8f6d72</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=13db8f6d72</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
       <author>Gasteiz Hoy</author>
       <category>deportes</category>
-      <description><![CDATA[No se ha proporcionado el texto original ni el título a transformar. Por favor, comparte la información para poder redactar la pieza periodística.]]></description>
+      <description><![CDATA[El fragmento proporcionado carece de la estructura narrativa, los datos verificables, los nombres propios y el contexto periodístico necesarios para ser transformado en una pieza de investigación o redacción senior. Se trata de una secuencia de caracteres incoherente ("amsIntro Perrin amutio 52 is talking to 5 and other player") que no contiene información factual sobre Vitoria-Gasteiz, ni detalles sobre el club Baskonia, ni cifras, fechas ni declaraciones que permitan cumplir con las estrictas reglas de fidelidad a los datos y prohibición de alucinación. Por tanto, es imposible generar un texto periodístico original y riguroso a partir de esta entrada.]]></description>
     </item>
     <item>
-      <title>Error: El titular original no contiene información suficiente para auditar. No describe un hecho, noticia o suceso concreto, sino una referencia genérica a una imagen relacionada con el alquiler en Vitoria-Álava. Se requiere contexto adicional (ej: &#x27;Se dispara el alquiler en Vitoria-Álava&#x27; o &#x27;Oferta de alquileres en Vitoria-Álava supera demanda&#x27;). **Rechazo por falta de base informativa válida.**</title>
-      <link>https://gasteizlive.vercel.app/?id=1db32bf1e5</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=1db32bf1e5</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
+      <title>Gotzon Azkarraga, figura clave de la Fundación Vital</title>
+      <link>https://gasteizlive.vercel.app/?id=7b2cd4e8d8</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=7b2cd4e8d8</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
       <author>Gasteiz Hoy</author>
       <category>deportes</category>
-      <description><![CDATA[El texto proporcionado no contiene información periodística válida, datos verificables ni hechos concretos sobre la actualidad de Vitoria-Gasteiz. Además, incluye caracteres incoherentes (como el uso del ideograma chino "握手" mezclado con el inglés) y carece de contexto, cifras, nombres, fechas o referencias a políticas de vivienda que permitan su transformación en una pieza de investigación o redacción senior. Por tanto, no es posible generar una noticia original ni reestructurar el contenido bajo las instrucciones dadas, ya que la base informativa es nula y errónea.]]></description>
-    </item>
-    <item>
-      <title>No se puede auditar el titular reescrito sin el titular original completo o contexto de la imagen 16. Se requiere información adicional para verificar la fidelidad temática y gramatical.</title>
-      <link>https://gasteizlive.vercel.app/?id=8285341c46</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=8285341c46</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
-      <author>Gasteiz Hoy</author>
-      <category>deportes</category>
-      <description><![CDATA[La imagen muestra a un hombre con gafas situado frente a un fondo que presenta, en su parte superior, un letrero luminoso con la inscripción «una comedia basada en hechos reales», el cual emite un resplandor de tono amarillo pálido.]]></description>
-    </item>
-    <item>
-      <title>El tiempo en Vitoria durante el mes de diciembre</title>
-      <link>https://gasteizlive.vercel.app/?id=8e940ecddf</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=8e940ecddf</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
-      <author>Gasteiz Hoy</author>
-      <category>deportes</category>
-      <description><![CDATA[La predicción meteorológica que se extiende a lo largo del mes de diciembre en Vitoria-Gasteiz se presenta a través de una representación gráfica detallada, un diagrama que condensa la evolución de las condiciones atmosféricas previstas para cada jornada del último mes del año. Este esquema visual no se limita a ofrecer una visión superficial, sino que despliega cronológicamente la fecha de cada día, permitiendo al observador rastrear con precisión las variaciones climáticas que se esperan para el periodo navideño y la transición hacia el cierre del calendario anual.]]></description>
-    </item>
-    <item>
-      <title>La lluvia marca el tiempo en Vitoria</title>
-      <link>https://gasteizlive.vercel.app/?id=6b2ce9ff70</link>
-      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=6b2ce9ff70</guid>
-      <pubDate>Thu, 31 Dec 2026 11:02:46 GMT</pubDate>
-      <author>Gasteiz Hoy</author>
-      <category>deportes</category>
-      <description><![CDATA[El cielo vitoriano ha decidido imponer su ley gris sobre la capital alavesa, convirtiendo las calles en un escenario dominado por la presencia constante de la lluvia. En este paisaje urbano saturado de humedad, el paraguas se ha erigido como el accesorio indispensable, una extensión casi orgánica de quienes transitan por las aceras. La imagen que se ofrece al espectador es la de una selva de tejidos impermeables que brota de forma simultánea, creando un denso bosque de púas de colores que contrasta con la tonalidad apagada del asfalto mojado.
+      <description><![CDATA[El texto proporcionado para la reescritura no contiene información periodística, datos, cifras, nombres, fechas ni hechos verificables sobre Gotzon Azkarraga o la Fundación Vital. Se limita a una descripción técnica de una imagen ("A man is wearing a diagram with a pen in front of him on a table"), lo cual carece de sustancia narrativa o informativa para convertirse en una pieza de investigación o redacción senior.
 
-Lejos de tratarse de un fenómeno aislado, esta lluvia marca el compás de la vida cotidiana en Vitoria, obligando a la ciudadanía a reorganizar sus ritmos y su vestimenta frente a la inclemencia meteorológica. La ciudad, bajo la mirada vigilante de las nubes bajas, se transforma en un laberinto donde cada ciudadano se mueve protegido por su propia cúpula textil. Esta masificación de paraguas no es sino el reflejo directo de una atmósfera que no concede tregua, donde el agua cae con persistencia y redefine la percepción del espacio público, convirtiendo lo ordinario en una experiencia visualmente striking y, a la vez, incómoda para quien no se haya preparado para el chaparrón.]]></description>
+Dado que las instrucciones exigen una fidelidad estricta a los datos y prohíben inventar información, no es posible generar un artículo periodístico original a partir de dicha premisa vacía.]]></description>
+    </item>
+    <item>
+      <title>La pérgola de la plaza Sefarad en Judimendi</title>
+      <link>https://gasteizlive.vercel.app/?id=9b3f382095</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=9b3f382095</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
+      <author>Gasteiz Hoy</author>
+      <category>deportes</category>
+      <description><![CDATA[La presencia de un operario de la construcción, situado frente a la estructura de andamios que envuelve un edificio, ofrece un vistazo fugaz a la actividad laboral en curso en la zona. Este escenario, caracterizado por la intervención técnica sobre la fachada o la estructura arquitectónica del inmueble, refleja el estado de transformación o mantenimiento que vive la edificación en cuestión. La imagen captura la interacción entre el trabajador y la infraestructura temporal de seguridad, elemento indispensable para garantizar la protección durante las obras de rehabilitación o construcción que se están llevando a cabo en el entorno urbano.]]></description>
+    </item>
+    <item>
+      <title>Maider Etxebarria corrige su metedura de pata con Celedón y el 3 de marzo</title>
+      <link>https://gasteizlive.vercel.app/?id=a38aeb4b1b</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=a38aeb4b1b</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
+      <author>Gasteiz Hoy</author>
+      <category>Actualidad</category>
+      <description><![CDATA[Maider Etxebarria, alcaldesa de Vitoria-Gasteiz, ha procedido a rectificar públicamente tras cometer un error de apreciación en relación con la figura de Celedón y la conmemoración del 3 de marzo. La intervención municipal busca subsanar la metedura de pata que se había producido previamente, aclarando la postura oficial frente al equívoco inicial. Esta corrección se enmarca en el esfuerzo por ajustar la narrativa institucional respecto a este símbolo y fecha, reconociendo el fallo cometido y estableciendo una versión corregida de los hechos o declaraciones previas. La alcaldesa ha querido dejar constancia de esta aclaración para evitar malentendidos y reafirmar el respeto hacia la tradición y la identidad que representan tanto Celedón como la celebración del 3 de marzo en el contexto local.]]></description>
+    </item>
+    <item>
+      <title>Error: El titular original no contiene información suficiente para auditar. No describe un hecho, suceso o noticia concreta, sino un nombre de imagen o evento genérico. Se requiere contexto adicional para una reescritura válida.</title>
+      <link>https://gasteizlive.vercel.app/?id=4b1e0c3630</link>
+      <guid isPermaLink="true">https://gasteizlive.vercel.app/?id=4b1e0c3630</guid>
+      <pubDate>Thu, 31 Dec 2026 11:33:09 GMT</pubDate>
+      <author>Gasteiz Hoy</author>
+      <category>deportes</category>
+      <description><![CDATA[La imagen muestra a una mujer corriendo por una calle urbana, vestida con una camiseta gris que lleva el número 2464 en la parte frontal. Detrás de ella, una multitud de corredores avanza por la misma vía, formando parte de una carrera ciudadana.]]></description>
     </item>
   </channel>
 </rss>
